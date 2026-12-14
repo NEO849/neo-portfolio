@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════
-// BEWEGUNG: ParallaxEbene — Scroll-basierte Tiefenwirkung
+// BEWEGUNG: ParallaxEbene, Scroll-basierte Tiefenwirkung
 // Elemente bewegen sich beim Scrollen unterschiedlich schnell.
 // Aufgabe: Räumliche Tiefe erzeugen (vorne/hinten Gefühl)
 // Verwendung: <ParallaxEbene geschwindigkeit={0.3}> Element </ParallaxEbene>

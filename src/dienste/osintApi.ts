@@ -335,7 +335,7 @@ export interface BildErgebnis {
 // ─── API-Fehler-Klasse ────────────────────────────────────────────
 
 export type FehlerArt =
-  | "netzwerk"      // DNS, TCP, TLS — connection-level
+  | "netzwerk"      // DNS, TCP, TLS, connection-level
   | "timeout"       // AbortController hit
   | "rate_limit"    // 429
   | "server"        // 5xx
@@ -365,9 +365,9 @@ const ANFRAGE_TIMEOUT_LANG_MS = 75_000;      // Vollscan / Orchestrator (600+ Pl
 const MAX_VERSUCHE = 3;                      // 1 initial + 2 Retries
 const BACKOFF_BASIS_MS = 500;                // 500ms → 1000ms → 2000ms
 
-// Endpoints die deutlich länger laufen — bekommen großzügiges Timeout.
+// Endpoints die deutlich länger laufen, bekommen großzügiges Timeout.
 const LANGE_ENDPOINTS = new Set([
-  "/benutzername",      // 600+ Plattform-Pings, ~20–30s typisch
+  "/benutzername",      // 600+ Plattform-Pings, ~20-30s typisch
   "/orchestrator",      // alle Module parallel + Graph-Aufbau
   "/email-recon",       // 7 Quellen parallel, kann auch >15s ziehen
   "/soziale-praesenz",  // ~14 Plattformen parallel (offen + walled)
@@ -734,7 +734,7 @@ export interface OrchestratorErgebnis {
 // ─── Neue API-Funktionen ──────────────────────────────────────────
 
 /**
- * Shodan InternetDB Recon — kostenlos, kein Key.
+ * Shodan InternetDB Recon, kostenlos, kein Key.
  * Liefert offene Ports, CVEs, Tags für eine IP oder Domain.
  */
 export async function shodanAbfragen(ziel: string): Promise<ShodanErgebnis> {
@@ -792,7 +792,7 @@ export interface CensysErgebnis {
 }
 
 /**
- * Censys Platform Host-Recon (key-gated) — Komplement zu Shodan.
+ * Censys Platform Host-Recon (key-gated), Komplement zu Shodan.
  * Liefert Services (Port/Protokoll), Standort, Autonomous System,
  * WHOIS-Organisation inkl. Abuse-Kontakten und Reverse-DNS.
  */
@@ -820,7 +820,7 @@ export async function searchAggregator(
 }
 
 /**
- * SpiderFoot-Style Orchestrator — Vollanalyse mit automatischer Typ-Erkennung.
+ * SpiderFoot-Style Orchestrator, Vollanalyse mit automatischer Typ-Erkennung.
  */
 export async function orchestrator(
   eingabe: string,
@@ -916,7 +916,7 @@ export interface IpIntelErgebnis {
 }
 
 /**
- * Subdomain-Recon — keyless, multi-source (crt.sh + Wayback + CommonCrawl).
+ * Subdomain-Recon, keyless, multi-source (crt.sh + Wayback + CommonCrawl).
  * Mit aufloesen=true werden bis zu 75 Subdomains live A-Record-aufgelöst.
  */
 export async function subdomainsFinden(
@@ -927,7 +927,7 @@ export async function subdomainsFinden(
 }
 
 /**
- * IP-Intel via RIPEstat (keyless) — Routing, AS-Holder, Prefix, Abuse-Kontakt.
+ * IP-Intel via RIPEstat (keyless), Routing, AS-Holder, Prefix, Abuse-Kontakt.
  * Akzeptiert IP-Adresse oder Domain.
  */
 export async function ipIntelAbfragen(ziel: string): Promise<IpIntelErgebnis> {
@@ -996,7 +996,7 @@ export interface SozialePraesenzErgebnis {
 }
 
 /**
- * Soziale Präsenz zu einem Benutzernamen — offene Plattformen (echte Daten via
+ * Soziale Präsenz zu einem Benutzernamen, offene Plattformen (echte Daten via
  * freie APIs) + Walled Gardens (Existenz/Link/Dork, kein Scraping) + WhatsMyName-
  * Breitenscan. `vollscan=true` scannt 600+ Plattformen (langsamer).
  */

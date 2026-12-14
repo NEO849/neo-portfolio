@@ -2,7 +2,7 @@
 // BAUSTEIN: AufklappIndikator
 // Der EINE Aufklapp-Indikator der ganzen Website (Plus → Kreuz).
 // Ein Akzent-„Chip": abgerundetes Feld mit leichter Füllung + dünnem,
-// farbigem Rahmen NUR unten + links (Eck-Klammer) — ein Vollrahmen wirkt
+// farbigem Rahmen NUR unten + links (Eck-Klammer), ein Vollrahmen wirkt
 // zu präsent; oben + rechts bleiben offen. Drei Zustände, klar unterscheidbar:
 //   zu            → dezente Eck-Klammer + Hauch Füllung
 //   zu + Hover    → Klammer/Füllung heller (group-hover der Karte)
@@ -19,7 +19,7 @@ import { motion } from "framer-motion";
 interface AufklappIndikatorProps {
   /** true = ausgeklappt (zeigt „×"). */
   offen: boolean;
-  /** RGB-Tripel ohne Klammern, z.B. "79, 124, 251" — Rahmen & Füllung. */
+  /** RGB-Tripel ohne Klammern, z.B. "201, 139, 60", Rahmen & Füllung. */
   lichtfarbe: string;
   /** CSS-Farbe (Hex oder rgb()) für das Glyph. */
   akzentFarbe: string;

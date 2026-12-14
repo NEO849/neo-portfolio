@@ -1,7 +1,7 @@
 // ═══════════════════════════════════════════════════════════════════
 // BAUSTEIN: AudioPegel
 // Sieben Balken wie im echten voice-bridge-Visualizer (weiß, über dem
-// Orb). Während der Aufnahme schwingen sie simuliert — kein echtes
+// Orb). Während der Aufnahme schwingen sie simuliert, kein echtes
 // Mikrofon nötig. Reduzierte Bewegung → ruhige, statische Balken.
 // ═══════════════════════════════════════════════════════════════════
 

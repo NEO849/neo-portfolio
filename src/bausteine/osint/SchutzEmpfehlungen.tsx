@@ -1,7 +1,7 @@
 // ═══════════════════════════════════════════════════════════════════
 // BAUSTEIN: SchutzEmpfehlungen
-// Der defensive Mehrwert: zeigt — NUR wenn ein echtes Sicherheitsproblem
-// vorliegt (Gating im aufrufenden View) — als EINE ausklappbare Card, was
+// Der defensive Mehrwert: zeigt, NUR wenn ein echtes Sicherheitsproblem
+// vorliegt (Gating im aufrufenden View), als EINE ausklappbare Card, was
 // man konkret dagegen tun kann (priorisierte, kategorisierte Maßnahmen).
 // Reine Darstellung; die Logik liegt im Backend (werkzeug schutz_empfehlungen).
 // Visuell konsistent zur ErgebnisUebersicht (Glas + Severity-Farbwelt).

@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════
-// BAUSTEIN: StatusKarte — Live-Systemstatus ALLER OSINT-Werkzeuge
+// BAUSTEIN: StatusKarte, Live-Systemstatus ALLER OSINT-Werkzeuge
 // Vollständige, gruppierte Tool-Übersicht mit ECHTEM Live-Status pro Tool
 // (aus /gesundheit) + innovativen Animationen: gestaffeltes „Hochfahren",
 // gezeichnete Häkchen, einmalige Scan-Linie, pulsierende Live-Punkte.
@@ -72,7 +72,7 @@ function ToolZeile({ tool, ok, index }: { tool: ToolDef; ok: boolean; index: num
         ok ? "border-white/[0.06] bg-white/[0.02]" : "border-signal-rot/30 bg-signal-rot/[0.06]"
       }`}
     >
-      {/* Kopf: Name + Live — Klick zeigt die Quellen */}
+      {/* Kopf: Name + Live, Klick zeigt die Quellen */}
       <button type="button" onClick={() => setOffen((o) => !o)} aria-expanded={offen}
         className="w-full flex items-center gap-2.5 px-3 py-2 text-left transition-colors hover:bg-white/[0.02]">
         {ok ? <AnimiertesHaken verzoegerung={0.06 * index + 0.15} />
@@ -81,7 +81,7 @@ function ToolZeile({ tool, ok, index }: { tool: ToolDef; ok: boolean; index: num
         <span className={`font-mono text-[9px] uppercase tracking-wider flex-shrink-0 ${ok ? "text-signal-gruen/80" : "text-signal-rot"}`}>
           {ok ? "live" : "offline"}
         </span>
-        <span className="flex-shrink-0" style={{ color: "#6D7CFF" }} aria-hidden>
+        <span className="flex-shrink-0" style={{ color: "#c98b3c" }} aria-hidden>
           {offen ? (
             <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg>
           ) : (

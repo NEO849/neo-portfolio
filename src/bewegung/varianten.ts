@@ -31,7 +31,7 @@ export const FEDERN = {
 } as const;
 
 // ─── Inszenierung: Blur-to-Sharp Reveal ────────────────────────────
-// Inhalte treten aus Unschärfe in Fokus — ruhig, hochwertig, „teuer".
+// Inhalte treten aus Unschärfe in Fokus, ruhig, hochwertig, „teuer".
 export const UNSCHARF_REVEAL: Variants = {
   versteckt: { opacity: 0, y: 26, filter: "blur(10px)" },
   sichtbar: {
@@ -122,7 +122,7 @@ export const STAFFEL_KIND: Variants = {
 };
 
 // ─── Fokus: Text-Enthüllung ────────────────────────────────────────
-// Wörter erscheinen aus einer Clip-Maske heraus — kontrolliert & präzise
+// Wörter erscheinen aus einer Clip-Maske heraus, kontrolliert & präzise
 export const TEXTREVEAL_CONTAINER: Variants = {
   versteckt: {},
   sichtbar: {
@@ -178,7 +178,7 @@ export const NAV_UNTERLINE: Variants = {
 };
 
 // ─── Identität: Seiten-Übergang ───────────────────────────────────
-// Schnell + flüssig, als EINE Einheit (kein Kaskaden-Stagger — der wirkte
+// Schnell + flüssig, als EINE Einheit (kein Kaskaden-Stagger, der wirkte
 // langsam und unruhig). Kurzer Versatz + weiches Auslaufen = Profi-Gefühl,
 // nicht übertrieben. Mit AnimatePresence mode="wait": 0.13s Exit + 0.24s
 // Eingang ≈ 0.37s gesamt, subjektiv "sofort".

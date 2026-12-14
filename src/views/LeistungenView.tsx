@@ -1,31 +1,29 @@
 import { motion } from "framer-motion";
+import { GlanzTitel } from "../bewegung/GlanzTitel";
 import { LEISTUNGEN } from "../models/daten";
-import { AbschnittsTitel } from "../bausteine/AbschnittsTitel";
 import { InfoKarte } from "../bausteine/InfoKarte";
 import { KURVEN } from "../bewegung/varianten";
 import { zahlwort, grossErsterBuchstabe } from "../hilfsmittel/formatierung";
 
 // ═══════════════════════════════════════════════════════════════════
-// VIEW: Leistungen — "Was ich für Sie tue"
+// VIEW: Leistungen, "Was ich für Sie tue"
 // Konsistent zum Rest der Seite: AbschnittsTitel, InfoKarte, zentrale
 // Animations-Kurven, Scroll-Reveal mit gestaffeltem Delay.
 // ═══════════════════════════════════════════════════════════════════
 
-// Anzahl der Schwerpunkte direkt aus den Daten ableiten — so können Untertitel
+// Anzahl der Schwerpunkte direkt aus den Daten ableiten, so können Untertitel
 // und Karten nie auseinanderlaufen (Single Source of Truth).
 const LEISTUNGEN_UNTERTITEL =
-  `${grossErsterBuchstabe(zahlwort(LEISTUNGEN.length))} Schwerpunkte: Stabil, Sicher, ` +
-  `Effizient und Modular/Wartbar. Keine Werkzeug-Show, sondern Systeme und ` +
-  `Sicherheit, die im Alltag tragen.`;
+  `${grossErsterBuchstabe(zahlwort(LEISTUNGEN.length))} Schwerpunkte für Unternehmen, die KI und ` +
+  `Web-Anwendungen einsetzen. Jeweils mit klarem Ergebnis und Festpreis nach dem Scoping.`;
 
 export default function LeistungenView() {
   return (
-    <section id="leistungen" className="py-16 px-6 max-w-5xl mx-auto">
-      <AbschnittsTitel
-        prefix="> leistungen"
-        untertitel={LEISTUNGEN_UNTERTITEL}
-        klassen="mb-8"
-      />
+    <section id="leistungen" className="py-20 px-6 max-w-6xl mx-auto">
+      <div className="grid md:grid-cols-[1fr_2fr] gap-8 md:gap-16 mb-12 items-end">
+        <GlanzTitel klassen="font-display font-bold text-2xl md:text-[2rem] tracking-[-0.02em] leading-tight" kinder="Leistungen" />
+        <p className="text-white/60 leading-relaxed max-w-xl">{LEISTUNGEN_UNTERTITEL}</p>
+      </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {LEISTUNGEN.map((l, index) => (

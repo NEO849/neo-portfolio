@@ -28,9 +28,9 @@ const { PeekKarussell } = await import("../bausteine/PeekKarussell");
 // ─── Fixtures ───────────────────────────────────────────────────────
 
 const EINTRAEGE: PeekEintrag[] = [
-  { quelle: "/alpha.webp", titel: "Alpha", untertitel: "Erster", akzentFarbe: "#94a3b8" },
-  { quelle: "/beta.webp", titel: "Beta", untertitel: "Zweiter", akzentFarbe: "#4f7cfb" },
-  { quelle: "/gamma.webp", titel: "Gamma", untertitel: "Dritter", akzentFarbe: "#8aa0c8" },
+  { quelle: "/alpha.webp", titel: "Alpha", untertitel: "Erster", akzentFarbe: "#a39b8f" },
+  { quelle: "/beta.webp", titel: "Beta", untertitel: "Zweiter", akzentFarbe: "#c98b3c" },
+  { quelle: "/gamma.webp", titel: "Gamma", untertitel: "Dritter", akzentFarbe: "#a39b8f" },
 ];
 
 beforeEach(() => {

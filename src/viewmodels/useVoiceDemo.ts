@@ -5,7 +5,7 @@
 // Maschine, Transkription, Injektions-Status (sent/queued/skipped),
 // Queue + Drain, History, Session-Wahl, Sprache, auto-Enter,
 // Einstellungs- und Detail-Dialog, mobile Seitenleiste. Kein Backend,
-// kein Mikrofon — alles deterministisch im Browser.
+// kein Mikrofon, alles deterministisch im Browser.
 // ═══════════════════════════════════════════════════════════════════
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -216,7 +216,7 @@ export function useVoiceDemo(): VoiceDemoSteuerung {
   }, []);
 
   const historieAktualisieren = useCallback(() => {
-    // Simuliert den Refresh-Button — feuert die Einblend-Animation neu.
+    // Simuliert den Refresh-Button, feuert die Einblend-Animation neu.
     setHistory((vorher) => [...vorher]);
   }, []);
 

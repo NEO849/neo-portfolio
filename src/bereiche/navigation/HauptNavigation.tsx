@@ -42,13 +42,23 @@ export function HauptNavigation() {
             to="/"
             className="font-mono text-sm tracking-widest transition-colors duration-200 group"
           >
-            <span className="text-white/65 group-hover:text-white/85">FREE DATA </span>
-            <span className="text-akzent-400 group-hover:text-akzent-300 transition-colors">Solutions</span>
+            <span aria-hidden className="inline-block w-2 h-2 bg-akzent-400 mr-2.5 align-middle" />
+            <span className="text-white/90 group-hover:text-white font-semibold">FREE DATA </span>
+            <span className="text-white/55 group-hover:text-white/75 transition-colors">Solutions</span>
           </Link>
 
           {/* Desktop-Navigation */}
-          <ul className="hidden md:flex items-center gap-0.5" role="navigation">
-            {NAV_EINTRAEGE.map((eintrag) => (
+          <ul className="hidden lg:flex items-center gap-0.5" role="navigation">
+            {NAV_EINTRAEGE.map((eintrag) => eintrag.aufruf ? (
+              <li key={eintrag.pfad} className="ml-3">
+                <NavLink
+                  to={eintrag.pfad}
+                  className="inline-flex items-center px-4 py-2 text-sm font-semibold rounded-md bg-akzent-400 text-grund-950 hover:bg-akzent-300 transition-colors duration-200"
+                >
+                  {eintrag.label}
+                </NavLink>
+              </li>
+            ) : (
               <li key={eintrag.pfad}>
                 <NavLink
                   to={eintrag.pfad}
@@ -68,7 +78,7 @@ export function HauptNavigation() {
                       {isActive && (
                         <motion.div
                           layoutId="nav-indikator"
-                          className="absolute bottom-0 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-akzent-400"
+                          className="absolute bottom-0 left-1/2 -translate-x-1/2 w-4 h-px bg-akzent-400"
                           transition={{ type: "spring", stiffness: 380, damping: 30 }}
                         />
                       )}
@@ -84,7 +94,7 @@ export function HauptNavigation() {
             onClick={mobileMenuToggle}
             aria-label={mobileMenuOffen ? "Menü schließen" : "Menü öffnen"}
             aria-expanded={mobileMenuOffen}
-            className="md:hidden w-10 h-10 flex flex-col items-center justify-center gap-[5px] rounded-lg hover:bg-white/5 transition"
+            className="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-[5px] rounded-lg hover:bg-white/5 transition"
           >
             <motion.span
               animate={mobileMenuOffen ? { rotate: 45, y: 7 } : { rotate: 0, y: 0 }}

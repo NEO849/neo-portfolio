@@ -103,7 +103,7 @@ export function Routen() {
       {/*
         Der pathname-Key MUSS auf dem direkten AnimatePresence-Kind sitzen,
         damit die Exit-Animationen (SEITEN_EINGANG.verlassen) feuern. Liegt er
-        — wie früher — auf <Routes> innerhalb von <Suspense>, ist das stabile
+       , wie früher, auf <Routes> innerhalb von <Suspense>, ist das stabile
         <Suspense> das direkte Kind und AnimatePresence sieht nie einen
         Key-Wechsel → kein Exit. `location={ort}` bleibt auf <Routes>, damit die
         ausgehende (eingefrorene) Seite während des Exits ihre alte Route rendert.

@@ -1,15 +1,15 @@
 // ═══════════════════════════════════════════════════════════════════
 // BAUSTEIN: GlassTabs
-// Wiederverwendbare Tab-Leiste — zwei Modi:
+// Wiederverwendbare Tab-Leiste, zwei Modi:
 //
 // scrollable=true (Default, SecurityView):
-//   · overflow-x-auto — scrollt wenn Summe der Buttons > Container
-//   · min-w-[80px] px-4 text-sm — kurze Labels passen nativ rein
+//   · overflow-x-auto, scrollt wenn Summe der Buttons > Container
+//   · min-w-[80px] px-4 text-sm, kurze Labels passen nativ rein
 //
 // scrollable=false (LaborView, lange Labels):
-//   · overflow-hidden am Container — kein Scroll möglich
-//   · min-w-0 am Button — Flex teilt Breite exakt gleich auf (1/n)
-//   · overflow-hidden am Button — Clip-Sicherheit wenn Text zu breit
+//   · overflow-hidden am Container, kein Scroll möglich
+//   · min-w-0 am Button, Flex teilt Breite exakt gleich auf (1/n)
+//   · overflow-hidden am Button, Clip-Sicherheit wenn Text zu breit
 //   · buttonClassName steuert Font + Padding: auf Mobile verkleinern
 //     bis Label sicher in den Slot passt (text-[11px] px-1.5)
 //   · Kein overflow-x-hidden-Ancestor (iOS Safari unterdrückt sonst Child-Scroll)

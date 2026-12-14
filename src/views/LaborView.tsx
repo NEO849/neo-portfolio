@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════
-// VIEW: Labor — Werkstatt-Ansicht
+// VIEW: Labor, Werkstatt-Ansicht
 //
 // Single Source of Truth: liest alle Daten aus models/daten.ts.
 // Konsistent zu SecurityView (Tab-System, GlassTabs, InfoKarte mit
@@ -66,8 +66,8 @@ export default function LaborView() {
             viewport={{ once: true }}
             transition={{ delay: i * 0.05, duration: 0.35, ease: EASE }}
           >
-            <InfoKarte lichtfarbe="79, 124, 251" klassen="px-2.5 py-3 text-center h-full" mitHoverAnimation={false}>
-              <div className="text-base mb-0.5 select-none">{stat.icon}</div>
+            <InfoKarte lichtfarbe="201, 139, 60" klassen="px-2.5 py-3 text-center h-full" mitHoverAnimation={false}>
+              <div aria-hidden className="w-1.5 h-1.5 bg-akzent-400/80 mb-1.5" />
               <div className="font-display text-lg font-bold text-white leading-none tabular-nums">{stat.wert}</div>
               <div className="text-[10px] text-white/40 leading-tight mt-1">{stat.label}</div>
             </InfoKarte>
@@ -147,7 +147,7 @@ export default function LaborView() {
 }
 
 // ═══════════════════════════════════════════════════════════════════
-// ACT 1 — Memory v2 (5-Tier-Architektur, Karten aufklappbar)
+// ACT 1, Memory v2 (5-Tier-Architektur, Karten aufklappbar)
 // ═══════════════════════════════════════════════════════════════════
 
 function MemoryAct() {
@@ -236,10 +236,10 @@ function MemoryAct() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
         {[
-          { titel: "HybridRAG-Abruf",  bsp: "BM25-Volltext, Wissens-Graph und Vektor-Embeddings (bge-m3), fusioniert per gewichtetem Reciprocal Rank Fusion, plus optionalem Cross-Encoder-Rerank.", rgb: "79, 124, 251" },
-          { titel: "Lern-Schleife",    bsp: "Lernt aus stillen Korrekturen, kalibriert die eigene Zuversicht und hemmt aktiv bekannte Sackgassen.",                                                  rgb: "167, 139, 250" },
+          { titel: "HybridRAG-Abruf",  bsp: "BM25-Volltext, Wissens-Graph und Vektor-Embeddings (bge-m3), fusioniert per gewichtetem Reciprocal Rank Fusion, plus optionalem Cross-Encoder-Rerank.", rgb: "201, 139, 60" },
+          { titel: "Lern-Schleife",    bsp: "Lernt aus stillen Korrekturen, kalibriert die eigene Zuversicht und hemmt aktiv bekannte Sackgassen.",                                                  rgb: "214, 163, 115" },
           { titel: "Self-Tuning",      bsp: "Ein Eval-Harness misst die Trefferquote (Recall@1); eine Grid-Search optimiert die Such-Gewichte automatisch.",                                          rgb: "34, 197, 94" },
-          { titel: "memDash",          bsp: "Responsives Terminal-Dashboard (Mac-Querformat bis iPhone-Hochformat), macht den Live-Zustand des Gedächtnisses Unicode-korrekt sichtbar.",            rgb: "138, 160, 200" },
+          { titel: "memDash",          bsp: "Responsives Terminal-Dashboard (Mac-Querformat bis iPhone-Hochformat), macht den Live-Zustand des Gedächtnisses Unicode-korrekt sichtbar.",            rgb: "163, 155, 143" },
         ].map((meta, i) => (
           <motion.div
             key={meta.titel}
@@ -263,12 +263,12 @@ function MemoryAct() {
 }
 
 // ═══════════════════════════════════════════════════════════════════
-// ACT 2 — MCP-Arsenal (22 MCPs in 4 Kategorien)
+// ACT 2, MCP-Arsenal (22 MCPs in 4 Kategorien)
 // ═══════════════════════════════════════════════════════════════════
 
 // Kurz-Labels für die MCP-Kategorie-Tabs auf Mobile (< md). Damit passen
 // alle vier Tabs ohne Scroll/Abschneiden in die Screen-Breite; ab md wird
-// das volle Label gezeigt. Nur Darstellung — die Auswahl-Logik nutzt
+// das volle Label gezeigt. Nur Darstellung, die Auswahl-Logik nutzt
 // weiterhin kat.kategorie als id.
 const MCP_KURZ: Record<string, string> = {
   "Recon & Intel":      "Recon",
@@ -304,7 +304,7 @@ function McpAct() {
         Haupt-Tableiste (eigener layoutId), damit beide Ebenen exakt
         konsistent wirken. scrollable=false → die vier Tabs teilen sich
         die Breite gleichmäßig (flex-1, min-w-0) und sind als 4er-Segment
-        immer vollständig sichtbar — kein horizontaler Overflow, kein
+        immer vollständig sichtbar, kein horizontaler Overflow, kein
         Scrollen. Auf Mobile (< md) kurze Labels, ab md das volle Label.
       */}
       <GlassTabs
@@ -394,7 +394,7 @@ function McpAct() {
 }
 
 // ═══════════════════════════════════════════════════════════════════
-// ACT 3 — Auto-Workflows (Timers + Services, aufklappbar)
+// ACT 3, Auto-Workflows (Timers + Services, aufklappbar)
 // ═══════════════════════════════════════════════════════════════════
 
 function WorkflowsAct() {
@@ -416,7 +416,7 @@ function WorkflowsAct() {
         </p>
       </header>
 
-      {/* Timers — alle in Akzent-Indigo, Section-Header mit farbigem Dot */}
+      {/* Timers, alle in Akzent-Indigo, Section-Header mit farbigem Dot */}
       <section>
         <h4 className="font-display text-sm font-bold text-white/80 mb-3 flex items-center gap-2 uppercase tracking-[0.16em]">
           <span className="w-1.5 h-1.5 rounded-full bg-akzent-400 flex-shrink-0" aria-hidden="true" />
@@ -436,7 +436,7 @@ function WorkflowsAct() {
         </div>
       </section>
 
-      {/* Services — alle in Cyber-Cyan, Section-Header mit farbigem Dot */}
+      {/* Services, alle in Cyber-Cyan, Section-Header mit farbigem Dot */}
       <section>
         <h4 className="font-display text-sm font-bold text-white/80 mb-3 flex items-center gap-2 uppercase tracking-[0.16em]">
           <span className="w-1.5 h-1.5 rounded-full bg-cyber-400 flex-shrink-0" aria-hidden="true" />
@@ -474,7 +474,7 @@ function WorkflowRow({ workflow, delay, offen, onToggle }: WorkflowRowProps) {
       viewport={{ once: true, margin: "-20px" }}
       transition={{ delay, duration: 0.35, ease: EASE }}
     >
-      {/* Konsistenz: KEIN borderLeft mehr — alle Cards identisch.
+      {/* Konsistenz: KEIN borderLeft mehr, alle Cards identisch.
           Kritische Workflows werden durch ein Glow am Dot markiert. */}
       <InfoKarte
         lichtfarbe={workflow.farbeRgb}
@@ -492,11 +492,11 @@ function WorkflowRow({ workflow, delay, offen, onToggle }: WorkflowRowProps) {
             Die Icon-Spalte hat konstante Breite (w-5) und sitzt ganz rechts.
             Dadurch liegt die rechte Kante der Cadence-Badge in JEDER Zeile auf
             derselben X-Position (die 1fr-Namensspalte fängt die variable
-            Badge-Breite ab) — saubere, ruhige rechte Badge-Spalte ohne
+            Badge-Breite ab), saubere, ruhige rechte Badge-Spalte ohne
             margin-Hacks und ohne fixe Badge-Breite.
           */}
           <div className="grid grid-cols-[minmax(0,1fr)_auto_auto] items-center gap-3">
-            {/* Spalte 1 — Dot + Name + Output (als Unterzeile) */}
+            {/* Spalte 1, Dot + Name + Output (als Unterzeile) */}
             <div className="flex items-center gap-2.5 min-w-0">
               <span
                 className="w-1.5 h-1.5 rounded-full flex-shrink-0"
@@ -511,7 +511,7 @@ function WorkflowRow({ workflow, delay, offen, onToggle }: WorkflowRowProps) {
                 <div className="text-[11px] text-white/50 truncate mt-0.5">→ {workflow.output}</div>
               </div>
             </div>
-            {/* Spalte 2 — Cadence-Badge (Chip-Pattern, rechte Kante bündig) */}
+            {/* Spalte 2, Cadence-Badge (Chip-Pattern, rechte Kante bündig) */}
             <span
               className="font-mono text-[10px] px-1.5 py-0.5 rounded-md tabular-nums whitespace-nowrap leading-none flex-shrink-0"
               style={{
@@ -522,7 +522,7 @@ function WorkflowRow({ workflow, delay, offen, onToggle }: WorkflowRowProps) {
             >
               {workflow.cadence}
             </span>
-            {/* Spalte 3 — Icon-Slot mit konstanter Breite (stabile rechte Kante) */}
+            {/* Spalte 3, Icon-Slot mit konstanter Breite (stabile rechte Kante) */}
             <div className="w-7 flex justify-center flex-shrink-0">
               {workflow.details && (
                 <AufklappIndikator
@@ -562,7 +562,7 @@ function WorkflowRow({ workflow, delay, offen, onToggle }: WorkflowRowProps) {
 }
 
 // ═══════════════════════════════════════════════════════════════════
-// ACT 4 — Slash-Commands + Custom Skills (11 + 11)
+// ACT 4, Slash-Commands + Custom Skills (11 + 11)
 // ═══════════════════════════════════════════════════════════════════
 
 function CommandsAct() {
@@ -587,7 +587,7 @@ function CommandsAct() {
         </p>
       </header>
 
-      {/* Slash-Commands — Section-Header mit farbigem Dot statt Glyph */}
+      {/* Slash-Commands, Section-Header mit farbigem Dot statt Glyph */}
       <section>
         <h4 className="font-display text-sm font-bold text-white/80 mb-3 flex items-center gap-2 uppercase tracking-[0.16em]">
           <span className="w-1.5 h-1.5 rounded-full bg-akzent-400 flex-shrink-0" aria-hidden="true" />
@@ -622,7 +622,7 @@ function CommandsAct() {
         </div>
       </section>
 
-      {/* Custom Skills — Section-Header mit farbigem Dot statt Glyph */}
+      {/* Custom Skills, Section-Header mit farbigem Dot statt Glyph */}
       <section>
         <h4 className="font-display text-sm font-bold text-white/80 mb-3 flex items-center gap-2 uppercase tracking-[0.16em]">
           <span className="w-1.5 h-1.5 rounded-full bg-cyber-400 flex-shrink-0" aria-hidden="true" />
@@ -663,9 +663,9 @@ function CommandsAct() {
 function CommandRow({ cmd, delay }: { cmd: typeof SLASH_COMMANDS[number]; delay: number }) {
   // Konsistenz: gleiche Karten-Anatomie wie die MCP-Karten (Dot + Name +
   // Beschreibung). Alle Slash-Cards in Akzent-Indigo. Der Pflicht-Charakter
-  // der Submit-Pipeline steht bereits im Sektions-Eyebrow — kein lautes
+  // der Submit-Pipeline steht bereits im Sektions-Eyebrow, kein lautes
   // rotes Badge pro Zeile, das aus dem Farbschema fällt.
-  const rgb = "79, 124, 251";
+  const rgb = "201, 139, 60";
   return (
     <motion.div
       initial={{ opacity: 0, y: 6 }}
@@ -691,7 +691,7 @@ function CommandRow({ cmd, delay }: { cmd: typeof SLASH_COMMANDS[number]; delay:
 }
 
 function SkillRow({ skill, delay }: { skill: typeof CUSTOM_SKILLS[number]; delay: number }) {
-  const rgb = skill.gruppe === "master-skill" ? "138, 160, 200" : "122, 162, 255";
+  const rgb = skill.gruppe === "master-skill" ? "163, 155, 143" : "224, 166, 90";
   return (
     <motion.div
       initial={{ opacity: 0, y: 6 }}

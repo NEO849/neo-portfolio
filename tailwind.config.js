@@ -9,12 +9,14 @@ export default {
         body: ['"Inter"', 'system-ui', 'sans-serif'],
       },
       colors: {
-        // Tiefes Navy/Graphit — Premium-Materialbasis
-        grund: { 950: '#070a12', 900: '#0b0f1a', 800: '#141a28', 700: '#1d2536' },
-        // EIN Akzent: Azur-Blau (Vertrauen/Technologie, nicht Neon)
-        akzent: { 300: '#a9c4ff', 400: '#7aa2ff', 500: '#4f7cfb', 600: '#3b62e6', 700: '#2f4fc4' },
-        // "cyber" entneont → gedämpftes Stahlblau (Alt-Verwendungen softening)
-        cyber: { 400: '#8aa0c8', 500: '#5b6f99' },
+        // Warmes Graphit (Hausstil "Machined Graphite", warmer Unterton).
+        // Je höher die Ebene, desto heller: 950 Grund → 700 erhabene Fläche.
+        grund: { 950: '#0d0c0b', 900: '#131210', 800: '#1b1a17', 700: '#25231f', 600: '#302d28' },
+        // EIN Akzent: gedämpfter Bernstein (Sättigung < 80 %). Bewusst KEIN
+        // Blau/Lila-Glow — das ist der typische KI-Webseiten-Look.
+        akzent: { 200: '#f3e2c8', 300: '#ecc489', 400: '#e0a65a', 500: '#c98b3c', 600: '#a8712d', 700: '#865923' },
+        // "cyber" → neutrales Warmgrau (Alt-Verwendungen ohne Blaustich)
+        cyber: { 400: '#a39b8f', 500: '#776f64' },
         signal: { rot: '#f1646c', gelb: '#f5b544', gruen: '#34d399' },
       },
       boxShadow: {
@@ -24,12 +26,20 @@ export default {
         'tief-3': '0 12px 32px rgba(0,0,0,0.34), 0 4px 10px rgba(0,0,0,0.22)',
         'tief-4': '0 24px 64px rgba(0,0,0,0.42), 0 8px 20px rgba(0,0,0,0.24)',
         // Akzent-Aura — sehr subtil, kein Neon
-        'aura': '0 0 0 1px rgba(79,124,251,0.14), 0 20px 60px rgba(79,124,251,0.08)',
+        'aura': '0 0 0 1px rgba(201,139,60,0.16), 0 20px 60px rgba(0,0,0,0.35)',
       },
+      // Kantige Radius-Skala (Hausstil): nichts über 8px, keine weichen Kissen.
+      // Überschreibt bewusst die Tailwind-Standards, damit ALLE Alt-Klassen
+      // (rounded-xl/2xl/3xl) seitenweit mitziehen. rounded-full bleibt für Punkte.
       borderRadius: {
-        'xl2': '1.125rem',
-        '2xl2': '1.375rem',
-        '3xl2': '1.75rem',
+        'md': '4px',
+        'lg': '4px',
+        'xl': '6px',
+        '2xl': '8px',
+        '3xl': '8px',
+        'xl2': '6px',
+        '2xl2': '8px',
+        '3xl2': '8px',
       },
       transitionTimingFunction: {
         sanft: 'cubic-bezier(0.25, 0.1, 0.25, 1)',

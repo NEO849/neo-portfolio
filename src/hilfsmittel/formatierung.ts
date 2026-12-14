@@ -38,7 +38,7 @@ export function warte(millisekunden: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, millisekunden));
 }
 
-// Deutsche Grundzahlwörter 0–12 — für Fließtext, der eine Anzahl aus den
+// Deutsche Grundzahlwörter 0-12, für Fließtext, der eine Anzahl aus den
 // Daten ableitet (Single Source of Truth statt hartkodierter Zahl).
 const ZAHLWOERTER: readonly string[] = [
   "null", "eins", "zwei", "drei", "vier", "fünf", "sechs",
@@ -46,7 +46,7 @@ const ZAHLWOERTER: readonly string[] = [
 ];
 
 /**
- * Wandelt eine kleine Zahl in ihr deutsches Wort (0–12, kleingeschrieben).
+ * Wandelt eine kleine Zahl in ihr deutsches Wort (0-12, kleingeschrieben).
  * Außerhalb des Bereichs wird die Ziffer als String zurückgegeben.
  */
 export function zahlwort(zahl: number): string {

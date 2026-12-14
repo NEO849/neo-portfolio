@@ -1,20 +1,26 @@
 // ═══════════════════════════════════════════════════════════════════
-// SEITE: StartSeite — Route: /
-// Montiert die Hero-Sektion und weitere Start-Inhalte.
+// SEITE: StartSeite, Route: /
+// Firmenauftritt: Hero (Live-Karte) → Leistungen → Ablauf → Belege →
+// Grundsätze → Ansprechpartner + Aufruf. Reihenfolge aus der Recherche
+// zu konvertierenden Security-Anbieterseiten (Dez. 2026).
 // ═══════════════════════════════════════════════════════════════════
 
 import { motion } from "framer-motion";
 import { SEITEN_EINGANG } from "../bewegung/varianten";
 import { SeitenMeta } from "../bausteine/SeitenMeta";
-import HeroView from "../views/HeroView";
+import FirmaHeroView from "../views/firma/FirmaHeroView";
 import LeistungenView from "../views/LeistungenView";
+import AblaufView from "../views/firma/AblaufView";
+import BelegeView from "../views/firma/BelegeView";
+import GrundsaetzeView from "../views/firma/GrundsaetzeView";
+import AnsprechpartnerView from "../views/firma/AnsprechpartnerView";
 
 export default function StartSeite() {
   return (
     <>
       <SeitenMeta
-        titel="Sichere KI-Automation & KI-automatisierte Pentests"
-        beschreibung="FREE DATA Solutions: Michael Fleps aus Nürnberg baut KI-Automation, sichert KI-Systeme ab und prüft sie mit KI-automatisierten Pentests — aus einer Hand. Remote im DACH-Raum."
+        titel="Penetrationstests, KI-Sicherheit & sichere Automation aus Nürnberg"
+        beschreibung="FREE DATA Solutions prüft Web-Anwendungen, APIs und KI-Systeme mit dem Blick des Angreifers. Festpreis nach Scoping, schriftliche Freigabe, Bericht mit Behebung und Nachtest. Inhabergeführt aus Nürnberg."
         pfad="/"
       />
       <motion.div
@@ -23,8 +29,12 @@ export default function StartSeite() {
         animate="sichtbar"
         exit="verlassen"
       >
-        <HeroView />
+        <FirmaHeroView />
         <LeistungenView />
+        <AblaufView />
+        <BelegeView />
+        <GrundsaetzeView />
+        <AnsprechpartnerView />
       </motion.div>
     </>
   );

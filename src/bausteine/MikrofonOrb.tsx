@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════
 // BAUSTEIN: MikrofonOrb
-// 1:1-Nachbau des echten voice-bridge-Orbs — drei Zustände mit den
+// 1:1-Nachbau des echten voice-bridge-Orbs, drei Zustände mit den
 // Original-Radialverläufen, Halo-Ringen und dem Mikrofon-Icon. Während
 // der Aufnahme legen sich die Audio-Balken über den Orb. Größe und Glow
 // skalieren responsiv (clamp), damit der Orb auf dem iPhone kompakter

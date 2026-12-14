@@ -17,12 +17,12 @@ const KATEGORIE_CFG: Record<ZeitstrahlKat, {
   akzentFarbe: string;
   label: string;
 }> = {
-  beruf:         { lichtfarbe: "79, 124, 251",  akzentFarbe: "#7aa2ff", label: "Beruf"         },
-  teamarbeit:    { lichtfarbe: "167, 139, 250", akzentFarbe: "#a78bfa", label: "Praxis"        },
-  infrastruktur: { lichtfarbe: "56, 189, 248",  akzentFarbe: "#38bdf8", label: "Infrastruktur" },
-  bildung:       { lichtfarbe: "138, 160, 200",  akzentFarbe: "#8aa0c8", label: "Bildung"       },
+  beruf:         { lichtfarbe: "201, 139, 60",  akzentFarbe: "#e0a65a", label: "Beruf"         },
+  teamarbeit:    { lichtfarbe: "214, 163, 115", akzentFarbe: "#d6a373", label: "Praxis"        },
+  infrastruktur: { lichtfarbe: "201, 139, 60",  akzentFarbe: "#c98b3c", label: "Infrastruktur" },
+  bildung:       { lichtfarbe: "163, 155, 143",  akzentFarbe: "#a39b8f", label: "Bildung"       },
   entwicklung:   { lichtfarbe: "52, 211, 153",  akzentFarbe: "#34d399", label: "Entwicklung"   },
-  security:      { lichtfarbe: "148, 163, 184", akzentFarbe: "#94a3b8", label: "Security"      },
+  security:      { lichtfarbe: "163, 155, 143", akzentFarbe: "#a39b8f", label: "Security"      },
   eigenbau:      { lichtfarbe: "251, 146, 60",  akzentFarbe: "#fb923c", label: "Eigenbau"      },
 };
 
@@ -58,7 +58,7 @@ export default function UeberMichView() {
         klassen="mb-7"
       />
 
-      {/* Lead-Statement mit Shine-Effekt — die Positionierung in einem Satz,
+      {/* Lead-Statement mit Shine-Effekt, die Positionierung in einem Satz,
           gleicher hochwertiger Effekt wie die Überschriften der anderen Views. */}
       <motion.div
         variants={STATISCHE_TEXTKARTE}
@@ -83,7 +83,7 @@ export default function UeberMichView() {
         viewport={{ once: true, margin: "-40px" }}
         className="mb-4"
       >
-        <InfoKarte lichtfarbe="79, 124, 251" klassen="p-6 md:p-8">
+        <InfoKarte lichtfarbe="201, 139, 60" klassen="p-6 md:p-8">
           <div className="flex items-center gap-2 mb-4">
             <span className="font-mono text-[11px] text-akzent-400/55">› profil</span>
             <div className="h-px flex-1 bg-white/[0.04]" />
@@ -111,7 +111,7 @@ export default function UeberMichView() {
         transition={{ delay: 0.1 }}
         className="mb-14"
       >
-        <InfoKarte lichtfarbe="138, 160, 200" mitHoverAnimation={false} klassen="p-5">
+        <InfoKarte lichtfarbe="163, 155, 143" mitHoverAnimation={false} klassen="p-5">
           <div className="flex items-center gap-2 mb-3">
             <span className="font-mono text-[11px] text-cyber-400/50">› außerhalb_der_technik</span>
             <div className="h-px flex-1 bg-white/[0.04]" />

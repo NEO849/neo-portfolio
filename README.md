@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="public/assets/free-data-logo-v2.png" alt="FREE DATA Solutions" width="820">
+<img src="public/medien/heldenbild.png" alt="FREE DATA Solutions: Sicherheit für KI-Systeme und Web-Anwendungen" width="900">
 
-### Portfolio &amp; OSINT-Analyseplattform
+### Firmenwebseite &amp; OSINT-Analyseplattform
 
-**KI-Automation · gehärtete Linux-Infrastruktur · Security mit Angreifer-Blick**
+**Penetrationstests · KI-Sicherheit · sichere Automation · Nürnberg**
 
 Eine in Eigenregie gebaute Web-Anwendung mit einer echten, live betriebenen
 OSINT-Intelligence-Suite — vom React-Frontend bis zur gehärteten FastAPI auf eigenem Server.
 
-[![Live](https://img.shields.io/badge/live-www.f3--data--solutions.com-4f7cfb?style=flat-square)](https://www.f3-data-solutions.com)
+[![Live](https://img.shields.io/badge/live-www.f3--data--solutions.com-c98b3c?style=flat-square)](https://www.f3-data-solutions.com)
 [![React](https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev)
@@ -26,7 +26,7 @@ OSINT-Intelligence-Suite — vom React-Frontend bis zur gehärteten FastAPI auf 
 ## Über das Projekt
 
 `neo-portfolio` ist die Codebasis hinter **[www.f3-data-solutions.com](https://www.f3-data-solutions.com)** —
-dem persönlichen Portfolio von **Michael Fleps** (FREE DATA Solutions, Nürnberg).
+der Firmenwebseite von **FREE DATA Solutions** (Inhaber Michael Fleps, Nürnberg).
 
 Es ist bewusst kein Baukasten-Template, sondern eine durchgehend selbst entwickelte Anwendung mit
 zwei Herzstücken:
@@ -38,6 +38,23 @@ zwei Herzstücken:
 
 > Alle OSINT-Werkzeuge arbeiten ausschließlich mit **öffentlich zugänglichen** Quellen, ohne dauerhafte
 > Speicherung und mit maschinenlesbarer DSGVO-Transparenz je Werkzeug.
+
+### Neu: Firmenauftritt (Branch `feat/firmenauftritt`)
+
+| Bereich | Was | Wo |
+|---|---|---|
+| **Live-Angriffsflächen-Karte** | Interaktiver Hero: Eine Prüf-Linse folgt der Maus (mobil: Automatik-Bahn) über ein Netz aus Systemen, erfasste Knoten werden geprüft, Befunde bekommen ein Fadenkreuz. Zähler kommen direkt aus der Simulation. Canvas 2D, pausiert unsichtbar, `prefers-reduced-motion` = statisches Bild. | `src/bausteine/AngriffsflaechenKarte.tsx`, `src/hilfsmittel/pruefLinse.ts` |
+| **Systemfilm (Remotion)** | Deterministischer 12-s-Loop (`medien/systemfilm/export/systemfilm.mp4`) + README-Hero + Social-Vorschau aus **derselben Netz-Logik** wie die Live-Karte. Ein Befehl rendert alles, mit Protokoll und Abnahme. | `medien/systemfilm/` (`bash rendern.sh`), `src/hilfsmittel/angriffsflaeche.ts` |
+| **Firmen-Startseite** | Hero → Leistungen → Ablauf (5 Phasen, BSI-orientiert) → Belege (aus Referenz-Daten berechnet) → Grundsätze → Ansprechpartner + Aufruf. Kein Profilbild auf der Startseite (klein im Impressum). | `src/views/firma/`, `src/models/firmaDaten.ts` |
+| **Design-System** | Warmes Graphit + **ein** Bernstein-Akzent, kantige Radien (max. 8 px), kein Blau/Lila-Glow, kein Verlaufstext, Auswahl/Scrollbalken/Fokus mitgethemt. Zentral über Tokens, alle Unterseiten ziehen mit. | `tailwind.config.js`, `src/gestaltung/global.css` |
+| **Protokoll & Fehlermanagement** | Strukturiertes Logging (Stufen, Bereich, Sitzungs-ID, Ringpuffer 200), PII-/Token-Maskierung, globale Überwachung (Laufzeit, Promise, Ressourcen, CSP, Stale-Chunks), Fehler-Referenz `F-XXXX` in der Fehlergrenze. Debug: `window.__protokoll.eintraege()`. | `src/dienste/protokoll.ts`, `src/dienste/fehlerUeberwachung.ts` |
+
+```bash
+# Systemfilm + Standbilder neu rendern (Ausgabe: public/medien/)
+cd medien/systemfilm && npm ci && bash rendern.sh
+# Vorschau-Build mit Hash-Routing (statisches Hosting ohne Rewrites)
+VITE_ROUTER=hash npm run build
+```
 
 ### Inhalt
 
