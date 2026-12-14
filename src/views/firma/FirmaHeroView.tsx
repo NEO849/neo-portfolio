@@ -6,7 +6,7 @@
 // dem Remotion-Systemfilm liegt darunter (sofort sichtbar, auch ohne JS).
 // ═══════════════════════════════════════════════════════════════════
 
-import { useRef, useState } from "react";
+import { lazy, Suspense, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { FIRMA, VERSPRECHEN } from "../../models/firmaDaten";
@@ -15,6 +15,11 @@ import { GlanzTitel } from "../../bewegung/GlanzTitel";
 import { useBewegungErlaubt } from "../../bewegung/hooks/useBewegungErlaubt";
 import { useMedienAbfrage } from "../../bewegung/hooks/useMedienAbfrage";
 import { AngriffsflaechenKarte, type KartenZaehler } from "../../bausteine/AngriffsflaechenKarte";
+import { hatWebGL } from "../../bausteine/raum3d/webgl";
+
+// Der 3D-Prüfstand (three.js) wird nur bei Bedarf geladen → eigener Chunk,
+// die Startseite bleibt leicht.
+const Pruefstand3D = lazy(() => import("../../bausteine/raum3d/Pruefstand3D"));
 
 const einblenden = (verzoegerung: number) => ({
   initial: { opacity: 0, y: 14 },
@@ -28,16 +33,31 @@ export default function FirmaHeroView() {
   const bewegungErlaubt = useBewegungErlaubt();
   // Genau EINE Karten-Instanz: ab Tablet als Hintergrund, mobil im Rahmen.
   const istBreit = useMedienAbfrage("(min-width: 768px)");
+  // 3D-Prüfstand nur, wenn sinnvoll: breit + Bewegung erlaubt + WebGL da.
+  // Sonst die bewährte 2D-Karte (sauberer Fallback, kein leerer Rahmen).
+  const dreiD = istBreit && bewegungErlaubt && hatWebGL();
 
   return (
     <section ref={bereichReferenz} id="hero" className="relative min-h-[100svh] flex items-center overflow-hidden pt-24 pb-20">
       {/* Hintergrund: Poster (Remotion) → darüber die Live-Karte. Dekorativ. */}
       <div aria-hidden className="absolute inset-0 pointer-events-none">
         <img src="/medien/systemfilm-poster.jpg" alt="" className="absolute inset-0 w-full h-full object-cover opacity-70 max-md:opacity-30" decoding="async" />
-        {/* Ab Tablet: Karte als vollflächiger Hintergrund. Mobil: eigener Rahmen unten. */}
-        {istBreit && (
+        {/* Ab Tablet: 3D-Prüfstand (begehbar) als vollflächiger Hintergrund —
+            bei fehlendem WebGL/Reduced-Motion die bewährte 2D-Karte. Mobil: eigener Rahmen unten. */}
+        {dreiD ? (
+          <div className="absolute inset-0 pointer-events-auto">
+            <Suspense fallback={<AngriffsflaechenKarte bereichReferenz={bereichReferenz} beiZaehler={setZaehler} klassen="absolute inset-0" />}>
+              <Pruefstand3D
+                beiZaehler={setZaehler}
+                bewegt={bewegungErlaubt}
+                klassen="absolute inset-0"
+                fallback={<AngriffsflaechenKarte bereichReferenz={bereichReferenz} beiZaehler={setZaehler} klassen="absolute inset-0" />}
+              />
+            </Suspense>
+          </div>
+        ) : istBreit ? (
           <AngriffsflaechenKarte bereichReferenz={bereichReferenz} beiZaehler={setZaehler} klassen="absolute inset-0" />
-        )}
+        ) : null}
         {/* Lesbarkeit: links dunkel, rechts frei für den Film */}
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(13,12,11,0.97)_0%,rgba(13,12,11,0.9)_34%,rgba(13,12,11,0.35)_62%,rgba(13,12,11,0)_100%)] max-md:bg-[linear-gradient(180deg,rgba(13,12,11,0.55)_0%,rgba(13,12,11,0.92)_45%,rgba(13,12,11,0.97)_100%)]" />
         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-grund-950 to-transparent" />
@@ -119,7 +139,7 @@ export default function FirmaHeroView() {
         <span className="text-akzent-300">{zaehler.befunde} {zaehler.befunde === 1 ? "Befund" : "Befunde"}</span>
       </div>
       <p aria-hidden className="absolute z-10 bottom-6 left-6 font-mono text-[11px] text-white/35">
-        Maus bewegen: Prüfbereich steuern
+        {dreiD ? "Ziehen: 3D-Prüfstand drehen" : "Maus bewegen: Prüfbereich steuern"}
       </p>
       </>)}
     </section>
