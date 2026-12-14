@@ -23,6 +23,7 @@ const SecurityProgrammSeite = lazyMitNeuversuch(() => import("../seiten/Security
 const LaborSeite      = lazyMitNeuversuch(() => import("../seiten/LaborSeite"));
 const OsintToolSeite  = lazyMitNeuversuch(() => import("../seiten/OsintToolSeite"));
 const KontaktSeite    = lazyMitNeuversuch(() => import("../seiten/KontaktSeite"));
+const NutzenSeite     = lazyMitNeuversuch(() => import("../seiten/NutzenSeite"));
 const VoiceDemoSeite  = lazyMitNeuversuch(() => import("../seiten/VoiceDemoSeite"));
 const ReferenzenSeite = lazyMitNeuversuch(() => import("../seiten/ReferenzenSeite"));
 const ImpressumSeite  = lazyMitNeuversuch(() => import("../seiten/ImpressumSeite"));
@@ -78,6 +79,7 @@ function useRoutenVorladen() {
       void import("../seiten/LaborSeite");
       void import("../seiten/OsintToolSeite");
       void import("../seiten/KontaktSeite");
+      void import("../seiten/NutzenSeite");
       void import("../seiten/VoiceDemoSeite");
     };
     const hatIdle = "requestIdleCallback" in window;
@@ -118,6 +120,8 @@ export function Routen() {
           <Route path="/labor"         element={<LaborSeite />} />
           <Route path="/osint-tools"   element={<OsintToolSeite />} />
           <Route path="/kontakt"       element={<KontaktSeite />} />
+          <Route path="/ihr-nutzen"    element={<NutzenSeite />} />
+          <Route path="/preise"        element={<NutzenSeite />} />
           <Route path="/voice-demo"    element={<VoiceDemoSeite />} />
           <Route path="/security-programm" element={<SecurityProgrammSeite />} />
           <Route path="/impressum"     element={<ImpressumSeite />} />

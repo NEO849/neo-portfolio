@@ -200,3 +200,69 @@ describe("Hausstil: keine Gedankenstriche in sichtbaren Daten", () => {
     for (const modul of module) expect(JSON.stringify(modul)).not.toMatch(/[–—]/);
   });
 });
+
+import { aktionLaeuft, deutschesDatum, euroKompakt, rabattPreis, restTage } from "../hilfsmittel/preise";
+import { anteilAmSchaden, empfehlePaket } from "../hilfsmittel/empfehlung";
+import { EINFUEHRUNG, ERFOLGSMODELL, PAKETE, PIPELINE, SCHWEREGRADE } from "../models/angebotDaten";
+
+describe("Preise und Einführungsaktion (UWG: Zeitraum Pflicht)", () => {
+  it("Aktion gilt nur im Zeitraum, Enddatum ganztägig", () => {
+    expect(aktionLaeuft(new Date(2026, 11, 14, 23, 59), "2026-12-15", "2027-03-31")).toBe(false);
+    expect(aktionLaeuft(new Date(2026, 11, 15, 0, 0), "2026-12-15", "2027-03-31")).toBe(true);
+    expect(aktionLaeuft(new Date(2027, 2, 31, 23, 59), "2026-12-15", "2027-03-31")).toBe(true);
+    expect(aktionLaeuft(new Date(2027, 3, 1, 0, 0), "2026-12-15", "2027-03-31")).toBe(false);
+  });
+
+  it("Resttage zählen den heutigen Tag mit und werden nie negativ", () => {
+    expect(restTage(new Date(2027, 2, 31, 15), "2027-03-31")).toBe(1);
+    expect(restTage(new Date(2027, 2, 30), "2027-03-31")).toBe(2);
+    expect(restTage(new Date(2027, 5, 1), "2027-03-31")).toBe(0);
+  });
+
+  it("15 % werden auf glatte 5 € gerundet", () => {
+    expect(rabattPreis(4900, 15)).toBe(4165);
+    expect(rabattPreis(2900, 15)).toBe(2465);
+    expect(rabattPreis(8900, 15)).toBe(7565);
+    expect(rabattPreis(1000, 0)).toBe(1000);
+  });
+
+  it("Aktionsdaten sind gültig und Pflichtangaben vorhanden", () => {
+    expect(EINFUEHRUNG.rabattProzent).toBe(15);
+    expect(deutschesDatum(EINFUEHRUNG.endDatum)).toMatch(/^\d{2}\.\d{2}\.\d{4}$/);
+    expect(EINFUEHRUNG.bedingung.length).toBeGreaterThan(10);
+  });
+
+  it("Pakete steigen im Preis, genau eines ist empfohlen", () => {
+    const preise = PAKETE.map((paket) => paket.listenpreis);
+    expect([...preise].sort((a, b) => a - b)).toEqual(preise);
+    expect(PAKETE.filter((paket) => paket.empfohlen)).toHaveLength(1);
+  });
+
+  it("Erfolgsprämien fallen mit dem Schweregrad", () => {
+    const werte = SCHWEREGRADE.map((stufe) => ERFOLGSMODELL.praemien[stufe.stufe]);
+    for (let index = 1; index < werte.length; index++) expect(werte[index]).toBeLessThanOrEqual(werte[index - 1]);
+  });
+
+  it("Pipeline-Trichter wird nach unten schmaler", () => {
+    for (let index = 1; index < PIPELINE.length; index++) expect(PIPELINE[index].breite).toBeLessThan(PIPELINE[index - 1].breite);
+  });
+
+  it("kompakte Euro-Anzeige", () => {
+    expect(euroKompakt(4_250_000)).toBe("4,25 Mio. €");
+  });
+});
+
+describe("Nutzen-Rechner", () => {
+  it("empfiehlt nach nachvollziehbaren Regeln", () => {
+    expect(empfehlePaket(new Set()).paketId).toBeNull();
+    expect(empfehlePaket(new Set(["kiFunktion"])).paketId).toBe("ki-check");
+    expect(empfehlePaket(new Set(["webApp"])).paketId).toBe("web-pentest");
+    expect(empfehlePaket(new Set(["api", "kiFunktion"])).paketId).toBe("komplett");
+    expect(empfehlePaket(new Set(["kundendaten"])).paketId).toBeNull();
+  });
+
+  it("Anteil am Schaden ist korrekt berechnet", () => {
+    expect(anteilAmSchaden(4165, 4_250_000)).toBe(0.1);
+    expect(anteilAmSchaden(100, 0)).toBe(0);
+  });
+});

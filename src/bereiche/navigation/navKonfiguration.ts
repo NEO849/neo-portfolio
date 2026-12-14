@@ -14,6 +14,7 @@ export interface NavEintrag {
 }
 
 export const NAV_EINTRAEGE: NavEintrag[] = [
+  { pfad: "/ihr-nutzen",  label: "Ihr Nutzen" },
   { pfad: "/security",    label: "Pentests" },
   { pfad: "/referenzen",  label: "Referenzen" },
   { pfad: "/projekte",    label: "Projekte" },

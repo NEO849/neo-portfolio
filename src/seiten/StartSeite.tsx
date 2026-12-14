@@ -11,6 +11,9 @@ import { SeitenMeta } from "../bausteine/SeitenMeta";
 import FirmaHeroView from "../views/firma/FirmaHeroView";
 import LeistungenView from "../views/LeistungenView";
 import AblaufView from "../views/firma/AblaufView";
+import PipelineView from "../views/firma/PipelineView";
+import MehrwertView from "../views/firma/MehrwertView";
+import PreiseView from "../views/firma/PreiseView";
 import BelegeView from "../views/firma/BelegeView";
 import GrundsaetzeView from "../views/firma/GrundsaetzeView";
 import AnsprechpartnerView from "../views/firma/AnsprechpartnerView";
@@ -31,7 +34,10 @@ export default function StartSeite() {
       >
         <FirmaHeroView />
         <LeistungenView />
+        <PipelineView />
+        <MehrwertView mitRechnerLink />
         <AblaufView />
+        <PreiseView />
         <BelegeView />
         <GrundsaetzeView />
         <AnsprechpartnerView />

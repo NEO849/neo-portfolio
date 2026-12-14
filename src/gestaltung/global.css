@@ -383,3 +383,17 @@ body::before {
 @media (prefers-reduced-motion: reduce) {
   .rahmen-strahl::before { animation: none; opacity: 0.4; }
 }
+
+/* ═══════════════ Datenstrom (aktive Pipeline-Stufe) ═══════════════
+   Ein Lichtstreifen wandert durch die aktive Stufe: zeigt "hier wird
+   gerade gearbeitet". Nur transform, kein Layout. */
+.datenstrom {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent 0%, rgba(240,214,170,0.0) 30%, rgba(240,214,170,0.22) 50%, rgba(240,214,170,0) 70%, transparent 100%);
+  transform: translateX(-100%);
+  animation: datenstrom-lauf 1.8s cubic-bezier(0.45, 0, 0.15, 1) infinite;
+}
+@keyframes datenstrom-lauf { to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .datenstrom { display: none; } }
