@@ -20,7 +20,7 @@ python-whois>=0.9.6,<1.0
 phonenumbers>=9.0,<10.0
 
 # Bild-Analyse (EXIF + Perceptual Hash)
-Pillow>=12.0,<13.0
+Pillow>=13.0,<14.0   # 13.0 schliesst 42 bekannte CVEs aus 12.x (u.a. CVE-2026-112390 DoS); API-Nutzung bleibt kompatibel (getxmp/ExifTags/ImageChops/DecompressionBombError)
 ImageHash>=4.3,<5.0
 c2pa-python>=0.34,<1.0   # Content Credentials (Bild-Herkunft/Authentizität) — optional, graceful
 defusedxml>=0.7   # sicheres XMP-Parsing (Pillow getxmp) — KI-Herkunft/Bearbeitungs-Historie
