@@ -125,9 +125,12 @@ export default function PreiseView({ ohneTitel = false }: Eigenschaften) {
                   <p className="text-xs text-white/45 mb-5">netto zzgl. USt. · {paket.dauer} · Festpreis nach Scoping</p>
 
                   {paket.bonus && (
-                    <div className="mb-5 flex items-start gap-2.5 rounded-md border border-akzent-400/35 bg-akzent-400/[0.08] px-3 py-2.5">
-                      <span aria-hidden className="mt-[5px] w-1.5 h-1.5 flex-shrink-0 bg-akzent-400" />
-                      <p className="text-[12px] leading-snug text-white/85">{paket.bonus}</p>
+                    <div className="mb-5 rounded-md border border-akzent-400/35 bg-akzent-400/[0.08] px-3 py-2.5">
+                      <div className="flex items-start gap-2.5">
+                        <span aria-hidden className="mt-[5px] w-1.5 h-1.5 flex-shrink-0 bg-akzent-400" />
+                        <p className="text-[12px] leading-snug text-white/85">{paket.bonus}</p>
+                      </div>
+                      <Link to="/agb" className="mt-1.5 ml-4 inline-block text-[11px] text-akzent-300/90 hover:text-akzent-200 transition-colors">Bedingungen</Link>
                     </div>
                   )}
 

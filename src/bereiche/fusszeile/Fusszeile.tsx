@@ -97,6 +97,8 @@ export function Fusszeile() {
             <Link to="/impressum" className="hover:text-akzent-400 transition-colors">Impressum</Link>
             <span className="text-white/20">·</span>
             <Link to="/datenschutz" className="hover:text-akzent-400 transition-colors">Datenschutz</Link>
+            <span className="text-white/20">·</span>
+            <Link to="/agb" className="hover:text-akzent-400 transition-colors">AGB</Link>
           </p>
         </div>
       </div>
