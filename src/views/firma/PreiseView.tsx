@@ -122,7 +122,14 @@ export default function PreiseView({ ohneTitel = false }: Eigenschaften) {
                     <span className="font-display font-extrabold text-white text-4xl tracking-[-0.03em] tabular-nums">{euro(preis)}</span>
                     {aktion && <span className="text-sm text-white/40 line-through tabular-nums">{euro(paket.listenpreis)}</span>}
                   </div>
-                  <p className="text-xs text-white/45 mb-6">netto zzgl. USt. · {paket.dauer} · Festpreis nach Scoping</p>
+                  <p className="text-xs text-white/45 mb-5">netto zzgl. USt. · {paket.dauer} · Festpreis nach Scoping</p>
+
+                  {paket.bonus && (
+                    <div className="mb-5 flex items-start gap-2.5 rounded-md border border-akzent-400/35 bg-akzent-400/[0.08] px-3 py-2.5">
+                      <span aria-hidden className="mt-[5px] w-1.5 h-1.5 flex-shrink-0 bg-akzent-400" />
+                      <p className="text-[12px] leading-snug text-white/85">{paket.bonus}</p>
+                    </div>
+                  )}
 
                   <ul className="space-y-2.5 mb-4">
                     {paket.umfang.map((punkt) => (
