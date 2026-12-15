@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { PERSOENLICH } from "../models/daten";
+import { ANSPRECHPARTNER } from "../models/firmaDaten";
 import { AbschnittsTitel } from "../bausteine/AbschnittsTitel";
 import { InfoKarte } from "../bausteine/InfoKarte";
 import { Knopf } from "../bausteine/Knopf";
@@ -232,6 +233,23 @@ function KontaktFormular() {
         klassen="overflow-hidden p-5 pl-6 md:p-6"
         stil={{ backgroundImage: "linear-gradient(to right, rgba(22,211,238,0.04) 0%, transparent 40%)" }}
       >
+
+        {/* Ansprechpartner: ein Gesicht zum Formular, damit Kunden wissen, an wen sie schreiben */}
+        <div className="flex items-center gap-3 mb-5">
+          <img
+            src="/portrait-rund.jpg"
+            alt={`Foto von ${ANSPRECHPARTNER.name}`}
+            width={48}
+            height={48}
+            loading="lazy"
+            decoding="async"
+            className="h-12 w-12 flex-shrink-0 rounded-full object-cover border border-cyber-400/30"
+          />
+          <div>
+            <p className="font-display font-bold text-white text-sm leading-tight">{ANSPRECHPARTNER.name}</p>
+            <p className="text-[11px] text-white/50">{ANSPRECHPARTNER.rolle}</p>
+          </div>
+        </div>
 
         {/* Header */}
         <div className="flex items-center gap-2 mb-5">
