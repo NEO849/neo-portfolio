@@ -18,7 +18,7 @@ export default function NutzenSeite() {
     <>
       <SeitenMeta
         titel="Ihr Nutzen: interaktiv erklärt"
-        beschreibung="Sehen Sie live, wie ein Penetrationstest abläuft, welches Paket zu Ihnen passt und was es im Verhältnis zu einem Datenleck kostet. Preise, Schweregrade, Einführungsaktion."
+        beschreibung="Sehen Sie live, wie ein Penetrationstest abläuft, welches Paket zu Ihnen passt und was es im Verhältnis zu einem Datenleck kostet. Preise, Schweregrade, Winter-Spezial."
         pfad="/ihr-nutzen"
       />
       <motion.div variants={SEITEN_EINGANG} initial="versteckt" animate="sichtbar" exit="verlassen" className="pt-28">

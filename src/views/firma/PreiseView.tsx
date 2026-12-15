@@ -60,9 +60,9 @@ export default function PreiseView({ ohneTitel = false }: Eigenschaften) {
       {/* Einführungsaktion: Pflichtangaben Zeitraum + Bedingung sichtbar */}
       {aktion && (
         <div className="relative rahmen-strahl rounded-lg border border-akzent-500/35 bg-akzent-500/[0.06] px-5 py-4 mb-8 flex flex-col md:flex-row md:items-center gap-3 md:gap-6">
-          <p className="font-display font-bold text-akzent-200 text-lg md:whitespace-nowrap">Einführungspreis: {EINFUEHRUNG.rabattProzent} % auf alle Pakete</p>
+          <p className="font-display font-bold text-akzent-200 text-lg md:whitespace-nowrap">{EINFUEHRUNG.titel}: {EINFUEHRUNG.rabattProzent} % auf alle Pakete</p>
           <p className="text-sm text-white/65 leading-relaxed">
-            Gültig vom {deutschesDatum(EINFUEHRUNG.startDatum)} bis {deutschesDatum(EINFUEHRUNG.endDatum)}
+            {EINFUEHRUNG.grund} Gültig vom {deutschesDatum(EINFUEHRUNG.startDatum)} bis {deutschesDatum(EINFUEHRUNG.endDatum)}
             {" "}(noch {tage} {tage === 1 ? "Tag" : "Tage"}). Danach gelten die regulären Listenpreise. {EINFUEHRUNG.bedingung}
           </p>
         </div>

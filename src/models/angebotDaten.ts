@@ -24,8 +24,10 @@ export interface Paket {
 }
 
 export const EINFUEHRUNG = {
+  titel: "Winter-Spezial",
+  grund: "Angesichts der spürbaren Zunahme KI-gestützter Cyberangriffe.",
   rabattProzent: 15,
-  startDatum: "2026-12-14",            // beim Live-Gang auf das echte Startdatum setzen
+  startDatum: "2026-12-15",            // echtes Startdatum (Live-Gang)
   endDatum: "2027-03-31",               // inkl. dieses Tages (Auftragsdatum zählt)
   bedingung: "Gilt für Aufträge mit Auftragsdatum im Aktionszeitraum. Nicht mit anderen Nachlässen kombinierbar.",
 } as const;
@@ -35,7 +37,7 @@ export const PAKETE: readonly Paket[] = [
     id: "ki-check",
     name: "KI-Sicherheits-Check",
     fuerWen: "Für Unternehmen mit Chatbot, Assistent oder KI-Agent auf Kunden- oder Firmendaten.",
-    listenpreis: 2900,
+    listenpreis: 2500,
     dauer: "2 Prüftage",
     umfang: [
       "Prompt-Injection, Datenabfluss, unerlaubte Aktionen",
@@ -48,7 +50,7 @@ export const PAKETE: readonly Paket[] = [
     id: "web-pentest",
     name: "Pentest Web & API",
     fuerWen: "Für eine Web-Anwendung mit Login, Kundenkonto oder Schnittstelle.",
-    listenpreis: 4900,
+    listenpreis: 4400,
     dauer: "bis 4 Prüftage",
     empfohlen: true,
     umfang: [
@@ -62,7 +64,7 @@ export const PAKETE: readonly Paket[] = [
     id: "komplett",
     name: "Pentest Komplett",
     fuerWen: "Für Web-Anwendung, API und KI-Funktion in einem Durchgang.",
-    listenpreis: 8900,
+    listenpreis: 7900,
     dauer: "bis 8 Prüftage",
     umfang: [
       "Alles aus Pentest Web & API",
