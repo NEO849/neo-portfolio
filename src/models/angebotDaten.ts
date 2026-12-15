@@ -21,6 +21,8 @@ export interface Paket {
   readonly umfang: readonly string[];
   readonly dauer: string;
   readonly empfohlen?: boolean;
+  /** Sichtbare Abgrenzung auf der Karte (UWG: klar machen, was NICHT enthalten ist). */
+  readonly abgrenzung?: string;
 }
 
 export const EINFUEHRUNG = {
@@ -33,6 +35,20 @@ export const EINFUEHRUNG = {
 } as const;
 
 export const PAKETE: readonly Paket[] = [
+  {
+    id: "quick-check",
+    name: "Security Quick Check Web",
+    fuerWen: "Für den günstigen Einstieg: der Blick von außen auf eine Website, bevor es tiefer geht.",
+    listenpreis: 800,
+    dauer: "Bericht in 5 Werktagen",
+    umfang: [
+      "Erfassung der von außen sichtbaren Angriffsfläche: TLS, Header, offene Dienste, bekannte Schwachstellen",
+      "Prüfung der E-Mail- und DNS-Absicherung (SPF, DKIM, DMARC)",
+      "Automatischer Scan mit manueller Plausibilisierung, keine Fehlalarme im Bericht",
+      "Kompakter Bericht mit Ampel-Priorisierung plus 30-Minuten-Besprechung",
+    ],
+    abgrenzung: "Kein Penetrationstest: keine manuelle Tiefenprüfung, kein Exploit-Nachweis, keine Logik- oder Rechte-Tests. Das Ergebnis betrifft nur den geprüften Umfang zum Prüfzeitpunkt, es ist keine Zusicherung von Sicherheit oder Vollständigkeit.",
+  },
   {
     id: "ki-check",
     name: "KI-Sicherheits-Check",
