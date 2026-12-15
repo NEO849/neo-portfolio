@@ -6,8 +6,8 @@
 // Reine Darstellung — Netz-Logik kommt aus hilfsmittel/angriffsflaeche.
 // ═══════════════════════════════════════════════════════════════════
 
-import { useMemo, useRef } from "react";
-import { useFrame } from "@react-three/fiber";
+import { useCallback, useMemo, useRef } from "react";
+import { useFrame, useThree, type ThreeEvent } from "@react-three/fiber";
 import { OrbitControls } from "@react-three/drei";
 import * as THREE from "three";
 import { erzeugeNetz, zufallsQuelle } from "../../hilfsmittel/angriffsflaeche";
@@ -31,10 +31,20 @@ export interface SzeneZaehler {
   befunde: number;
 }
 
+export interface HoverInfo {
+  etikett: string;
+  befund: boolean;
+  x: number;
+  y: number;
+}
+
 interface Props {
   beiZaehler: (z: SzeneZaehler) => void;
   beiLog: (zeilen: string[]) => void;
+  beiHover: (info: HoverInfo | null) => void;
   bewegt: boolean;
+  scanToken: number;
+  beiScanFertig: () => void;
 }
 
 interface KnotenLauf {
@@ -57,11 +67,13 @@ function kennung(zufall: () => number, laenge = 4): string {
 const PFADE = ["/api/v2/konto", "/auth/token", "/upload", "/intern/export", "/graphql", "/.git/config", "/admin", "/webhook", "/report/pdf"];
 const START_LOG = ["› prüfstand bereit", "› netz geladen — 0 Befunde"];
 
-export function NetzSzene({ beiZaehler, beiLog, bewegt }: Props) {
+export function NetzSzene({ beiZaehler, beiLog, beiHover, bewegt, scanToken, beiScanFertig }: Props) {
   const gruppeRef = useRef<THREE.Group>(null);
   const instanzRef = useRef<THREE.InstancedMesh>(null);
   const strahlRef = useRef<THREE.Mesh>(null);
   const strahlGlutRef = useRef<THREE.Mesh>(null);
+  const hoverRef = useRef(-1);
+  const gl = useThree((s) => s.gl);
 
   // Netz einmal deterministisch bauen und in Weltkoordinaten überführen.
   const { knoten, kantenGeo } = useMemo(() => {
@@ -106,7 +118,33 @@ export function NetzSzene({ beiZaehler, beiLog, bewegt }: Props) {
     log: [...START_LOG],
     logSchmutzig: false,
     logUhr: 0,
+    scanStart: 0,
+    scanLaeuft: false,
+    gestartet: false,
+    letzterToken: -1,
+    fertigGemeldet: false,
   });
+
+  // Pointer über einem Knoten: Etikett + Befund-Status an den Cursor melden
+  // und den Knoten im Frame-Loop hervorheben (hoverRef wird dort gelesen).
+  const beiZeiger = useCallback(
+    (e: ThreeEvent<PointerEvent>) => {
+      e.stopPropagation();
+      const id = e.instanceId;
+      if (id == null) return;
+      hoverRef.current = id;
+      const k = knoten[id];
+      if (k) beiHover({ etikett: k.etikett, befund: k.befund, x: e.nativeEvent.clientX, y: e.nativeEvent.clientY });
+      gl.domElement.style.cursor = "pointer";
+    },
+    [knoten, beiHover, gl],
+  );
+
+  const beiZeigerRaus = useCallback(() => {
+    hoverRef.current = -1;
+    beiHover(null);
+    gl.domElement.style.cursor = "";
+  }, [beiHover, gl]);
 
   const matrix = useMemo(() => new THREE.Matrix4(), []);
   const quat = useMemo(() => new THREE.Quaternion(), []);
@@ -122,26 +160,58 @@ export function NetzSzene({ beiZaehler, beiLog, bewegt }: Props) {
     const netz = instanzRef.current;
     if (!netz) return;
     const t = state.clock.elapsedTime;
+    const L = lauf.current;
 
-    const fortschritt = bewegt ? (t % LOOP_S) / LOOP_S : 0.62;
-    const vorher = lauf.current.fortschritt;
-    lauf.current.fortschritt = fortschritt;
-
-    if (fortschritt < vorher) {
-      for (const k of knoten) k.zustand = 0; // neuer Durchlauf
+    // Scan on-demand: erster Frame ODER neuer Token (Knopf) startet einen Durchlauf.
+    if (bewegt && (L.letzterToken !== scanToken || !L.gestartet)) {
+      L.letzterToken = scanToken;
+      L.gestartet = true;
+      L.scanStart = t;
+      L.scanLaeuft = true;
+      L.fertigGemeldet = false;
+      for (const k of knoten) { k.zustand = 0; k.blitz = 0; }
+      L.log = [...START_LOG, "› scan gestartet …"];
+      L.logSchmutzig = true;
     }
 
-    // Sanftes, begrenztes Eigen-Schwenken der ganzen Szene (statt voller
-    // Auto-Rotation): Leben ohne dass das 3D-Terminal hinter die Headline wandert.
+    // Fortschritt: während des Scans 0→1, danach rechts geparkt (Befunde bleiben).
+    let fortschritt: number;
+    if (!bewegt) {
+      fortschritt = 1;
+    } else if (L.scanLaeuft) {
+      const roh = (t - L.scanStart) / LOOP_S;
+      fortschritt = roh >= 1 ? 1 : roh;
+      if (roh >= 1) L.scanLaeuft = false;
+    } else {
+      fortschritt = 1;
+    }
+    L.fortschritt = fortschritt;
+    const scanAktiv = bewegt && L.scanLaeuft;
+
+    // Scan fertig → genau einmal nach außen melden (setzt den Knopf zurück).
+    if (bewegt && !L.scanLaeuft && L.gestartet && !L.fertigGemeldet) {
+      L.fertigGemeldet = true;
+      beiScanFertig();
+    }
+
+    // Sanftes, begrenztes Eigen-Schwenken der Szene (Leben auch im Leerlauf).
     if (gruppeRef.current && bewegt) {
       gruppeRef.current.rotation.y = Math.sin(t * 0.14) * 0.16;
       gruppeRef.current.rotation.x = Math.sin(t * 0.09) * 0.05;
     }
 
     const strahlX = (fortschritt - 0.5) * FELD_B;
-    if (strahlRef.current) strahlRef.current.position.x = strahlX;
-    if (strahlGlutRef.current) strahlGlutRef.current.position.x = strahlX;
+    // Strahl nur während eines aktiven Scans sichtbar, im Leerlauf ausgeblendet.
+    if (strahlRef.current) {
+      strahlRef.current.position.x = strahlX;
+      (strahlRef.current.material as THREE.MeshBasicMaterial).opacity = scanAktiv ? 0.85 : 0;
+    }
+    if (strahlGlutRef.current) {
+      strahlGlutRef.current.position.x = strahlX;
+      (strahlGlutRef.current.material as THREE.MeshBasicMaterial).opacity = scanAktiv ? 0.08 : 0;
+    }
 
+    const hover = hoverRef.current;
     let geprueft = 0;
     let befunde = 0;
 
@@ -149,7 +219,7 @@ export function NetzSzene({ beiZaehler, beiLog, bewegt }: Props) {
       const k = knoten[i];
       const knotenX = (k.phase - 0.5) * FELD_B;
 
-      if (bewegt && k.zustand === 0 && strahlX >= knotenX) {
+      if (scanAktiv && k.zustand === 0 && strahlX >= knotenX) {
         k.zustand = k.befund ? 2 : 1;
         k.blitz = 1;
         if (k.befund) logSchreiben(`‼ ${k.etikett}`);
@@ -163,12 +233,13 @@ export function NetzSzene({ beiZaehler, beiLog, bewegt }: Props) {
       if (k.blitz > 0) k.blitz = Math.max(0, k.blitz - delta * 2.2);
 
       const basis = k.zustand === 2 ? FARBE_BEFUND : k.zustand === 1 ? FARBE_SCAN : FARBE_RUHE;
-      const naheStrahl = bewegt ? Math.max(0, 1 - Math.abs(knotenX - strahlX) / 0.9) : 0;
+      const naheStrahl = scanAktiv ? Math.max(0, 1 - Math.abs(knotenX - strahlX) / 0.9) : 0;
       // Befunde pulsieren dauerhaft rot — "hier ist etwas" liest sofort als Alarm.
       const befundPuls = k.zustand === 2 ? 0.7 + 0.5 * Math.sin(t * 4 + i) : 0;
-      const helligkeit = 1 + k.blitz * 0.9 + naheStrahl * 0.6 + befundPuls;
+      const istHover = i === hover;
+      const helligkeit = 1 + k.blitz * 0.9 + naheStrahl * 0.6 + befundPuls + (istHover ? 0.8 : 0);
 
-      const groesse = k.groesse * (1 + k.blitz * 0.55 + naheStrahl * 0.2 + (k.zustand === 2 ? 0.5 : 0));
+      const groesse = k.groesse * (1 + k.blitz * 0.55 + naheStrahl * 0.2 + (k.zustand === 2 ? 0.5 : 0) + (istHover ? 0.45 : 0));
       scale.set(groesse, groesse, groesse);
       quat.setFromAxisAngle(ACHSE, t * 0.15 + i);
       matrix.compose(k.pos, quat, scale);
@@ -206,7 +277,12 @@ export function NetzSzene({ beiZaehler, beiLog, bewegt }: Props) {
         <lineBasicMaterial color={FARBE_KANTE} transparent opacity={0.55} />
       </lineSegments>
 
-      <instancedMesh ref={instanzRef} args={[undefined as unknown as THREE.BufferGeometry, undefined as unknown as THREE.Material, knoten.length]}>
+      <instancedMesh
+        ref={instanzRef}
+        args={[undefined as unknown as THREE.BufferGeometry, undefined as unknown as THREE.Material, knoten.length]}
+        onPointerMove={beiZeiger}
+        onPointerOut={beiZeigerRaus}
+      >
         <boxGeometry args={[1, 1, 1]} />
         <meshBasicMaterial toneMapped={false} />
       </instancedMesh>
