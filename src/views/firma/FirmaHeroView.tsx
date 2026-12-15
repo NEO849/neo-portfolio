@@ -36,6 +36,15 @@ export default function FirmaHeroView() {
   // 3D-Prüfstand nur, wenn sinnvoll: breit + Bewegung erlaubt + WebGL da.
   // Sonst die bewährte 2D-Karte (sauberer Fallback, kein leerer Rahmen).
   const dreiD = istBreit && bewegungErlaubt && hatWebGL();
+  // Scan-Steuerung: der Knopf stößt im 3D-Prüfstand einen frischen Durchlauf an.
+  // Der erste Scan läuft automatisch beim Laden (Token 0), daher Start = läuft.
+  const [scanToken, setScanToken] = useState(0);
+  const [scanLaeuft, setScanLaeuft] = useState(true);
+  const scanStarten = () => {
+    if (scanLaeuft) return;
+    setScanLaeuft(true);
+    setScanToken((n) => n + 1);
+  };
 
   return (
     <section ref={bereichReferenz} id="hero" className="relative min-h-[100svh] flex items-center overflow-hidden pt-24 pb-20">
@@ -51,6 +60,8 @@ export default function FirmaHeroView() {
                 beiZaehler={setZaehler}
                 bewegt={bewegungErlaubt}
                 klassen="absolute inset-0"
+                scanToken={scanToken}
+                beiScanFertig={() => setScanLaeuft(false)}
                 fallback={<AngriffsflaechenKarte bereichReferenz={bereichReferenz} beiZaehler={setZaehler} klassen="absolute inset-0" />}
               />
             </Suspense>
@@ -139,8 +150,19 @@ export default function FirmaHeroView() {
         <span className="text-akzent-300">{zaehler.befunde} {zaehler.befunde === 1 ? "Befund" : "Befunde"}</span>
       </div>
       <p aria-hidden className="absolute z-10 bottom-6 left-6 font-mono text-[11px] text-white/35">
-        {dreiD ? "Ziehen: 3D-Prüfstand drehen" : "Maus bewegen: Prüfbereich steuern"}
+        {dreiD ? "Ziehen: 3D-Prüfstand drehen · Knoten anvisieren" : "Maus bewegen: Prüfbereich steuern"}
       </p>
+      {dreiD && (
+        <button
+          type="button"
+          onClick={scanStarten}
+          disabled={scanLaeuft}
+          className="absolute z-10 bottom-16 left-6 inline-flex items-center gap-2 rounded-md border border-akzent-400/40 bg-grund-950/70 px-4 py-2 font-mono text-[11px] uppercase tracking-[0.16em] text-akzent-200 backdrop-blur-sm transition-colors hover:border-akzent-400/80 hover:text-white disabled:cursor-default disabled:opacity-60"
+        >
+          <span className={`inline-block w-1.5 h-1.5 bg-akzent-400 ${scanLaeuft ? "glow-atmen" : ""}`} />
+          {scanLaeuft ? "Scan läuft …" : "Scan starten"}
+        </button>
+      )}
       </>)}
     </section>
   );
