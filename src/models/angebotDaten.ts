@@ -23,6 +23,8 @@ export interface Paket {
   readonly empfohlen?: boolean;
   /** Sichtbare Abgrenzung auf der Karte (UWG: klar machen, was NICHT enthalten ist). */
   readonly abgrenzung?: string;
+  /** Positiver Hebel, prominent auf der Karte (z. B. Anrechnung beim Upgrade). */
+  readonly bonus?: string;
 }
 
 export const EINFUEHRUNG = {
@@ -42,12 +44,13 @@ export const PAKETE: readonly Paket[] = [
     listenpreis: 800,
     dauer: "Bericht in 5 Werktagen",
     umfang: [
-      "Erfassung der von außen sichtbaren Angriffsfläche: TLS, Header, offene Dienste, bekannte Schwachstellen",
+      "Nicht-invasive Erfassung der von außen sichtbaren Angriffsfläche: TLS, Header, offene Dienste, bekannte Schwachstellen",
       "Prüfung der E-Mail- und DNS-Absicherung (SPF, DKIM, DMARC)",
-      "Automatischer Scan mit manueller Plausibilisierung, keine Fehlalarme im Bericht",
+      "Automatisierter Scan, manuell plausibilisiert (Priorisierung, keine Fehlalarme), ohne aktive Ausnutzung",
       "Kompakter Bericht mit Ampel-Priorisierung plus 30-Minuten-Besprechung",
     ],
-    abgrenzung: "Kein Penetrationstest: keine manuelle Tiefenprüfung, kein Exploit-Nachweis, keine Logik- oder Rechte-Tests. Das Ergebnis betrifft nur den geprüften Umfang zum Prüfzeitpunkt, es ist keine Zusicherung von Sicherheit oder Vollständigkeit.",
+    abgrenzung: "Kein Penetrationstest: keine manuelle Tiefenprüfung, kein Exploit-Nachweis, keine Logik- oder Rechte-Tests. Das Ergebnis betrifft ausschließlich den geprüften Umfang zum Prüfzeitpunkt und ist keine Zusicherung von Sicherheit oder Vollständigkeit.",
+    bonus: "Beauftragen Sie innerhalb von 60 Tagen nach Berichtsübergabe ein weiterführendes Prüfpaket, rechnen wir den tatsächlich gezahlten Nettobetrag einmalig auf dessen Honorar an.",
   },
   {
     id: "ki-check",
