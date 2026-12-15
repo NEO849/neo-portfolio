@@ -118,10 +118,11 @@ body::before {
   background-image: linear-gradient(
     110deg,
     var(--glanz-basis, rgba(255,255,255,0.90)) 0%,
-    var(--glanz-basis, rgba(255,255,255,0.90)) 42%,
-    #ffffff 48%,
-    var(--glanz-akzent, #ecc489) 52%,
-    var(--glanz-basis, rgba(255,255,255,0.90)) 58%,
+    var(--glanz-basis, rgba(255,255,255,0.90)) 38%,
+    var(--glanz-akzent, #ecc489) 46%,
+    #ffffff 50%,
+    var(--glanz-akzent, #ecc489) 54%,
+    var(--glanz-basis, rgba(255,255,255,0.90)) 62%,
     var(--glanz-basis, rgba(255,255,255,0.90)) 100%
   );
   background-size: 220% 100%;
@@ -376,8 +377,8 @@ body::before {
 
 /* Spiegel-Glanz in Hausfarben: warmes Weiß als Basis, Bernstein im Reflex */
 .glanz-text {
-  --glanz-basis: rgba(244, 239, 231, 0.94);
-  --glanz-akzent: #f0d6aa;
+  --glanz-basis: rgba(228, 221, 209, 0.97);
+  --glanz-akzent: #e0a65a;
 }
 
 @media (prefers-reduced-motion: reduce) {

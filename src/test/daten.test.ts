@@ -39,7 +39,7 @@ describe('daten.ts — Senior-Elite Invarianten', () => {
       const titel = PROJEKTE.map((p) => p.titel);
       expect(titel.some((t) => t.includes('markmem'))).toBe(true);
       expect(titel.some((t) => t.includes('claude-bus'))).toBe(true);
-      expect(titel.some((t) => t.includes('voice-bridge'))).toBe(true);
+      expect(titel.some((t) => t.includes('CLODE'))).toBe(true);
       expect(titel.some((t) => t.includes('bb_recon'))).toBe(true);
     });
 
@@ -55,11 +55,12 @@ describe('daten.ts — Senior-Elite Invarianten', () => {
       }
     });
 
-    it('voice-bridge verlinkt die In-App-Demo statt eines Live-Endpunkts', () => {
+    it('voice-bridge ist bewusst nicht mehr in der Projektliste (durch CLODE abgelöst)', () => {
+      // CLODE ist ebenfalls sprachgesteuert und ersetzt voice-bridge in der
+      // öffentlichen Liste (Betreiber-Entscheidung, keine Doppelung). Die
+      // /voice-demo-Route bleibt intakt, ist aber nicht mehr als Projekt verlinkt.
       const voice = PROJEKTE.find((p) => p.titel.includes('voice-bridge'));
-      expect(voice).toBeDefined();
-      expect(voice?.linkDemo).toBe('/voice-demo');
-      expect(voice?.linkLive).toBeUndefined();
+      expect(voice).toBeUndefined();
     });
   });
 

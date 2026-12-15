@@ -1,8 +1,8 @@
 // ═══════════════════════════════════════════════════════════════════
 // VIEW: Ansprechpartner + Abschluss-Aufruf
-// Ehrlich inhabergeführt: Name und Werdegang in drei Sätzen, kein Foto
-// auf der Startseite (das steht klein im Impressum). Danach der eine
-// klare Handlungsaufruf der Seite.
+// Ehrlich inhabergeführt: rundes Foto, Name und Werdegang in drei Sätzen,
+// damit Kunden ein Gesicht zur Firma haben. Danach der eine klare
+// Handlungsaufruf der Seite.
 // ═══════════════════════════════════════════════════════════════════
 
 import { GlanzTitel } from "../../bewegung/GlanzTitel";
@@ -15,9 +15,22 @@ export default function AnsprechpartnerView() {
     <section id="ansprechpartner" className="py-20 px-6 max-w-6xl mx-auto">
       <div className="grid md:grid-cols-[1fr_2fr] gap-10 md:gap-16 border-t border-white/[0.08] pt-12">
         <div>
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-white/45 mb-3">Ihr Ansprechpartner</p>
-          <p className="font-display font-bold text-white text-2xl">{ANSPRECHPARTNER.name}</p>
-          <p className="text-sm text-white/55 mt-1">{ANSPRECHPARTNER.rolle}</p>
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-white/45 mb-4">Ihr Ansprechpartner</p>
+          <div className="flex items-center gap-4">
+            <img
+              src="/portrait-rund.jpg"
+              alt={`Foto von ${ANSPRECHPARTNER.name}`}
+              width={72}
+              height={72}
+              loading="lazy"
+              decoding="async"
+              className="h-[72px] w-[72px] flex-shrink-0 rounded-full object-cover border border-akzent-400/30 shadow-[0_0_0_4px_rgba(224,166,90,0.06)]"
+            />
+            <div>
+              <p className="font-display font-bold text-white text-2xl leading-tight">{ANSPRECHPARTNER.name}</p>
+              <p className="text-sm text-white/55 mt-1">{ANSPRECHPARTNER.rolle}</p>
+            </div>
+          </div>
         </div>
         <div>
           <p className="text-white/70 leading-relaxed max-w-2xl mb-6">{ANSPRECHPARTNER.text}</p>
