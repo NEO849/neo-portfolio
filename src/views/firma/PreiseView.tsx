@@ -95,7 +95,7 @@ export default function PreiseView({ ohneTitel = false }: Eigenschaften) {
             animate={{ opacity: 1, y: 0 }}
             exit={bewegungErlaubt ? { opacity: 0, y: -8 } : undefined}
             transition={{ duration: 0.35, ease: KURVEN.expressiv }}
-            className="grid md:grid-cols-3 gap-4"
+            className="grid md:grid-cols-2 lg:grid-cols-4 gap-4"
           >
             {PAKETE.map((paket, index) => {
               const preis = aktion ? rabattPreis(paket.listenpreis, EINFUEHRUNG.rabattProzent) : paket.listenpreis;
@@ -124,11 +124,17 @@ export default function PreiseView({ ohneTitel = false }: Eigenschaften) {
                   </div>
                   <p className="text-xs text-white/45 mb-6">netto zzgl. USt. · {paket.dauer} · Festpreis nach Scoping</p>
 
-                  <ul className="space-y-2.5 mb-7">
+                  <ul className="space-y-2.5 mb-4">
                     {paket.umfang.map((punkt) => (
                       <li key={punkt} className="flex gap-2.5 text-sm text-white/75 leading-snug"><Haken />{punkt}</li>
                     ))}
                   </ul>
+
+                  {paket.abgrenzung && (
+                    <p className="text-[11px] leading-relaxed text-white/45 border-t border-white/[0.08] pt-3 mb-6">
+                      {paket.abgrenzung}
+                    </p>
+                  )}
 
                   <Link
                     to="/kontakt"
