@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════
-// BAUSTEIN: OsintGraph — Premium Intelligence-Graph (Maltego-Style)
+// BAUSTEIN: OsintGraph, Premium Intelligence-Graph (Maltego-Style)
 //
 // Reine SVG-Lösung mit force-directed Layout (eigener Mini-Solver,
 // keine externen Libraries, kein WebGL). Rendert Nodes + Edges aus dem
@@ -9,7 +9,7 @@
 //   • SVG füllt den Container 1:1 (ResizeObserver) → kein Letterboxing,
 //     dadurch robuste Positionierung ohne Viewport-Offsets bei Resize.
 //   • Legende als HTML-Glass-Overlay (unten links verankert, immer
-//     korrekt — entkoppelt vom SVG-Scaling). Zeigt nur vorhandene Typen.
+//     korrekt, entkoppelt vom SVG-Scaling). Zeigt nur vorhandene Typen.
 //   • Tiefe durch Material statt 3D-Engine: Radial-Gradient + Specular +
 //     weiche Schatten + Fokus-Dimming verbundener Knoten.
 //   • Ruhige Interaktion, prefers-reduced-motion respektiert.
@@ -32,13 +32,13 @@ import type { GraphNode, GraphEdge } from "../dienste/osintApi";
 //   Geo/Kontakt (Quad)  = Grün / Lime / Orange
 //   RISIKO (Dreieck)    = Rot
 const NODE_FARBEN: Record<string, string> = {
-  email:      "#7aa2ff", // indigo
+  email:      "#e0a65a", // indigo
   account:    "#e879f9", // fuchsia  (klar von Indigo/Purple getrennt)
-  username:   "#c084fc", // purple
-  domain:     "#8aa0c8", // cyan      (Haupt-Host, kräftig)
+  username:   "#d6a373", // purple
+  domain:     "#a39b8f", // cyan      (Haupt-Host, kräftig)
   subdomain:  "#7dd3fc", // hell-cyan (Kind der Domain, bewusst blasser)
   nameserver: "#2dd4bf", // teal
-  ip:         "#60a5fa", // blau      (klar von Cyan/Teal getrennt)
+  ip:         "#c9b79c", // blau      (klar von Cyan/Teal getrennt)
   asn:        "#f59e0b", // amber
   carrier:    "#22c55e", // grün
   land:       "#a3e635", // lime
@@ -46,7 +46,7 @@ const NODE_FARBEN: Record<string, string> = {
   cve:        "#ef4444", // rot
 };
 
-// Form pro Typ — eine Form pro semantischer Gruppe.
+// Form pro Typ, eine Form pro semantischer Gruppe.
 type NodeForm = "kreis" | "hexagon" | "raute" | "quadrat" | "dreieck";
 const NODE_FORM: Record<string, NodeForm> = {
   email: "kreis", account: "kreis", username: "kreis",                 // Identität
@@ -63,10 +63,10 @@ const TYP_LABEL: Record<string, string> = {
   carrier: "Carrier", land: "Land", phone: "Telefon",
 };
 
-const FALLBACK_FARBE = "#94a3b8";
+const FALLBACK_FARBE = "#a39b8f";
 
 // Knoten-Radius nach Typ/Wichtigkeit. Primary deutlich größer (Hierarchie),
-// kritische CVE-Knoten bewusst klein (viele, sekundär) — aber groß genug,
+// kritische CVE-Knoten bewusst klein (viele, sekundär), aber groß genug,
 // dass die Dreiecksform klar erkennbar bleibt.
 const NODE_RADIUS = (typ: string, primaer: boolean): number =>
   primaer ? 24 : typ === "cve" ? 10 : typ === "account" || typ === "username" ? 11 : 14;
@@ -406,7 +406,7 @@ export default function OsintGraph({ nodes, edges, breite, hoehe }: Props) {
             const off = Math.min(38, len * 0.12);
             const cx = (pa.x + pb.x) / 2 + (-dy / len) * off;
             const cy = (pa.y + pb.y) / 2 + (dx / len) * off;
-            const farbe = verbunden ? (NODE_FARBEN[nodes.find(n => n.id === hoverNode)?.typ ?? ""] ?? "#a9c4ff") : "#ffffff";
+            const farbe = verbunden ? (NODE_FARBEN[nodes.find(n => n.id === hoverNode)?.typ ?? ""] ?? "#ecc489") : "#ffffff";
             return (
               <g key={`e-${i}`} style={{ transition: trans }} opacity={gedimmt ? 0.05 : 1}>
                 <path
@@ -461,7 +461,7 @@ export default function OsintGraph({ nodes, edges, breite, hoehe }: Props) {
                 style={{ cursor: "pointer", transition: trans }}
                 opacity={aktiv ? 1 : 0.26}
               >
-                {/* Pulsierender Halo (Primary) — nur ohne reduced-motion */}
+                {/* Pulsierender Halo (Primary), nur ohne reduced-motion */}
                 {istPrimaer && !reduce && (
                   <motion.circle
                     fill="none" stroke={farbe} strokeWidth={1}
@@ -486,7 +486,7 @@ export default function OsintGraph({ nodes, edges, breite, hoehe }: Props) {
                   strokeWidth={hover ? 1.6 : 0.8}
                   filter={hover || selektiert ? "url(#node-glow)" : "url(#node-shadow)"}
                 />
-                {/* Specular Highlight oben links (3D-Anmutung) — nur bei
+                {/* Specular Highlight oben links (3D-Anmutung), nur bei
                     flächigen Formen; bei Raute/Dreieck säße er optisch daneben. */}
                 {(NODE_FORM[n.typ] ?? "kreis") !== "raute" && (NODE_FORM[n.typ] ?? "kreis") !== "dreieck" && (
                   <ellipse

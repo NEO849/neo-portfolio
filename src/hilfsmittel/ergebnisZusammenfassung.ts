@@ -2,7 +2,7 @@
 // HILFSMITTEL: Ergebnis-Zusammenfassung (pure, typsicher)
 // Leitet aus den Roh-Antworten der OSINT-Module eine verständliche
 // Klartext-Zusammenfassung + Schweregrad + severity-sortierte Kennzahlen
-// ab. Reine Funktionen ohne Seiteneffekte — die View rendert nur.
+// ab. Reine Funktionen ohne Seiteneffekte, die View rendert nur.
 //
 // Hinweis zu den Roh-Formen: Modul 2 liefert { basis, recon }, Modul 5
 // liefert { domain, shodan }, alle übrigen das jeweilige Ergebnis direkt.
@@ -21,7 +21,7 @@ export interface Kennzahl {
 export interface Zusammenfassung {
   readonly schwere: Schwere;
   readonly verdikt: string;       // kurze Headline
-  readonly kernaussage: string;   // 1–2 Sätze Klartext
+  readonly kernaussage: string;   // 1-2 Sätze Klartext
   readonly kennzahlen: readonly Kennzahl[];  // severity-sortiert (kritisch zuerst)
 }
 
@@ -181,7 +181,7 @@ export function dossierExtrakt(modulNummer: string, daten: object | null): Dossi
   };
 }
 
-/** Klartext-Zusammenfassung je Modul — oder null (z. B. Status-Modul). */
+/** Klartext-Zusammenfassung je Modul, oder null (z. B. Status-Modul). */
 export function fasseErgebnisZusammen(modulNummer: string, daten: object | null): Zusammenfassung | null {
   if (!daten) return null;
   const d = daten as RohSicht;
@@ -356,6 +356,6 @@ export function fasseErgebnisZusammen(modulNummer: string, daten: object | null)
     }
 
     default:
-      return null;  // Status-Modul u. Ä. — Fallback-Hinweis greift in der View.
+      return null;  // Status-Modul u. Ä., Fallback-Hinweis greift in der View.
   }
 }

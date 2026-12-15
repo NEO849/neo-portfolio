@@ -1,8 +1,9 @@
 // ═══════════════════════════════════════════════════════
-// SEITE: ImpressumSeite — Route: /impressum
+// SEITE: ImpressumSeite, Route: /impressum
 // Pflichtangaben nach § 5 DDG.
 // ═══════════════════════════════════════════════════════
 
+import { GlanzTitel } from "../bewegung/GlanzTitel";
 import { motion } from "framer-motion";
 import { SEITEN_EINGANG } from "../bewegung/varianten";
 import { SeitenMeta } from "../bausteine/SeitenMeta";
@@ -14,23 +15,36 @@ export default function ImpressumSeite() {
       <SeitenMeta titel="Impressum" beschreibung="Impressum und Anbieterkennzeichnung nach § 5 DDG für FREE DATA Solutions, Michael Fleps." pfad="/impressum" />
       <motion.div variants={SEITEN_EINGANG} initial="versteckt" animate="sichtbar" exit="verlassen" className="pt-24 pb-20 px-6">
         <div className="max-w-2xl mx-auto">
-          <h1 className="font-display text-3xl font-bold text-white mb-8">Impressum</h1>
+          <GlanzTitel element="h1" sofort klassen="font-display text-2xl md:text-[2rem] font-bold mb-8" kinder="Impressum" />
 
           <div className="space-y-6 text-sm leading-relaxed text-white/70">
             <section>
               <h2 className="font-display text-base font-bold text-white mb-2">Angaben gemäß § 5 DDG</h2>
-              <p>
-                {PERSOENLICH.name}<br />
-                {PERSOENLICH.firma}<br />
-                Ludwigstraße 61<br />
-                90429 Nürnberg<br />
-                Deutschland
-              </p>
+              <div className="flex items-start gap-5">
+                {/* Kleines Inhaber-Foto: zeigt, wer verantwortlich ist, ohne die Startseite zur Bewerbung zu machen */}
+                <img
+                  src="/profilbild.jpg"
+                  alt={`${PERSOENLICH.name}, Inhaber`}
+                  width={72}
+                  height={72}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-[72px] h-[72px] rounded-md object-cover border border-white/10 flex-shrink-0"
+                  onError={(ereignis) => { (ereignis.target as HTMLImageElement).style.display = "none"; }}
+                />
+                <p>
+                  {PERSOENLICH.name} (Inhaber)<br />
+                  {PERSOENLICH.firma}<br />
+                  {PERSOENLICH.strasse}<br />
+                  {PERSOENLICH.plzOrt}<br />
+                  Deutschland
+                </p>
+              </div>
             </section>
 
             <section>
               <h2 className="font-display text-base font-bold text-white mb-2">Kontakt</h2>
-              <p>E-Mail: {PERSOENLICH.email}</p>
+              <p>E-Mail: {PERSOENLICH.email}<br />Telefon: {PERSOENLICH.telefon}</p>
             </section>
 
             <section>
@@ -46,7 +60,7 @@ export default function ImpressumSeite() {
             <section>
               <h2 className="font-display text-base font-bold text-white mb-2">Verbraucherstreitbeilegung</h2>
               <p>
-                Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer
+                Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer
                 Verbraucherschlichtungsstelle teilzunehmen.
               </p>
             </section>

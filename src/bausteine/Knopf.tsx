@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════
 // BAUSTEIN: Knopf
-// Vereinheitlichter Button-Baustein — ersetzt KnopfPrimaer/KnopfSekundaer/
+// Vereinheitlichter Button-Baustein, ersetzt KnopfPrimaer/KnopfSekundaer/
 // KnopfAktion (drei divergierende Interfaces, ein Design-Vokabular).
 // variante="primaer"   → gefüllt, Magnet-Effekt, Glow (ehem. KnopfPrimaer)
 // variante="sekundaer" → Ghost/Outline, ohne Magnet (ehem. KnopfSekundaer)
@@ -31,10 +31,10 @@ interface KnopfProps {
 const VARIANTEN_STIL: Record<KnopfVariante, string> = {
   primaer: `
     relative inline-flex items-center justify-center gap-2
-    px-6 py-3 rounded-xl font-semibold text-sm text-white
-    bg-akzent-500 border border-akzent-400/30
+    px-6 py-3 rounded-xl font-semibold text-sm text-grund-950
+    bg-akzent-400 border border-akzent-300/40
     transition-all duration-200
-    hover:bg-akzent-400 hover:shadow-[0_0_30px_rgba(79,124,251,0.40)]
+    hover:bg-akzent-400 hover:shadow-[0_0_30px_rgba(201, 139, 60,0.40)]
     focus:outline-none focus:ring-2 focus:ring-akzent-400 focus:ring-offset-2 focus:ring-offset-grund-950
     disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:shadow-none
   `,

@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════
-// SEITE: OsintToolSeite — Route: /osint-tools
-// Zeigt die interaktive OSINT-Demo — das Herzstück des Portfolios.
+// SEITE: OsintToolSeite, Route: /osint-tools
+// Zeigt die interaktive OSINT-Demo, das Herzstück des Portfolios.
 // ═══════════════════════════════════════════════════════════════════
 
 import { motion } from "framer-motion";

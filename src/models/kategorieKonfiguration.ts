@@ -2,7 +2,7 @@
 // MODEL: Kategorie-Konfiguration (Single Source of Truth)
 // Eine zentrale Quelle für Akzentfarbe + Label je Projekt-Kategorie.
 // Vorher doppelt gepflegt (KATEGORIE_KONFIGURATION in ProjekteView,
-// AKZENT_FARBE in BilderSeite) — hier zusammengeführt, damit Farben
+// AKZENT_FARBE in BilderSeite), hier zusammengeführt, damit Farben
 // und Labels nirgends mehr auseinanderlaufen.
 // ═══════════════════════════════════════════════════════════════════
 
@@ -24,9 +24,9 @@ export interface KategorieKonfig {
 
 // Werte exakt aus der ProjekteView übernommen (kanonische Quelle).
 export const KATEGORIE_KONFIGURATION: Record<Kategorie, KategorieKonfig> = {
-  security:    { akzentFarbe: "#94a3b8", lichtfarbe: "148, 163, 184", variante: "aktiv",  label: "Security" },
-  development: { akzentFarbe: "#4f7cfb", lichtfarbe: "79, 124, 251",   variante: "akzent", label: "Mobil"    },
-  tooling:     { akzentFarbe: "#8aa0c8", lichtfarbe: "138, 160, 200",  variante: "cyber",  label: "Tooling"  },
+  security:    { akzentFarbe: "#a39b8f", lichtfarbe: "163, 155, 143", variante: "aktiv",  label: "Security" },
+  development: { akzentFarbe: "#c98b3c", lichtfarbe: "201, 139, 60",   variante: "akzent", label: "Mobil"    },
+  tooling:     { akzentFarbe: "#a39b8f", lichtfarbe: "163, 155, 143",  variante: "cyber",  label: "Tooling"  },
 };
 
 /** Fallback-Konfig für unbekannte/fehlende Kategorien. */

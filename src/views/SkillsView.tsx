@@ -16,9 +16,9 @@ const FILTER_OPTIONEN: { wert: SkillFilter; label: string }[] = [
 
 const KATEGORIE_FARBEN: Record<string, string> = {
   security:       "239, 68, 68",
-  development:    "79, 124, 251",
-  infrastructure: "138, 160, 200",
-  tools:          "167, 139, 250",
+  development:    "201, 139, 60",
+  infrastructure: "163, 155, 143",
+  tools:          "214, 163, 115",
 };
 
 const LEVEL_LABELS = ["", "Grundlagen", "Solide", "Fortgeschritten", "Stark", "Experte"];
@@ -57,7 +57,7 @@ export default function SkillsView() {
       <motion.div layout className="grid grid-cols-1 md:grid-cols-2 gap-3">
         <AnimatePresence mode="popLayout">
           {gefiltert.map((skill, index) => {
-            const lichtfarbe = KATEGORIE_FARBEN[skill.kategorie] ?? "79, 124, 251";
+            const lichtfarbe = KATEGORIE_FARBEN[skill.kategorie] ?? "201, 139, 60";
             return (
               <motion.div
                 key={skill.name}

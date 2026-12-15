@@ -1,15 +1,25 @@
+// ═══════════════════════════════════════════════════════════════════
+// KONFIGURATION: Hauptnavigation (eine Quelle für Kopf, Mobil-Menü, Fuß)
+// Firmen-Logik: zuerst Leistungen und Belege, dann Technik und Firma.
+// Der Start-Link entfällt (das Logo führt zur Startseite). "Kontakt" ist
+// als Handlungsaufruf markiert und wird im Kopf als Knopf dargestellt.
+// Pfade bleiben unverändert, damit bestehende Links und SEO erhalten bleiben.
+// ═══════════════════════════════════════════════════════════════════
+
 export interface NavEintrag {
   readonly pfad: string;
   readonly label: string;
+  /** true = Handlungsaufruf (im Kopf als Knopf statt als Textlink). */
+  readonly aufruf?: boolean;
 }
 
 export const NAV_EINTRAEGE: NavEintrag[] = [
-  { pfad: "/",              label: "Start" },
-  { pfad: "/ueber-mich",    label: "Über mich" },
-  { pfad: "/projekte",      label: "Projekte" },
-  { pfad: "/security",      label: "Security" },
-  { pfad: "/referenzen",    label: "Referenzen" },
-  { pfad: "/labor",         label: "Labor" },
-  { pfad: "/osint-tools",   label: "OSINT Tools" },
-  { pfad: "/kontakt",       label: "Kontakt" },
+  { pfad: "/ihr-nutzen",  label: "Ihr Nutzen" },
+  { pfad: "/security",    label: "Pentests" },
+  { pfad: "/referenzen",  label: "Referenzen" },
+  { pfad: "/projekte",    label: "Projekte" },
+  { pfad: "/labor",       label: "Technik" },
+  { pfad: "/osint-tools", label: "OSINT" },
+  { pfad: "/ueber-mich",  label: "Unternehmen" },
+  { pfad: "/kontakt",     label: "Kontakt", aufruf: true },
 ];

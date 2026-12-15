@@ -1,34 +1,42 @@
 // ═══════════════════════════════════════════════════════════════════
 // EINSTIEGSPUNKT: main.tsx
 // Hier startet die gesamte Anwendung.
-// BrowserRouter umschließt alles — Router muss am äußersten Rand sein.
+// BrowserRouter umschließt alles, Router muss am äußersten Rand sein.
 // ═══════════════════════════════════════════════════════════════════
 
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { BrowserRouter } from "react-router-dom";
+import { BrowserRouter, HashRouter } from "react-router-dom";
 import { Anbieter } from "./app/Anbieter";
 import App from "./app/App";
-import { neuLadenGegenStaleChunk } from "./app/chunkSelbstheilung";
+import { starteFehlerUeberwachung } from "./dienste/fehlerUeberwachung";
+import { protokollFuer } from "./dienste/protokoll";
 import "./gestaltung/schriften.ts";
 import "./gestaltung/global.css";
 
-// Selbstheilung bei veralteten Chunks nach einem Deploy: Vite meldet einen
-// fehlgeschlagenen dynamischen Import als `vite:preloadError`. Ein einmaliger,
-// Loop-geschützter Hard-Reload holt frisches HTML + frische Chunks.
-window.addEventListener("vite:preloadError", () => {
-  neuLadenGegenStaleChunk();
-});
+// Globale Fehlerüberwachung ZUERST starten, damit auch Fehler beim ersten
+// Rendern protokolliert werden. Enthält auch die Stale-Chunk-Selbstheilung
+// (vite:preloadError → einmaliger, Loop-geschützter Hard-Reload).
+starteFehlerUeberwachung();
+const log = protokollFuer("start");
+
+// Vorschau-Builds (z. B. als statische Vorschau ohne Server-Rewrites) nutzen
+// Hash-Routing: VITE_ROUTER=hash. Produktion bleibt bei sauberen URLs.
+const Router = import.meta.env.VITE_ROUTER === "hash" ? HashRouter : BrowserRouter;
 
 const wurzelElement = document.getElementById("root");
-if (!wurzelElement) throw new Error("Root-Element nicht gefunden");
+if (!wurzelElement) {
+  const referenz = log.fehler("Root-Element #root fehlt im HTML: App kann nicht starten");
+  throw new Error(`Root-Element nicht gefunden (${referenz})`);
+}
+log.info("App startet", { router: import.meta.env.VITE_ROUTER === "hash" ? "hash" : "browser" });
 
 createRoot(wurzelElement).render(
   <StrictMode>
-    <BrowserRouter>
+    <Router>
       <Anbieter>
         <App />
       </Anbieter>
-    </BrowserRouter>
+    </Router>
   </StrictMode>
 );

@@ -1,8 +1,8 @@
 // ═══════════════════════════════════════════════════════════════════
-// BAUSTEIN: ErgebnisReport — interaktive Terminal-Report-Ansicht
+// BAUSTEIN: ErgebnisReport, interaktive Terminal-Report-Ansicht
 //
 // Wandelt die rohen OSINT-Backend-Daten in eine scannbare, interaktive
-// Darstellung um — im Terminal-Stil (Monospace, Cyber-Palette), aber
+// Darstellung um, im Terminal-Stil (Monospace, Cyber-Palette), aber
 // mit echtem Mehrwert: klickbare Quellen-Links, Copy-Buttons auf
 // Hashes/IPs, animierte Severity-Gauges, Avatare, Filter für lange
 // Listen. Die rohe ASCII-Ausgabe bleibt parallel erhalten (Raw-View).
@@ -29,11 +29,11 @@ const C = {
   gruen:   "#22c55e",
   gelb:    "#f59e0b",
   rot:     "#ef4444",
-  cyber:   "#8aa0c8",
-  akzent:  "#7aa2ff",
-  lila:    "#c084fc",
+  cyber:   "#a39b8f",
+  akzent:  "#e0a65a",
+  lila:    "#d6a373",
   orange:  "#fb923c",
-  neutral: "#9aa4ba", // Chrome/Struktur (gut lesbar) — Farbe bleibt der Bedeutung vorbehalten
+  neutral: "#9aa4ba", // Chrome/Struktur (gut lesbar), Farbe bleibt der Bedeutung vorbehalten
 };
 
 /** Mappt eine Risiko-/Severity-Stufe auf eine Farbe. */
@@ -101,7 +101,7 @@ function useCountUp(ziel: number, dauer = 750): number {
 
 // ─── Primitive: Sektion ─────────────────────────────────────────────
 
-// Sektions-Header sind bewusst einheitlich neutral (kein Regenbogen) — das
+// Sektions-Header sind bewusst einheitlich neutral (kein Regenbogen), das
 // `farbe`-Prop bleibt akzeptiert, wird aber nicht mehr zur Einfärbung genutzt.
 function Sektion({ titel, rechts, children }: {
   titel: string; farbe?: string; rechts?: React.ReactNode; children: React.ReactNode;
@@ -217,7 +217,7 @@ function Marke({ text, farbe = C.neutral, gefuellt }: { text: string; farbe?: st
 
 // ─── Primitive: klickbarer Link-Chip ────────────────────────────────
 
-// Links haben EINE konsistente, interaktive Farbe (cyber) — wie die Inline-
+// Links haben EINE konsistente, interaktive Farbe (cyber), wie die Inline-
 // Links im Report. Das `farbe`-Prop bleibt akzeptiert, wird aber ignoriert.
 function LinkChip({ name, url }: { name: string; url: string; farbe?: string }) {
   const farbe = C.cyber;
@@ -411,7 +411,7 @@ function ReportTelefon({ t }: { t: TelefonErgebnis }) {
 // ─── Bild: GPS-Mini-Map (keyless OpenStreetMap-Embed) ───────────────
 
 function GpsKarte({ lat, lon }: { lat: number; lon: number }) {
-  // bbox um den Punkt (~1.1 km Kantenlänge) + Marker — kein API-Key nötig.
+  // bbox um den Punkt (~1.1 km Kantenlänge) + Marker, kein API-Key nötig.
   const d = 0.006;
   const bbox = `${lon - d},${lat - d},${lon + d},${lat + d}`;
   const src = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${lat},${lon}`;
@@ -1322,7 +1322,7 @@ function ReportStatus() {
 }
 
 // ═══════════════════════════════════════════════════════════════════
-// KLARTEXT — menschliche Zusammenfassung (was bedeutet das für mich?)
+// KLARTEXT, menschliche Zusammenfassung (was bedeutet das für mich?)
 //
 // Steht ganz oben, in LESBARER Schrift (nicht Mono): ein Satz Schlagzeile +
 // eine Erklärung in Alltagssprache. Übersetzt die technischen Daten in

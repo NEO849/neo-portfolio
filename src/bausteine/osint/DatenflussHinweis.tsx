@@ -1,8 +1,8 @@
 // ═══════════════════════════════════════════════════════════════════
-// BAUSTEIN: DatenflussHinweis — DSGVO-Transparenz (Art. 13/14)
+// BAUSTEIN: DatenflussHinweis, DSGVO-Transparenz (Art. 13/14)
 //
 // Zeigt aufklappbar, welche Drittdienste das gewählte Werkzeug
-// SERVERSEITIG kontaktiert (= wohin Daten fließen) — gespeist aus der
+// SERVERSEITIG kontaktiert (= wohin Daten fließen), gespeist aus der
 // maschinenlesbaren Backend-Deklaration (/transparenz).
 // Visuell konsistent zur Seite (Indigo-/Lila-Akzent, Glas-Karten-Stil).
 // ═══════════════════════════════════════════════════════════════════
@@ -12,7 +12,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { transparenzLaden, type WerkzeugDatenfluss } from "../../dienste/osintApi";
 
 // Marken-Palette (konsistent mit dem Design-System / ErgebnisReport)
-const INDIGO = "#7aa2ff";   // akzent-400
+const INDIGO = "#e0a65a";   // akzent-400
 const GRUEN = "#22c55e";    // signal-gruen (semantisch: positiv)
 
 // Modul-Nummer (UI) → Werkzeug-Schlüssel (Backend-Deklaration)

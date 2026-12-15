@@ -16,7 +16,7 @@ export interface ProjektModel {
   readonly titel: string;
   readonly kurzbeschreibung: string;
   readonly langbeschreibung: string;
-  /** Kurzer, leicht verständlicher Nutzen/Mehrwert (1–2 Sätze) — „Was bringt es?". */
+  /** Kurzer, leicht verständlicher Nutzen/Mehrwert (1-2 Sätze), „Was bringt es?". */
   readonly mehrwert: string;
   readonly kategorie: "security" | "development" | "tooling";
   readonly technologien: string[];
@@ -81,7 +81,7 @@ export interface ScoringKategorie {
 }
 
 // ═══════════════════════════════════════════════════════
-// SENIOR-ELITE: markmem — selbst-lernendes KI-Gedächtnis (5-Tier-Laden)
+// SENIOR-ELITE: markmem, selbst-lernendes KI-Gedächtnis (5-Tier-Laden)
 // ═══════════════════════════════════════════════════════
 
 export interface MemoryTierModel {
@@ -90,7 +90,7 @@ export interface MemoryTierModel {
   readonly loaded: string;
   readonly lifecycle: string;
   readonly anzahl?: string;
-  readonly farbeRgb: string;        // "79, 124, 251" Format
+  readonly farbeRgb: string;        // "201, 139, 60" Format
   /** Optionale Klartext-Erklärung für Aufklapp-Detail. */
   readonly bedeutung?: string;
 }

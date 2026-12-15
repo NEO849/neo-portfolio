@@ -8,7 +8,7 @@ import { LegalModal, type LegalTab } from "../bausteine/LegalModal";
 import { STATISCHE_TEXTKARTE } from "../bewegung/varianten";
 
 const CYBER_RGB = "22, 211, 238";
-const CYBER_HEX = "#8aa0c8";
+const CYBER_HEX = "#a39b8f";
 
 interface KontaktEintrag {
   href: string;
@@ -175,7 +175,7 @@ function KontaktFormular() {
         }),
       });
 
-      // JSON separat parsen — nicht-JSON-Antworten (HTML-Fehlerseiten) dürfen
+      // JSON separat parsen, nicht-JSON-Antworten (HTML-Fehlerseiten) dürfen
       // den eigentlichen HTTP-Status-Check nicht blockieren
       let daten: { erfolg?: boolean; fehler?: string } = {};
       try { daten = await antwort.json(); } catch { /* non-JSON body */ }
@@ -241,7 +241,7 @@ function KontaktFormular() {
           <div className="h-px flex-1 bg-white/[0.04]" />
         </div>
 
-        {/* Name + E-Mail — 2 Spalten ab sm */}
+        {/* Name + E-Mail, 2 Spalten ab sm */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
           <EingabeFeld
             label="Name *"
@@ -302,7 +302,7 @@ function KontaktFormular() {
           )}
         </div>
 
-        {/* Honeypot — off-screen, für Bots sichtbar, für Menschen nicht */}
+        {/* Honeypot, off-screen, für Bots sichtbar, für Menschen nicht */}
         <div
           aria-hidden="true"
           style={{
@@ -334,7 +334,7 @@ function KontaktFormular() {
         {/* Footer: Datenschutz-Hinweis + Button */}
         <div className="mt-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
           <p className="text-[10px] font-mono text-white/25 leading-relaxed">
-            Deine Angaben werden nur zur Bearbeitung deiner Nachricht verwendet.
+            Ihre Angaben werden nur zur Bearbeitung Ihrer Nachricht verwendet.
           </p>
           <Knopf
             variante="aktion"
@@ -373,7 +373,7 @@ export default function KontaktView() {
 
       <AbschnittsTitel
         prefix="> kontakt"
-        untertitel="Interesse an Zusammenarbeit, Jobangeboten oder fachlichem Austausch? Ich freue mich auf deine Nachricht."
+        untertitel="Sie möchten eine Anwendung oder ein KI-System prüfen lassen? Schreiben Sie kurz, worum es geht."
         klassen="mb-10"
       />
 
@@ -414,7 +414,7 @@ export default function KontaktView() {
                       border:     `1px solid rgba(${CYBER_RGB}, 0.22)`,
                     }}
                   >
-                    {eintrag.icon}
+                    <span aria-hidden className="w-2 h-2 bg-akzent-400/80" />
                   </div>
                   <div className="min-w-0">
                     <div className="font-semibold text-white text-sm leading-snug">

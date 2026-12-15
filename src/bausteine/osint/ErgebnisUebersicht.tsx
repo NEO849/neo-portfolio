@@ -2,10 +2,10 @@
 // BAUSTEIN: ErgebnisUebersicht
 // Premium-Zusammenfassung ganz oben über den OSINT-Resultaten:
 //   • Schweregrad auf einen Blick (Farbe + Etikett)
-//   • Verdikt + 1–2 Sätze Klartext („was bedeutet das?")
+//   • Verdikt + 1-2 Sätze Klartext („was bedeutet das?")
 //   • severity-sortierte Kennzahlen (Kritisches zuerst)
 //   • „Nächste Schritte"-Chips aus den Pivots (klare Folge-Aktionen)
-// Reine Darstellung — die Logik liegt im Hilfsmittel (testbar, pur).
+// Reine Darstellung, die Logik liegt im Hilfsmittel (testbar, pur).
 // ═══════════════════════════════════════════════════════════════════
 
 import {
@@ -20,7 +20,7 @@ interface ErgebnisUebersichtProps {
   onPivot?: (typ: string, wert: string) => void;
 }
 
-// Severity-Stilwelt — ruhig, nicht grell (Premium statt Alarm).
+// Severity-Stilwelt, ruhig, nicht grell (Premium statt Alarm).
 const STIL: Record<Schwere, { etikett: string; text: string; rand: string; flaeche: string; balken: string; punkt: string }> = {
   kritisch:   { etikett: "Kritisch",     text: "text-signal-rot",   rand: "border-signal-rot/30",   flaeche: "bg-signal-rot/[0.06]",   balken: "bg-signal-rot",   punkt: "bg-signal-rot" },
   auffaellig: { etikett: "Auffällig",    text: "text-signal-gelb",  rand: "border-signal-gelb/30",  flaeche: "bg-signal-gelb/[0.06]",  balken: "bg-signal-gelb",  punkt: "bg-signal-gelb" },
@@ -77,7 +77,7 @@ export function ErgebnisUebersicht({ modulNummer, daten, onPivot }: ErgebnisUebe
           </div>
         )}
 
-        {/* Nächste Schritte — klickbare Pivots */}
+        {/* Nächste Schritte, klickbare Pivots */}
         {pivots.length > 0 && onPivot && (
           <div className="mt-4 pt-3.5 border-t border-white/[0.06]">
             <span className="block font-mono text-[10px] uppercase tracking-[0.18em] text-white/40 mb-2">Nächste Schritte</span>

@@ -2,7 +2,7 @@
 // MODEL: voice-bridge Demo (1:1-Nachbau, vollständig simuliert)
 //
 // Typen + Mock-Daten für den getreuen Klon der echten voice-bridge.
-// Es gibt KEIN Backend, KEINEN Mikrofon-Zugriff und KEINE Speicherung —
+// Es gibt KEIN Backend, KEINEN Mikrofon-Zugriff und KEINE Speicherung -
 // alle Zustände (Aufnahme, Transkription, Sessions, Queue, History,
 // Einstellungen) werden rein im Browser simuliert.
 // ═══════════════════════════════════════════════════════════════════

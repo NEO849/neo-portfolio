@@ -55,7 +55,7 @@ export function DatenschutzModal({ offen, modulName, hinweise, onBestaetigen, on
                 </div>
               </div>
 
-              {/* Hinweise — kompakt */}
+              {/* Hinweise, kompakt */}
               <div className="px-5 py-4 space-y-1.5">
                 {hinweise.map((h, i) => (
                   <div key={i} className="flex items-start gap-2 text-xs text-white/72">

@@ -24,18 +24,16 @@ export function Fusszeile() {
               to="/"
               className="inline-block mb-4 opacity-90 hover:opacity-100 focus-visible:opacity-100 transition-opacity duration-200 focus-visible:outline-none rounded-sm focus-visible:ring-2 focus-visible:ring-akzent-400/60"
             >
-              <img
-                src="/assets/free-data-logo.svg"
-                alt="FREE DATA Solutions Logo"
-                width={651}
-                height={121}
-                decoding="async"
-                className="h-8 md:h-10 w-auto"
-              />
+              {/* Wortmarke als Text (statt altem Logo-SVG im Azur-Ton): gleiche Marke wie im Kopf */}
+              <span className="font-mono text-sm tracking-widest">
+                <span aria-hidden className="inline-block w-2 h-2 bg-akzent-400 mr-2.5 align-middle" />
+                <span className="text-white/90 font-semibold">FREE DATA </span>
+                <span className="text-white/55">Solutions</span>
+              </span>
             </Link>
             <p className="text-xs text-white/70 leading-relaxed max-w-xs">
-              Sichere KI-Automation & KI-automatisierte Pentests.<br />
-              KI-Systeme bauen, absichern und prüfen — aus einer Hand, aus Nürnberg.
+              Penetrationstests, KI-Sicherheit und sichere Automation.<br />
+              Inhabergeführt aus Nürnberg, remote im DACH-Raum.
             </p>
           </div>
 
@@ -92,8 +90,8 @@ export function Fusszeile() {
         {/* Copyright-Zeile */}
         <div className="pt-8 border-t border-white/[0.05] flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-white/55 font-mono">
-            <span className="text-akzent-400">© {aktuellesJahr()} {PERSOENLICH.name}</span>
-            {". Alle Rechte vorbehalten"}
+            <span className="text-akzent-400">© {aktuellesJahr()} {PERSOENLICH.firma}</span>
+            {" · Inhaber "}{PERSOENLICH.name}
           </p>
           <p className="text-xs text-white/60 font-mono flex items-center gap-3">
             <Link to="/impressum" className="hover:text-akzent-400 transition-colors">Impressum</Link>

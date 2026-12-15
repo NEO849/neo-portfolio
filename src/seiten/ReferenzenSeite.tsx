@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════
-// SEITE: ReferenzenSeite — Route: /referenzen
+// SEITE: ReferenzenSeite, Route: /referenzen
 // Proof: Case-Study, Beispiel-Bericht, Demo-Verweis.
 // ═══════════════════════════════════════════════════════
 

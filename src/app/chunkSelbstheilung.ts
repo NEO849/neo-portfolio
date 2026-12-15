@@ -9,7 +9,7 @@
 // Nutzer sieht eine Fehlermeldung statt der Seite.
 //
 // Lösung: Bei einem fehlgeschlagenen Chunk-Load EINMAL hart neu laden. Das
-// holt frisches index.html + frische Chunk-Hashes — die Seite repariert sich
+// holt frisches index.html + frische Chunk-Hashes, die Seite repariert sich
 // selbst, ohne dass jemand den Cache leeren muss. Ein sessionStorage-Wächter
 // verhindert Reload-Schleifen (falls der Fehler doch dauerhaft ist).
 // ═══════════════════════════════════════════════════════════════════
@@ -20,10 +20,10 @@ const NEULADE_SCHLUESSEL = "neo:chunk-neuladen-ts";
 const NEULADE_FENSTER_MS = 10_000;
 
 /**
- * Lädt die Seite genau EINMAL pro 10-Sekunden-Fenster neu — als Selbstheilung
+ * Lädt die Seite genau EINMAL pro 10-Sekunden-Fenster neu, als Selbstheilung
  * gegen veraltete Chunks. Gibt `true` zurück, wenn ein Reload ausgelöst wurde.
  * Schlägt sessionStorage fehl (z.B. iOS-Privatmodus), wird bewusst NICHT
- * automatisch neu geladen — dann übernimmt die FehlerGrenze die UX.
+ * automatisch neu geladen, dann übernimmt die FehlerGrenze die UX.
  */
 export function neuLadenGegenStaleChunk(): boolean {
   try {
@@ -46,7 +46,7 @@ export function neuLadenGegenStaleChunk(): boolean {
  * einmaliger Hard-Reload heilt das. Bleibt es dabei, fliegt der Fehler an die
  * FehlerGrenze (sichtbare, bedienbare Meldung statt leerer Seite).
  *
- * Verhalten im Erfolgsfall ist IDENTISCH zu React.lazy() — kein Unterschied
+ * Verhalten im Erfolgsfall ist IDENTISCH zu React.lazy(), kein Unterschied
  * für die laufende Seite.
  */
 export function lazyMitNeuversuch<T extends ComponentType<unknown>>(

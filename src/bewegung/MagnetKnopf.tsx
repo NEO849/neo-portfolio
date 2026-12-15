@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════
-// BEWEGUNG: MagnetKnopf — Magnetischer Hover-Effekt
-// Der Knopf folgt der Maus subtil — erzeugt Lebendigkeit & Identität.
+// BEWEGUNG: MagnetKnopf, Magnetischer Hover-Effekt
+// Der Knopf folgt der Maus subtil, erzeugt Lebendigkeit & Identität.
 // Aufgabe: Markengeste, Wiedererkennungswert, Handlungsaufforderung
 // Verwendung: <MagnetKnopf> statt normalem <button> für CTAs
 // ═══════════════════════════════════════════════════════════════════
@@ -13,7 +13,7 @@ import { KURVEN } from "./varianten";
 interface MagnetKnopfProps {
   children: ReactNode;
   klassen?: string;
-  staerke?: number;     // 0–1, wie stark der Magnet-Effekt ist
+  staerke?: number;     // 0-1, wie stark der Magnet-Effekt ist
   onClick?: () => void;
   typ?: "button" | "submit" | "reset";
   deaktiviert?: boolean;

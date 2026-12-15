@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════
 // BAUSTEIN: TippText
-// Enthüllt einen Satz Wort für Wort — für den "wird gerade transkribiert"-
+// Enthüllt einen Satz Wort für Wort, für den "wird gerade transkribiert"-
 // Effekt der frisch erkannten Nachricht. Ohne Animation (oder bei
 // reduzierter Bewegung) erscheint der Text sofort vollständig.
 // ═══════════════════════════════════════════════════════════════════

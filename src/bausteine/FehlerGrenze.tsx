@@ -3,9 +3,9 @@
 //
 // Letztes Sicherheitsnetz: wirft IRGENDEINE Route beim Rendern einen Fehler
 // (oder scheitert ein Lazy-Chunk-Load endgültig), reißt React sonst den GANZEN
-// Baum ab — sichtbar bleibt nur der Body-Hintergrund ("nur Hintergrund"-Bug).
+// Baum ab, sichtbar bleibt nur der Body-Hintergrund ("nur Hintergrund"-Bug).
 // Diese Grenze fängt das ab und zeigt stattdessen eine ruhige, bedienbare
-// Meldung — visuell exakt im Stil der 404-Seite (kein neues Design).
+// Meldung, visuell exakt im Stil der 404-Seite (kein neues Design).
 //
 // `resetSchluessel` (z.B. der Pfadname) setzt den Fehler-Zustand bei einem
 // Routenwechsel automatisch zurück → nach dem Navigieren wird neu versucht.
@@ -13,6 +13,9 @@
 // ═══════════════════════════════════════════════════════════════════
 
 import { Component, type ErrorInfo, type ReactNode } from "react";
+import { protokollFuer } from "../dienste/protokoll";
+
+const log = protokollFuer("fehlergrenze");
 
 interface FehlerGrenzeProps {
   children: ReactNode;
@@ -22,6 +25,8 @@ interface FehlerGrenzeProps {
 
 interface FehlerGrenzeState {
   hatFehler: boolean;
+  /** Kurze Fehler-Referenz (z. B. F-7K2Q), die der Nutzer nennen kann. */
+  referenz?: string;
 }
 
 export class FehlerGrenze extends Component<FehlerGrenzeProps, FehlerGrenzeState> {
@@ -32,14 +37,20 @@ export class FehlerGrenze extends Component<FehlerGrenzeProps, FehlerGrenzeState
   }
 
   componentDidCatch(fehler: Error, info: ErrorInfo): void {
-    // Bewusst nur Konsole: kein externer Call, keine Daten verlassen das Gerät.
-    // eslint-disable-next-line no-console
-    console.error("[FehlerGrenze] Render-Fehler abgefangen:", fehler, info.componentStack);
+    // Strukturiert ins Protokoll (maskiert, nur lokal). Die Referenz wird dem
+    // Nutzer angezeigt: nennt er sie, findet man den Eintrag per
+    // window.__protokoll.eintraege() sofort wieder.
+    const referenz = log.fehler("Render-Fehler in einer Ansicht abgefangen", {
+      fehler,
+      komponentenStapel: info.componentStack ?? "",
+      pfad: typeof window !== "undefined" ? window.location.pathname : "",
+    });
+    this.setState({ referenz });
   }
 
   componentDidUpdate(vorherigeProps: FehlerGrenzeProps): void {
     if (this.state.hatFehler && vorherigeProps.resetSchluessel !== this.props.resetSchluessel) {
-      this.setState({ hatFehler: false });
+      this.setState({ hatFehler: false, referenz: undefined });
     }
   }
 
@@ -60,6 +71,11 @@ export class FehlerGrenze extends Component<FehlerGrenzeProps, FehlerGrenzeState
           Diese Ansicht konnte nicht geladen werden. Häufig hilft schon ein Neuladen,
           dabei wird die aktuelle Version frisch geholt.
         </p>
+        {this.state.referenz && (
+          <p className="font-mono text-xs text-white/50 mb-6">
+            Fehler-Referenz: <span className="text-akzent-300">{this.state.referenz}</span>
+          </p>
+        )}
         <div className="flex items-center gap-4">
           <button
             type="button"
@@ -69,7 +85,7 @@ export class FehlerGrenze extends Component<FehlerGrenzeProps, FehlerGrenzeState
             Neu laden
           </button>
           <a href="/" className="text-akzent-400 font-mono text-sm hover:underline">
-            ← Zur Startseite
+            Zur Startseite
           </a>
         </div>
       </div>

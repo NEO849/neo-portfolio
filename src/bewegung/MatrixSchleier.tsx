@@ -11,7 +11,7 @@ import { useEffect, useRef } from "react";
 import { useBewegungErlaubt } from "./hooks/useBewegungErlaubt";
 
 interface MatrixSchleierProps {
-  /** Gesamt-Deckkraft des Schleiers (0–1). Dezent halten. */
+  /** Gesamt-Deckkraft des Schleiers (0-1). Dezent halten. */
   deckkraft?: number;
   klassen?: string;
 }
@@ -32,7 +32,7 @@ export function MatrixSchleier({ deckkraft = 0.36, klassen = "" }: MatrixSchleie
     flaeche.width = breite;
     flaeche.height = hoehe;
 
-    // Zeichensatz mit Tech-Anmutung — keine Wertung, reine Textur.
+    // Zeichensatz mit Tech-Anmutung, keine Wertung, reine Textur.
     const zeichensatz = "01{}[]();=></>#!_$ const async await import token auth graphql".split("");
     const spaltenBreite = 16;
     let spalten = Math.floor(breite / spaltenBreite);
@@ -50,8 +50,8 @@ export function MatrixSchleier({ deckkraft = 0.36, klassen = "" }: MatrixSchleie
         const zufall = Math.random();
         // Selten ein heller Azur-„Kopf", meist sehr blasse Spur.
         if (zufall > 0.986) pinsel.fillStyle = "rgba(169, 196, 255, 0.55)";
-        else if (zufall > 0.95) pinsel.fillStyle = "rgba(122, 162, 255, 0.22)";
-        else pinsel.fillStyle = "rgba(122, 162, 255, 0.06)";
+        else if (zufall > 0.95) pinsel.fillStyle = "rgba(224, 166, 90, 0.22)";
+        else pinsel.fillStyle = "rgba(224, 166, 90, 0.06)";
         pinsel.fillText(zeichen, x, y);
         if (y > hoehe && Math.random() > 0.985) tropfen[spalte] = 0;
         tropfen[spalte] += 0.42;
@@ -75,7 +75,7 @@ export function MatrixSchleier({ deckkraft = 0.36, klassen = "" }: MatrixSchleie
     };
   }, [bewegungErlaubt]);
 
-  // Reduced-Motion: kein Canvas — der ruhige Aurora-Hintergrund bleibt.
+  // Reduced-Motion: kein Canvas, der ruhige Aurora-Hintergrund bleibt.
   if (!bewegungErlaubt) return null;
 
   const maske =

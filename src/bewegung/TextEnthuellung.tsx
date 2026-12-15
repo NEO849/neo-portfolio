@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════
-// BEWEGUNG: TextEnthuellung — Wort-für-Wort Reveal
-// Überschriften erscheinen nicht einfach — sie werden enthüllt.
+// BEWEGUNG: TextEnthuellung, Wort-für-Wort Reveal
+// Überschriften erscheinen nicht einfach, sie werden enthüllt.
 // Aufgabe: Fokus lenken, Wichtigkeit signalisieren
 // Verwendung: <TextEnthuellung text="Titel hier" element="h1" />
 // ═══════════════════════════════════════════════════════════════════

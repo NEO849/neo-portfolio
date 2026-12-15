@@ -12,7 +12,7 @@ import { KATEGORIE_KONFIGURATION, kategorieKonfig } from "../models/kategorieKon
 
 // ─── Kategorie-Konfiguration ──────────────────────────────────────
 // Akzentfarben + Labels kommen aus der gemeinsamen Quelle
-// (models/kategorieKonfiguration) — keine Doppelpflege mehr.
+// (models/kategorieKonfiguration), keine Doppelpflege mehr.
 
 const FILTER_TABS: GlassTab[] = [
   { id: "alle",        label: "Alle" },
@@ -65,7 +65,7 @@ function ProjektKarte({ projekt, onBildKlick }: { projekt: ProjektModel; onBildK
         <div className="space-y-4">
           <p className="text-sm text-white/70 leading-relaxed">{projekt.langbeschreibung}</p>
 
-          {/* Was es bringt — kurzer, leicht verständlicher Nutzen */}
+          {/* Was es bringt, kurzer, leicht verständlicher Nutzen */}
           <div
             className="rounded-2xl2 border p-4"
             style={{ borderColor: `${cfg.akzentFarbe}33`, background: `${cfg.akzentFarbe}0d` }}
@@ -94,7 +94,7 @@ function ProjektKarte({ projekt, onBildKlick }: { projekt: ProjektModel; onBildK
             </ul>
           </div>
 
-          {/* Vorschau-Leiste — horizontal scrollbar, Klick öffnet den grossen Viewer */}
+          {/* Vorschau-Leiste, horizontal scrollbar, Klick öffnet den grossen Viewer */}
           {bilder.length > 0 && (
             <div>
               <p className="font-mono text-[11px] tracking-widest mb-2.5" style={{ color: `${cfg.akzentFarbe}99` }}>

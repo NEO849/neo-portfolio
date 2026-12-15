@@ -3,32 +3,32 @@
 //
 // Pro-Route Meta-Tags (Title · Description · OG-Card) via react-helmet-async.
 // Eine zentrale Komponente, damit alle Seiten konsistent dieselben Felder
-// setzen — und nicht jede Seite das Wheel neu erfindet.
+// setzen, und nicht jede Seite das Wheel neu erfindet.
 //
 // Verwendung:
 //   <SeitenMeta
 //     titel="Labor"
-//     beschreibung="Senior-Elite System-Architektur — 25 MCPs · 32 Agents · 12 Workflows"
+//     beschreibung="Senior-Elite System-Architektur, 25 MCPs · 32 Agents · 12 Workflows"
 //     pfad="/labor"
 //   />
 // ═══════════════════════════════════════════════════════════════════
 
 import { Helmet } from "react-helmet-async";
 
-const SITE_NAME = "Michael Fleps";
+const SITE_NAME = "FREE DATA Solutions";
 const SITE_BASIS_URL = "https://www.f3-data-solutions.com";
-const DEFAULT_OG_IMAGE = "/profilbild.jpg";
+const DEFAULT_OG_IMAGE = "/medien/vorschaubild.png";
 
 interface SeitenMetaProps {
   /** Seiten-spezifischer Titel ohne Site-Name (wird automatisch angehängt). */
   titel: string;
-  /** ~150–160 Zeichen. Erscheint in Google-Snippet + OG-Card. */
+  /** ~150-160 Zeichen. Erscheint in Google-Snippet + OG-Card. */
   beschreibung: string;
   /** Pfad ab Domain-Root, z.B. "/labor". Für canonical + OG-URL. */
   pfad?: string;
-  /** Optionales OG-Image — default ist /profilbild.jpg. */
+  /** Optionales OG-Image, default ist /profilbild.jpg. */
   ogBild?: string;
-  /** Robots-Direktive — z.B. "noindex" für interne Seiten. Default: "index, follow". */
+  /** Robots-Direktive, z.B. "noindex" für interne Seiten. Default: "index, follow". */
   robots?: string;
 }
 
@@ -50,7 +50,7 @@ export function SeitenMeta({
       <meta name="robots" content={robots} />
       <link rel="canonical" href={url} />
 
-      {/* Open Graph — LinkedIn, Slack, Discord */}
+      {/* Open Graph, LinkedIn, Slack, Discord */}
       <meta property="og:type" content="website" />
       <meta property="og:site_name" content={SITE_NAME} />
       <meta property="og:title" content={vollerTitel} />
