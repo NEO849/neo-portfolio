@@ -13,6 +13,7 @@ import { AusklappKarte } from "../bausteine/AusklappKarte";
 import { TrustBoundaryDiagramm } from "../bausteine/TrustBoundaryDiagramm";
 import { AngriffsSimulation } from "../bausteine/AngriffsSimulation";
 import { PipelineKette } from "../bausteine/PipelineKette";
+import { ScrollReveal } from "../bewegung/ScrollReveal";
 import {
   REPORTE, WEITERE_BEFUNDE, BEISPIEL_BERICHT, SCHWERE_META,
 } from "../models/referenzenDaten";
@@ -159,36 +160,44 @@ export default function ReferenzenView() {
       />
 
       {/* Wie wir finden, die automatisierte Pipeline */}
-      <div className="mb-12">
+      <ScrollReveal klassen="mb-12">
         <h3 className="font-display text-lg font-bold text-white mb-1">So wird gefunden: die automatisierte Pipeline</h3>
         <p className="text-sm text-white/50 mb-5">
           Dieselbe Recon-Pipeline, die diese Befunde aufgespürt hat, vom Scope bis zum priorisierten Kandidaten,
           jeder Schritt reproduzierbar.
         </p>
         <PipelineKette />
-      </div>
+      </ScrollReveal>
 
       {/* Flaggschiff-Reporte */}
-      <h3 className="font-display text-lg font-bold text-white mb-4">Ausgewählte Befunde</h3>
+      <ScrollReveal>
+        <h3 className="font-display text-lg font-bold text-white mb-4">Ausgewählte Befunde</h3>
+      </ScrollReveal>
       <div className="space-y-4">
-        {REPORTE.map((r) => (
-          <ReportDoc key={r.id} r={r} />
+        {REPORTE.map((r, i) => (
+          <ScrollReveal key={r.id} delay={i * 0.06}>
+            <ReportDoc r={r} />
+          </ScrollReveal>
         ))}
       </div>
 
       {/* Weitere bestätigte Befunde */}
       <div className="mt-12">
-        <h3 className="font-display text-lg font-bold text-white mb-1">Weitere bestätigte Befunde</h3>
-        <p className="text-sm text-white/50 mb-5">Auszug, anonymisiert, jeweils mit Demo zum Ausführen.</p>
+        <ScrollReveal>
+          <h3 className="font-display text-lg font-bold text-white mb-1">Weitere bestätigte Befunde</h3>
+          <p className="text-sm text-white/50 mb-5">Auszug, anonymisiert, jeweils mit Demo zum Ausführen.</p>
+        </ScrollReveal>
         <div className="space-y-4">
-          {WEITERE_BEFUNDE.map((b) => (
-            <KurzBefundKarte key={b.id} b={b} />
+          {WEITERE_BEFUNDE.map((b, i) => (
+            <ScrollReveal key={b.id} delay={i * 0.06}>
+              <KurzBefundKarte b={b} />
+            </ScrollReveal>
           ))}
         </div>
       </div>
 
       {/* Beispiel-Bericht (erfundene Daten) */}
-      <div className="mt-12">
+      <ScrollReveal klassen="mt-12">
         <h3 className="font-display text-lg font-bold text-white mb-1">So sieht ein Ergebnis aus</h3>
         <p className="text-sm text-white/50 mb-5">
           Ein Sicherheits-Check endet mit einer klaren Ampel und nachvollziehbaren Befunden, nicht mit einer
@@ -225,10 +234,10 @@ export default function ReferenzenView() {
             </ul>
           </div>
         </InfoKarte>
-      </div>
+      </ScrollReveal>
 
       {/* CTA */}
-      <div className="mt-10 flex flex-wrap items-center gap-4 rounded-3xl2 border border-akzent-500/20 bg-akzent-500/[0.05] p-6">
+      <ScrollReveal klassen="mt-10 flex flex-wrap items-center gap-4 rounded-3xl2 border border-akzent-500/20 bg-akzent-500/[0.05] p-6">
         <div className="flex-1 min-w-[12rem]">
           <h3 className="font-display text-base font-bold text-white">Write-up und Nachweis auf Anfrage</h3>
           <p className="text-sm text-white/60 mt-1">
@@ -243,7 +252,7 @@ export default function ReferenzenView() {
           Erstgespräch anfragen
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
         </Link>
-      </div>
+      </ScrollReveal>
     </section>
   );
 }

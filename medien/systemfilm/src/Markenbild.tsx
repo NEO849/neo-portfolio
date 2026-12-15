@@ -23,7 +23,7 @@ const SCHRIFT_DATEIEN = [
 ];
 
 /** Lädt die lokalen Schriften und hält das Rendern an, bis sie bereit sind. */
-function useSchriftenGeladen(): boolean {
+export function useSchriftenGeladen(): boolean {
   const [griff] = useState(() => delayRender("Schriften laden"));
   const [bereit, setBereit] = useState(false);
   useEffect(() => {
