@@ -21,7 +21,7 @@ const GROESSEN = {
 export function LadeanzeigePuls({
   text,
   groesse = "mittel",
-  farbe = "#4f7cfb",
+  farbe = "#c98b3c",
 }: LadeanzeigePulsProps) {
   return (
     <div className="flex items-center gap-3">

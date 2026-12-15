@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════
-// BAUSTEIN: PeekKarussell — horizontales Peek-Karussell mit Scroll-Snap
+// BAUSTEIN: PeekKarussell, horizontales Peek-Karussell mit Scroll-Snap
 //
 // Ein Vorschaubild prominent in der MITTE, die Nachbarn links/rechts
 // ANGESCHNITTEN sichtbar, smooth horizontal scroll-/wischbar mit Snap.
@@ -9,11 +9,11 @@
 // Zwei Einsatzarten über EINE Komponente:
 //   (1) Mit `onOeffnen`: Tap/Enter auf das MITTIGE Item öffnet (z.B.
 //       Projekt). Tap auf einen Nachbarn zentriert ihn nur.
-//   (2) Ohne `onOeffnen`: reines Durchblättern (Foto-Ebene) — Tap auf
+//   (2) Ohne `onOeffnen`: reines Durchblättern (Foto-Ebene), Tap auf
 //       Nachbarn zentriert, Tap auf die Mitte tut nichts.
 //
 // Portrait-Präsentation (unsere Bilder sind Phone-Screenshots ~0.46):
-//   App-Store-/Apple-Music-Stil — das Cover unscharf gezoomt als
+//   App-Store-/Apple-Music-Stil, das Cover unscharf gezoomt als
 //   Hintergrund FÜLLT das aspect-[3/4]-Item, das scharfe Bild liegt
 //   CONTAINED darüber. So kein hässlicher Crop, trotzdem volle Bühne.
 //   Item-Breiten an Portrait angepasst (Mitte breit, Nachbarn schmal
@@ -22,7 +22,7 @@
 //
 // Zentrierung (auch erstes/letztes Item): leere Spacer-<li> links/rechts
 // mit Breite = (100 − Item-Breite)/2 je Breakpoint. So snappt das erste
-// Item bereits bei scrollLeft 0 in die Mitte — ohne Mess-Logik, ohne
+// Item bereits bei scrollLeft 0 in die Mitte, ohne Mess-Logik, ohne
 // Rückkopplungs-Kreis. Alle Items sind gleich breit (kein Layout-Reflow),
 // die Mitte wirkt allein über scale/opacity/blur prominent.
 //
@@ -43,9 +43,9 @@ import {
 } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 
-// Navigations-Akzent (Dots + Pfeile) — exakt der Logo-Ton von „Solutions"
-// (akzent-400 #7aa2ff), durchgehend, unabhängig von der Projekt-Kategorie.
-const AKZENT = "#7aa2ff";
+// Navigations-Akzent (Dots + Pfeile), exakt der Logo-Ton von „Solutions"
+// (akzent-400 #e0a65a), durchgehend, unabhängig von der Projekt-Kategorie.
+const AKZENT = "#e0a65a";
 
 // ─── Daten-Vertrag ──────────────────────────────────────────────────
 
@@ -54,7 +54,7 @@ export interface PeekEintrag {
   readonly quelle: string;
   /** Titel (Caption-Überschrift + A11y-Label). */
   readonly titel: string;
-  /** Optionaler Kurzname fürs Köpfchen (titelOben) — fällt auf titel zurück. */
+  /** Optionaler Kurzname fürs Köpfchen (titelOben), fällt auf titel zurück. */
   readonly kopfzeile?: string;
   /** Optionaler Untertitel (eine Zeile Kontext). */
   readonly untertitel?: string;
@@ -77,7 +77,7 @@ interface PeekKarussellProps {
   readonly ariaLabel: string;
   /**
    * "oben": aktiver Titel mittig in der Kopfzeile (auf Höhe des Zählers) statt
-   * Caption unter der Bühne — für die Projekt-Auswahl, deren Klick ohnehin in
+   * Caption unter der Bühne, für die Projekt-Auswahl, deren Klick ohnehin in
    * die erklärende Detailview führt. Default = Caption unten (Foto-Ebene).
    */
   readonly titelOben?: boolean;
@@ -100,7 +100,7 @@ function staggerFuer(distanz: number, reduziert: boolean): StaggerStil {
   return { scale: 0.84, opacity: 0.32, filter: "blur(9px)" };
 }
 
-/** Außen-Glow je Distanz — in der Akzentfarbe des Items getönt. */
+/** Außen-Glow je Distanz, in der Akzentfarbe des Items getönt. */
 function schattenFuer(distanz: number, akzent: string, reduziert: boolean): string {
   if (reduziert) {
     return `0 8px 24px -10px ${akzent}40, 0 6px 24px -10px rgba(0,0,0,0.4)`;
@@ -204,7 +204,7 @@ export function PeekKarussell({
     setAktiverIndex((alt) => Math.max(0, Math.min(alt, anzahl - 1)));
   }, [anzahl]);
 
-  // ─── #1 Programmatisch zur Mitte scrollen — Index DIREKT setzen ────
+  // ─── #1 Programmatisch zur Mitte scrollen, Index DIREKT setzen ────
   // Der ziel-Index ist bereits gültig (gewrappt vom Aufrufer); der Clamp
   // ist nur ein Sicherheitsnetz. setAktiverIndex DIREKT, damit Pfeile/Dots
   // zuverlässig weiterschalten (nicht aufs Observer-Timing warten). Der
@@ -376,7 +376,7 @@ export function PeekKarussell({
                 className={`snap-center shrink-0 ${breite}`}
                 aria-current={istAktiv ? "true" : undefined}
               >
-                {/* #3 TEXTFREIES Bild-Item — sauber, nur App-Store-Bild +
+                {/* #3 TEXTFREIES Bild-Item, sauber, nur App-Store-Bild +
                     dezenter Akzent-Schimmer. Caption steht unter der Bühne. */}
                 <motion.figure
                   className="relative m-0 overflow-hidden rounded-3xl border border-white/12 bg-grund-900"
@@ -395,7 +395,7 @@ export function PeekKarussell({
                     type="button"
                     onClick={() => handleItemKlick(index)}
                     aria-label={tapLabel}
-                    /* Mittiges Item ohne onOeffnen ist nicht „klickbar" —
+                    /* Mittiges Item ohne onOeffnen ist nicht „klickbar" -
                        bleibt fokussierbar fürs Tastatur-Blättern, tut aber
                        beim Aktivieren nichts (kein Cursor-Hinweis). */
                     className={`group block w-full aspect-[3/4] text-left
@@ -444,9 +444,9 @@ export function PeekKarussell({
         </ul>
       </div>
 
-      {/* ─── Caption UNTER der Bühne — nur die Foto-Ebene. Auf der Projekt-
+      {/* ─── Caption UNTER der Bühne, nur die Foto-Ebene. Auf der Projekt-
           Auswahl (titelOben) steht der Name oben, und der Klick führt in die
-          erklärende Detailview — daher hier keine Caption. ─────────────── */}
+          erklärende Detailview, daher hier keine Caption. ─────────────── */}
       {!titelOben && (
         <div className="mt-5 min-h-[4.25rem] flex items-start justify-center text-center px-4">
           <AnimatePresence mode="wait" initial={false}>
@@ -493,7 +493,7 @@ export function PeekKarussell({
                   className="block h-1.5 rounded-full transition-all duration-200"
                   style={{
                     width: aktivDot ? 26 : 6,
-                    background: aktivDot ? AKZENT : "rgba(122,162,255,0.30)",
+                    background: aktivDot ? AKZENT : "rgba(224, 166, 90,0.30)",
                     boxShadow: aktivDot ? `0 0 12px ${AKZENT}aa` : undefined,
                   }}
                 />

@@ -31,7 +31,7 @@ export function MobileMenu({ eintraege }: MobileMenuProps) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="md:hidden fixed inset-0 z-40 bg-black/40 backdrop-blur-sm"
+            className="lg:hidden fixed inset-0 z-40 bg-black/40 backdrop-blur-sm"
             onClick={mobileMenuSchliessen}
           />
 
@@ -42,7 +42,7 @@ export function MobileMenu({ eintraege }: MobileMenuProps) {
             initial="geschlossen"
             animate="offen"
             exit="geschlossen"
-            className="md:hidden fixed top-16 left-4 right-4 z-50 glass-stark py-3 px-2"
+            className="lg:hidden fixed top-16 left-4 right-4 z-50 glass-stark py-3 px-2"
           >
             {eintraege.map((eintrag, index) => (
               <motion.div

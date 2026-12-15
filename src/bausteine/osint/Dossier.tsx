@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════
-// BAUSTEIN: Dossier — zusammengeführte Forensik-Ansicht (Hero über dem Ergebnis)
+// BAUSTEIN: Dossier, zusammengeführte Forensik-Ansicht (Hero über dem Ergebnis)
 // Identität (Subjekt/Namen/Avatare) + Risiko + Kennzahl-Heatmap (Balken!) +
 // Karte (GPS/IP) + Timeline + Nächste-Schritte. Konsistent zur Severity-Farbwelt.
 // Reine Darstellung; Logik liegt in den puren Hilfsmitteln.

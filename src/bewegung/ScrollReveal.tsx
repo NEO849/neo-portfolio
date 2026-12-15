@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════
-// BEWEGUNG: ScrollReveal — einheitliche Blur-to-Sharp-Inszenierung
-// Abschnitte erscheinen nicht — sie werden in Fokus geholt.
+// BEWEGUNG: ScrollReveal, einheitliche Blur-to-Sharp-Inszenierung
+// Abschnitte erscheinen nicht, sie werden in Fokus geholt.
 // EIN konsistenter Reveal für die ganze Seite ("aus einem Guss").
 // ═══════════════════════════════════════════════════════════════════
 

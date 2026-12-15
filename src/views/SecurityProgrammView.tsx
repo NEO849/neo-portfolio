@@ -19,10 +19,10 @@ import { ScrollReveal } from "../bewegung/ScrollReveal";
 import { KURVEN } from "../bewegung/varianten";
 
 // ═══════════════════════════════════════════════════════════════════
-// VIEW: Security-Programm — private Bug-Bounty-Landing-Page
-// „Sie zahlen für Ergebnisse — nicht für Aufwand." Zehn Sektionen, aus
+// VIEW: Security-Programm, private Bug-Bounty-Landing-Page
+// „Sie zahlen für Ergebnisse, nicht für Aufwand." Zehn Sektionen, aus
 // ausschließlich bestehenden Bausteinen (AbschnittsTitel/InfoKarte/…)
-// und Varianten zusammengesetzt — kein neues visuelles Vokabular.
+// und Varianten zusammengesetzt, kein neues visuelles Vokabular.
 // ═══════════════════════════════════════════════════════════════════
 
 function zuVerguetungScrollen() {
@@ -96,7 +96,7 @@ export default function SecurityProgrammView() {
           klassen="mb-8"
         />
         <ScrollReveal>
-          <InfoKarte lichtfarbe="79, 124, 251" klassen="p-6 md:p-8">
+          <InfoKarte lichtfarbe="201, 139, 60" klassen="p-6 md:p-8">
             <p className="text-sm md:text-base text-white/70 leading-relaxed">
               Zertifikate, Compliance-Nachweise und automatisierte Scanner prüfen gegen Checklisten.
               Ein Angreifer hält sich an keine Checkliste. Er kombiniert kleine Schwächen zu echtem
@@ -181,7 +181,7 @@ export default function SecurityProgrammView() {
               viewport={{ once: true, margin: "-60px" }}
               transition={{ delay: index * 0.06, duration: 0.4, ease: KURVEN.expressiv }}
             >
-              <InfoKarte lichtfarbe="122, 162, 255" mitHoverAnimation={false} klassen="p-4">
+              <InfoKarte lichtfarbe="224, 166, 90" mitHoverAnimation={false} klassen="p-4">
                 <div className="flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-4">
                   <AbzeichenStatus
                     variante={stufe.abzeichenVariante}
@@ -201,7 +201,7 @@ export default function SecurityProgrammView() {
         <p className="text-xs text-white/40 leading-relaxed mb-10">{PROGRAMM_VERGUETUNG.fussnote}</p>
 
         <ScrollReveal klassen="mb-6">
-          <InfoKarte lichtfarbe="79, 124, 251" klassen="p-6 md:p-8">
+          <InfoKarte lichtfarbe="201, 139, 60" klassen="p-6 md:p-8">
             <p className="text-sm text-white/70 leading-relaxed mb-4">
               {PROGRAMM_VERGUETUNG.validesFinding.einleitung}
             </p>
@@ -210,7 +210,7 @@ export default function SecurityProgrammView() {
                 <li key={punkt} className="text-sm text-white/60 flex items-start gap-2">
                   <span
                     className="flex-shrink-0 mt-[3px] text-[10px]"
-                    style={{ color: "#7aa2ff", opacity: 0.7 }}
+                    style={{ color: "#e0a65a", opacity: 0.7 }}
                   >
                     ›
                   </span>
@@ -233,7 +233,7 @@ export default function SecurityProgrammView() {
               viewport={{ once: true, margin: "-60px" }}
               transition={{ delay: index * 0.08, duration: 0.6, ease: KURVEN.expressiv }}
             >
-              <InfoKarte lichtfarbe="79, 124, 251" klassen="p-5 h-full">
+              <InfoKarte lichtfarbe="201, 139, 60" klassen="p-5 h-full">
                 <h3 className="font-display text-lg font-bold text-white mb-2">{v.titel}</h3>
                 <p className="text-sm text-white/60 leading-relaxed">{v.text}</p>
               </InfoKarte>
@@ -258,7 +258,7 @@ export default function SecurityProgrammView() {
               viewport={{ once: true, margin: "-60px" }}
               transition={{ delay: index * 0.06, duration: 0.45, ease: KURVEN.expressiv }}
             >
-              <InfoKarte lichtfarbe="122, 162, 255" mitHoverAnimation={false} klassen="p-5">
+              <InfoKarte lichtfarbe="224, 166, 90" mitHoverAnimation={false} klassen="p-5">
                 <div className="flex items-start gap-4">
                   <div className="w-9 h-9 rounded-lg bg-akzent-400/10 border border-akzent-400/20 flex items-center justify-center font-mono text-sm text-akzent-400 font-bold flex-shrink-0">
                     {schritt.nr}
@@ -295,7 +295,7 @@ export default function SecurityProgrammView() {
               viewport={{ once: true, margin: "-60px" }}
               transition={{ delay: index * 0.06, duration: 0.6, ease: KURVEN.expressiv }}
             >
-              <InfoKarte lichtfarbe="79, 124, 251" klassen="p-5 h-full">
+              <InfoKarte lichtfarbe="201, 139, 60" klassen="p-5 h-full">
                 <h3 className="font-display text-lg font-bold text-white mb-2">{punkt.titel}</h3>
                 <p className="text-sm text-white/60 leading-relaxed">{punkt.text}</p>
               </InfoKarte>
@@ -316,7 +316,7 @@ export default function SecurityProgrammView() {
               viewport={{ once: true, margin: "-60px" }}
               transition={{ delay: index * 0.08, duration: 0.6, ease: KURVEN.expressiv }}
             >
-              <InfoKarte lichtfarbe="79, 124, 251" klassen="p-5 h-full">
+              <InfoKarte lichtfarbe="201, 139, 60" klassen="p-5 h-full">
                 <h3 className="font-display text-lg font-bold text-white mb-2">{eintrag.titel}</h3>
                 <p className="text-sm text-white/60 leading-relaxed">{eintrag.text}</p>
               </InfoKarte>
@@ -329,7 +329,7 @@ export default function SecurityProgrammView() {
       <section className="py-16 px-6 max-w-5xl mx-auto">
         <AbschnittsTitel prefix="> kurz zu mir" klassen="mb-8" />
         <ScrollReveal>
-          <InfoKarte lichtfarbe="79, 124, 251" klassen="p-6 md:p-8">
+          <InfoKarte lichtfarbe="201, 139, 60" klassen="p-6 md:p-8">
             <p className="text-sm md:text-base text-white/70 leading-relaxed mb-5">
               Michael Fleps, Hintergrund in Sicherheitsforschung und im Bau von KI-Systemen. Ich
               entwickle orchestrierte Multi-Agent-Systeme und robuste Anwendungen, und prüfe sie mit
@@ -353,10 +353,10 @@ export default function SecurityProgrammView() {
               transition={{ delay: index * 0.05, duration: 0.35, ease: KURVEN.expressiv }}
             >
               <InfoKarte
-                lichtfarbe="138, 160, 200"
+                lichtfarbe="163, 155, 143"
                 mitHoverAnimation={false}
                 akzentRand={aktiveFaq === index}
-                akzentFarbe="#7aa2ff"
+                akzentFarbe="#e0a65a"
                 onClick={() => setAktiveFaq(aktiveFaq === index ? null : index)}
                 klassen="cursor-pointer group"
               >
@@ -365,8 +365,8 @@ export default function SecurityProgrammView() {
                     <span className="flex-1 text-sm font-semibold text-white">{eintrag.frage}</span>
                     <AufklappIndikator
                       offen={aktiveFaq === index}
-                      lichtfarbe="122, 162, 255"
-                      akzentFarbe="#7aa2ff"
+                      lichtfarbe="224, 166, 90"
+                      akzentFarbe="#e0a65a"
                       groesse="sm"
                     />
                   </div>

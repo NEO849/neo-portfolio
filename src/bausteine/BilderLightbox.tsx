@@ -10,7 +10,7 @@
 //   · Fokus-Falle (Tab/Shift+Tab zirkulär), Fokus-Rückgabe an den Auslöser
 //   · prefers-reduced-motion respektiert (Framer Motion automatisch)
 //
-// Darin dasselbe PeekKarussell wie in der Auswahl — hier für ALLE Fotos
+// Darin dasselbe PeekKarussell wie in der Auswahl, hier für ALLE Fotos
 // des Projekts (kein onOeffnen = reines Durchblättern). So sehen Auswahl
 // und Fotos identisch aus (konsistenter Flow).
 // ═══════════════════════════════════════════════════════════════════
@@ -23,7 +23,7 @@ import { PeekKarussell, type PeekEintrag } from "./PeekKarussell";
 import { SchliessenKnopf } from "./SchliessenKnopf";
 
 interface BilderLightboxProps {
-  /** Das anzuzeigende Projekt — null/ohne Bilder = Overlay zu. */
+  /** Das anzuzeigende Projekt, null/ohne Bilder = Overlay zu. */
   projekt: ProjektModel | null;
   /** Start-Index, auf dem das Karussell öffnet (angeklicktes Vorschaubild). */
   startIndex?: number;
@@ -37,7 +37,7 @@ const FOKUSSIERBAR =
 export function BilderLightbox({ projekt, startIndex = 0, onSchliessen }: BilderLightboxProps) {
   const offen = !!projekt && (projekt.bilder?.length ?? 0) > 0;
   const panelRef = useRef<HTMLDivElement>(null);
-  // Element, das vor dem Öffnen fokussiert war — bekommt den Fokus zurück.
+  // Element, das vor dem Öffnen fokussiert war, bekommt den Fokus zurück.
   const ausloeserRef = useRef<HTMLElement | null>(null);
   const titelId = "bilder-lightbox-titel";
 

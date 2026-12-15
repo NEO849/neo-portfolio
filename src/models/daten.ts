@@ -20,19 +20,19 @@ export const PROJEKTE: ProjektModel[] = [
   {
     titel: "PRIFRAME - On-Device Video- & Bild-Anonymisierung",
     bilder: [
-      { quelle: "/projekte/priframe/live-intro.png", titel: "Start", text: "Einstieg in PRIFRAME — Anonymisierung direkt im Browser." },
+      { quelle: "/projekte/priframe/live-intro.png", titel: "Start", text: "Einstieg in PRIFRAME, Anonymisierung direkt im Browser." },
       { quelle: "/projekte/priframe/face-person.png", titel: "Gesichts-/Personen-Erkennung", text: "Erkannte Regionen werden on-device markiert." },
       { quelle: "/projekte/priframe/face-export.png", titel: "Export", text: "Anonymisiertes Ergebnis, nichts verlässt das Gerät." },
       { quelle: "/projekte/priframe/pricing.png", titel: "Produkt", text: "Das Live-Produkt unter priframe.com." },
     ],
-    kurzbeschreibung: "Gesichter und Personen in Videos und Bildern unkenntlich machen — vollständig im Browser, auf dem eigenen Gerät. Kein Upload, nichts verlässt den Rechner.",
-    langbeschreibung: "PRIFRAME erkennt Gesichter und Personen über ein im Browser laufendes KI-Modell (on-device, WebGPU/WASM) und anonymisiert sie frame-genau. Weil die Verarbeitung lokal passiert, verlassen die Aufnahmen nie das Gerät — das macht es datenschutzfreundlich und für sensibles Material geeignet.",
-    mehrwert: "Sensible Aufnahmen DSGVO-freundlich anonymisieren, ohne sie je hochzuladen — Datenschutz by design.",
+    kurzbeschreibung: "Gesichter und Personen in Videos und Bildern unkenntlich machen, vollständig im Browser, auf dem eigenen Gerät. Kein Upload, nichts verlässt den Rechner.",
+    langbeschreibung: "PRIFRAME erkennt Gesichter und Personen über ein im Browser laufendes KI-Modell (on-device, WebGPU/WASM) und anonymisiert sie frame-genau. Weil die Verarbeitung lokal passiert, verlassen die Aufnahmen nie das Gerät, das macht es datenschutzfreundlich und für sensibles Material geeignet.",
+    mehrwert: "Sensible Aufnahmen DSGVO-freundlich anonymisieren, ohne sie je hochzuladen, Datenschutz by design.",
     kategorie: "tooling",
     technologien: ["TypeScript", "WebGPU", "ONNX Runtime Web", "WASM", "Vite", "On-Device-Inferenz"],
     highlights: [
       "Gesichts- und Personen-Erkennung vollständig on-device im Browser",
-      "Kein Upload — Aufnahmen verlassen das Gerät nicht",
+      "Kein Upload, Aufnahmen verlassen das Gerät nicht",
       "Frame-genaue Anonymisierung von Video und Bild",
       "Lizenzreines Modell für den kommerziellen Einsatz",
     ],
@@ -42,9 +42,9 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "NetScope - Netzwerk- & Paketanalyse",
-    kurzbeschreibung: "Ein self-hosted Analyse-Tool, das Netzwerkverkehr aufzeichnet und verständlich darstellt — Aufnahmen, Pakete und Datenflüsse in einer eigenen Web-Oberfläche.",
+    kurzbeschreibung: "Ein self-hosted Analyse-Tool, das Netzwerkverkehr aufzeichnet und verständlich darstellt, Aufnahmen, Pakete und Datenflüsse in einer eigenen Web-Oberfläche.",
     langbeschreibung: "NetScope bündelt tshark und ntopng hinter einer eigenen Web-UI: Aufnahmen starten, Pakete filtern, Streams folgen und Verbindungen visuell nachvollziehen. Läuft ausschließlich im eigenen Tailscale-Netz, nichts wird nach außen gegeben.",
-    mehrwert: "Macht sichtbar, was im Netzwerk wirklich passiert — ohne Daten aus der Hand zu geben.",
+    mehrwert: "Macht sichtbar, was im Netzwerk wirklich passiert, ohne Daten aus der Hand zu geben.",
     kategorie: "tooling",
     technologien: ["tshark", "ntopng", "Python", "systemd", "Tailscale", "Canvas"],
     highlights: [
@@ -58,8 +58,8 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "ntfy-Alerting-Stack - Ausfälle sofort bemerken",
-    kurzbeschreibung: "Ein self-hosted Benachrichtigungs-System, das kritische Ereignisse (Ausfälle, Funde, Health-Warnungen) sofort aufs Handy bringt — abgesichert und ausfallresistent.",
-    langbeschreibung: "Ein selbst betriebener ntfy-Server (nur im Tailscale-Netz, Token-Auth, deny-all) mit geteilter Sende-Bibliothek, Themen-Kanälen und einem OnFailure-Netz: Schlägt ein Dienst fehl, gibt es automatisch eine Nachricht — mit Schutz gegen Benachrichtigungs-Schleifen und einem externen Dead-Man's-Switch.",
+    kurzbeschreibung: "Ein self-hosted Benachrichtigungs-System, das kritische Ereignisse (Ausfälle, Funde, Health-Warnungen) sofort aufs Handy bringt, abgesichert und ausfallresistent.",
+    langbeschreibung: "Ein selbst betriebener ntfy-Server (nur im Tailscale-Netz, Token-Auth, deny-all) mit geteilter Sende-Bibliothek, Themen-Kanälen und einem OnFailure-Netz: Schlägt ein Dienst fehl, gibt es automatisch eine Nachricht, mit Schutz gegen Benachrichtigungs-Schleifen und einem externen Dead-Man's-Switch.",
     mehrwert: "Probleme fallen sofort auf, statt erst wenn jemand sie zufällig bemerkt.",
     kategorie: "tooling",
     technologien: ["ntfy", "Python", "systemd", "Tailscale", "Docker"],
@@ -78,8 +78,8 @@ export const PROJEKTE: ProjektModel[] = [
       { quelle: "/projekte/agentdeck/hero.png", titel: "Live-Agenten-Panel", text: "Alle laufenden Agenten über Sessions hinweg im Blick." },
     ],
     kurzbeschreibung: "Eine Integrationsschicht, die ein Live-Panel aller laufenden KI-Agenten (Status, Prompts, Tool-Calls, Git-Stand) in einem Befehl in die Terminal-Arbeitsumgebung bringt. Öffentlich auf GitHub.",
-    langbeschreibung: "agentdeck ist kein Fork, sondern die Integrationsschicht, die hiroppys tmux-agent-sidebar additiv und rückbaubar in Claude Code einbindet — ein Befehl, null Lock-in. Headless-VPS-tauglich, MIT-lizenziert.",
-    mehrwert: "Alle laufenden KI-Agenten auf einen Blick — in einem Befehl eingerichtet, jederzeit rückstandslos entfernbar.",
+    langbeschreibung: "agentdeck ist kein Fork, sondern die Integrationsschicht, die hiroppys tmux-agent-sidebar additiv und rückbaubar in Claude Code einbindet, ein Befehl, null Lock-in. Headless-VPS-tauglich, MIT-lizenziert.",
+    mehrwert: "Alle laufenden KI-Agenten auf einen Blick, in einem Befehl eingerichtet, jederzeit rückstandslos entfernbar.",
     kategorie: "tooling",
     technologien: ["Bash", "tmux", "Claude Code Hooks", "MIT"],
     highlights: [
@@ -94,7 +94,7 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "Neo Dev Stack - AI-Augmented Security Workstation",
-    mehrwert: "Ein Auftrag läuft von der Recherche bis zum Report an einem Ort — weniger Werkzeug-Wechsel, jeder Schritt nachvollziehbar und wiederholbar.",
+    mehrwert: "Ein Auftrag läuft von der Recherche bis zum Report an einem Ort, weniger Werkzeug-Wechsel, jeder Schritt nachvollziehbar und wiederholbar.",
     kurzbeschreibung: "Eine selbst gebaute, KI-gesteuerte Arbeitsumgebung, die wiederkehrende Sicherheits- und Recherche-Aufgaben automatisiert: spezialisierte KI-Agenten, kostenlose lokale KI-Modelle und über 80 Werkzeuge greifen nahtlos ineinander.",
     langbeschreibung: "Der Gewinn liegt im Zusammenspiel: Ein Auftrag läuft durchgehend an einem Ort (von der ersten Recherche über die Analyse bis zum fertigen Report), statt zwischen Dutzenden Programmen zu springen. Jeder Schritt bleibt dabei nachvollziehbar dokumentiert und lässt sich jederzeit identisch wiederholen.",
     kategorie: "tooling",
@@ -112,7 +112,7 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "markmem - Selbst-lernendes KI-Gedächtnis (Open Source)",
-    mehrwert: "Ein Notizsystem, das nichts vergisst und seine eigene Trefferqualität misst — Wissen bleibt auffindbar, statt in alten Dateien zu versanden.",
+    mehrwert: "Ein Notizsystem, das nichts vergisst und seine eigene Trefferqualität misst, Wissen bleibt auffindbar, statt in alten Dateien zu versanden.",
     kurzbeschreibung: "Ein KI-Gedächtnis auf Markdown + git: es ruft semantisch ab, lernt aus Korrekturen, verdichtet sich selbst und tunt seine eigene Suche, sichtbar gemacht durch ein responsives Terminal-Dashboard (memDash). Öffentlich auf GitHub.",
     langbeschreibung: "markmem macht aus einem gewachsenen Markdown-Notizsystem ein Gedächtnis, das nichts vergisst und seine eigene Qualität misst. Der Abruf ist HybridRAG: Volltext (BM25), Wissens-Graph und semantische Vektor-Embeddings (Ollama / bge-m3) werden per gewichtetem Reciprocal Rank Fusion zusammengeführt. Markdown + git bleiben die einzige Quelle der Wahrheit. Keine schwere Vektor-Datenbank, nur SQLite + NumPy, jeder Index ist daraus neu baubar. Eine echte Lern-Schleife (Korrektur, Überraschung, Confidence-Kalibrierung, aktive Sackgassen-Hemmung) und ein Self-Tuning-Eval-Harness (misst Recall@1, optimiert die Such-Gewichte per Grid-Search) halten das System ehrlich. Fail-open im Kern (pure Python-stdlib), getestet via GitHub Actions über Python 3.11-3.13, MIT-lizenziert.",
     kategorie: "tooling",
@@ -133,7 +133,7 @@ export const PROJEKTE: ProjektModel[] = [
       { quelle: "/projekte/markmem/markmem_real_0.png", titel: "Start-Animation", text: "Echter Screenshot (iPhone über SSH): der animierte Auftakt des Live-Dashboards beim Start." },
       { quelle: "/projekte/markmem/markmem_real_1.png", titel: "Live-Zustand", text: "Korpus nach Typ, Transformation, Tiers gegen das Lade-Limit und die Recall-Qualität auf einen Blick." },
       { quelle: "/projekte/markmem/markmem_real_2.png", titel: "Engine, Lern-Schicht & Verdichtung", text: "Such-Gewichte (BM25/Vektor/Entity), die Lern-Schicht und die Verdichtungs-Inbox. Die Karten-Namen sind aus Vertraulichkeitsgründen unkenntlich gemacht." },
-      // Synthetischer Demo-Korpus — dieselbe Oberfläche, responsiv über drei Fensterbreiten
+      // Synthetischer Demo-Korpus, dieselbe Oberfläche, responsiv über drei Fensterbreiten
       { quelle: "/projekte/markmem/markmem_memdash_0.webp", titel: "Demo - Breit-Modus", text: "Synthetischer Demo-Korpus, Breit-Modus (Desktop): voller Live-Zustand mit allen Panels." },
       { quelle: "/projekte/markmem/markmem_memdash_1.webp", titel: "Demo - Mittel-Modus", text: "Dieselben Demo-Daten in kompakterem Layout für schmalere Fenster." },
       { quelle: "/projekte/markmem/markmem_memdash_2.webp", titel: "Demo - Schmal-Modus", text: "Schmal-Modus (Mobil): gestapelt, ohne Rahmen. Jede Zeile bleibt im Fenster." },
@@ -143,7 +143,7 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "claude-bus - Mac↔Server↔iPhone Mailbox-Bridge",
-    mehrwert: "Aufgaben unterwegs am iPhone starten und am Rechner weiterführen — Komfort über Geräte hinweg, ohne Abstriche bei der Sicherheit.",
+    mehrwert: "Aufgaben unterwegs am iPhone starten und am Rechner weiterführen, Komfort über Geräte hinweg, ohne Abstriche bei der Sicherheit.",
     kurzbeschreibung: "Eine sichere Brücke zwischen meinen Geräten (Mac, Server und iPhone): Aufgaben und Ergebnisse wandern verschlüsselt hin und her, mit strengen Zugriffsgrenzen und durchgehender Überwachung.",
     langbeschreibung: "In der Praxis heißt das: Ich starte eine Aufgabe unterwegs am iPhone und führe sie nahtlos am Rechner weiter. Das mobile Gerät darf dabei bewusst nur das Nötigste. Komfort geht so nicht auf Kosten der Sicherheit.",
     kategorie: "tooling",
@@ -162,7 +162,7 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "voice-bridge - Lokaler Whisper-Voice-Daemon mit Apple-UI",
-    mehrwert: "Gedanken werden zum Befehl, ohne Tippen — oft schneller als die Tastatur, und alles bleibt auf eigener Hardware privat.",
+    mehrwert: "Gedanken werden zum Befehl, ohne Tippen, oft schneller als die Tastatur, und alles bleibt auf eigener Hardware privat.",
     kurzbeschreibung: "Sprachsteuerung fürs Smartphone: Eingesprochene Aufgaben werden direkt auf dem eigenen Server (ohne Cloud-Kosten) in Text umgewandelt und landen sofort in der Arbeitssitzung. Mit einer Oberfläche auf Apple-Niveau.",
     langbeschreibung: "Der eigentliche Gewinn: Gedanken werden zum Befehl, ohne die Hände an der Tastatur, gerade bei langen oder umständlichen Anweisungen oft schneller als Tippen. Und weil alles auf eigener Hardware verarbeitet wird, bleiben die Inhalte vollständig privat.",
     kategorie: "tooling",
@@ -189,7 +189,7 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "bb_recon - Research OSINT-Toolkit",
-    mehrwert: "Alle öffentlichen Spuren zu einem Ziel in Sekunden statt Stunden — ein sauber sortiertes Gesamtbild statt verstreuter Einzeltreffer.",
+    mehrwert: "Alle öffentlichen Spuren zu einem Ziel in Sekunden statt Stunden, ein sauber sortiertes Gesamtbild statt verstreuter Einzeltreffer.",
     kurzbeschreibung: "Ein Recherche-Werkzeug, das öffentlich verfügbare Informationen zu einem Ziel aus über 30 Quellen in Sekunden zusammenträgt und übersichtlich aufbereitet, komplett ohne kostenpflichtige Schnittstellen.",
     langbeschreibung: "Alle Quellen laufen parallel; fällt eine aus, stört das die anderen nicht. Am Ende steht ein sauber sortiertes Gesamtbild mit einer Verlässlichkeits-Einstufung pro Fund, statt einer Handvoll verstreuter Einzeltreffer.",
     kategorie: "security",
@@ -208,7 +208,7 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "NeoRecon - Research Exploit Engine",
-    mehrwert: "Aus Hunderttausenden Adressen in Sekunden eine priorisierte Prüf-Liste — die Zeit fließt in die Analyse statt ins Sortieren.",
+    mehrwert: "Aus Hunderttausenden Adressen in Sekunden eine priorisierte Prüf-Liste, die Zeit fließt in die Analyse statt ins Sortieren.",
     kurzbeschreibung: "Eine durchgängige Pipeline für autorisierte Sicherheits-Recherche: Sie sammelt Angriffsflächen, bewertet sie automatisch und liefert am Ende eine konkrete, priorisierte Prüf-Liste, aus Hunderttausenden Adressen in Sekunden.",
     langbeschreibung: "So fließt die Zeit in die eigentliche Analyse statt ins Sortieren riesiger Datenmengen. Jeder Lauf ist wiederholbar und an jeder Stelle nachvollziehbar, was wie bewertet wurde.",
     kategorie: "security",
@@ -228,7 +228,7 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "Exploit Dashboard - Vulnerability Testing Interface",
-    mehrwert: "Sicherheitstests werden übersichtlich und vergleichbar — die spannendsten Ziele kommen vorsortiert, nichts geht in Terminal-Ausgaben unter.",
+    mehrwert: "Sicherheitstests werden übersichtlich und vergleichbar, die spannendsten Ziele kommen vorsortiert, nichts geht in Terminal-Ausgaben unter.",
     kurzbeschreibung: "Ein Browser-Dashboard, das Sicherheitstests übersichtlich und nachvollziehbar macht: priorisierte Ziele, Wiederhol-Tests per Klick und eine visuelle Darstellung verketteter Angriffspfade.",
     langbeschreibung: "Es hängt direkt an meiner Recon-Pipeline, sodass die spannendsten Ziele schon vorsortiert ankommen. Was sonst in verstreuten Terminal-Ausgaben untergeht, wird hier zu einem klaren, vergleichbaren Bild.",
     kategorie: "tooling",
@@ -247,7 +247,7 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "ONE - Multi-Agent AI Chat",
-    mehrwert: "Claude, GPT und Gemini in einer App — für jede Frage das passende Modell, ohne zu wechseln, Schlüssel sicher auf dem Gerät.",
+    mehrwert: "Claude, GPT und Gemini in einer App, für jede Frage das passende Modell, ohne zu wechseln, Schlüssel sicher auf dem Gerät.",
     kurzbeschreibung: "Eine iOS-App, die mehrere KI-Modelle (Claude, GPT und Gemini) in einer einzigen, aufgeräumten Oberfläche vereint.",
     langbeschreibung: "So lässt sich für jede Frage das passende Modell wählen, ohne die App zu wechseln. Unter der Oberfläche sorgt eine saubere Architektur dafür, dass Zugangsschlüssel sicher auf dem Gerät bleiben und der Stand über alle Geräte synchron ist.",
     kategorie: "development",
@@ -263,7 +263,7 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "Sports Almanach - Smart Betting App",
-    mehrwert: "Aus nüchternen Zahlen greifbare Einschätzungen — mit Spielgeld, ganz ohne finanzielles Risiko.",
+    mehrwert: "Aus nüchternen Zahlen greifbare Einschätzungen, mit Spielgeld, ganz ohne finanzielles Risiko.",
     kurzbeschreibung: "Eine iOS-App rund um Sportwetten mit Spielgeld: Ein selbst entwickelter Algorithmus errechnet Quoten aus historischen Ergebnissen und dem Austragungsort, dazu Team- und Spielervergleiche und ein Sportkalender.",
     langbeschreibung: "Aus nüchternen Zahlen werden so greifbare Einschätzungen, und weil ausschließlich mit virtuellem Guthaben getippt wird, ganz ohne finanzielles Risiko. Je mehr Ergebnisse einfließen, desto treffsicherer werden die berechneten Quoten.",
     kategorie: "development",
@@ -294,7 +294,7 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "Z Almanach - Dragon Ball Z Kompendium",
-    mehrwert: "Ein ganzes Universum auf Deutsch durchsuchbar — Inhalte werden automatisch übersetzt, ohne manuelles Nachpflegen.",
+    mehrwert: "Ein ganzes Universum auf Deutsch durchsuchbar, Inhalte werden automatisch übersetzt, ohne manuelles Nachpflegen.",
     kurzbeschreibung: "Eine Android-App als Nachschlagewerk zum Dragon-Ball-Z-Universum: Charaktere, Verwandlungsstufen und Fraktionen im Retro-Arcade-Look. Die Daten werden automatisch ins Deutsche übersetzt.",
     langbeschreibung: "Das Besondere steckt in der Datenpipeline: Die Inhalte stammen aus einer rein spanischsprachigen Quelle und werden im Hintergrund automatisch übersetzt, bevor sie erscheinen. So ist das ganze Universum auf Deutsch durchsuchbar, ohne dass jemand manuell nachhelfen müsste.",
     kategorie: "development",
@@ -324,7 +324,7 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "OSINT Toolkit - Modulares Analyse-Framework",
-    mehrwert: "Sieben Recherche-Bausteine unter einer Oberfläche — jede Analyse am Ende sauber als Report dokumentiert.",
+    mehrwert: "Sieben Recherche-Bausteine unter einer Oberfläche, jede Analyse am Ende sauber als Report dokumentiert.",
     kurzbeschreibung: "Ein modulares Recherche-Tool mit sieben Bausteinen (E-Mail, Benutzername, Telefon, Domain, Bildersuche und mehr), das öffentliche Online-Spuren strukturiert auswertet und als Report ausgibt.",
     langbeschreibung: "Statt sieben Programme nacheinander zu bedienen, laufen alle Bausteine über eine Oberfläche zusammen. Jede Analyse wird am Ende automatisch dokumentiert, als Text- und JSON-Datei, direkt weiterverwendbar.",
     kategorie: "security",
@@ -582,19 +582,22 @@ export const PERSOENLICH = {
   standort: "Nürnberg, Bayern",
   titel: "KI-Automation, sichere KI & KI-automatisierte Pentests",
   untertitel: "KI-Automation • Sichere KI • KI-automatisierte Pentests • Nürnberg",
-  firmaTagline: "Ich baue KI-Automation, sichere die eingesetzte KI ab und prüfe Anwendungen mit KI-automatisierten Pentests — bevor es ein Angreifer tut. Alles aus einer Hand.",
-  kurzvorstellung: "Die meisten KI-Projekte scheitern nicht an der Idee, sondern an der Umsetzung, am Datenschutz und an unklaren Kosten. Ich baue KI-Automation, die im echten Betrieb hält, sichere die eingesetzte KI von Anfang an ab und prüfe Anwendungen mit einer KI-gestützten Pentest-Pipeline — breiter und schneller als von Hand. Ein Ansprechpartner aus Nürnberg, remote im DACH-Raum.",
+  firmaTagline: "Ich baue KI-Automation, sichere die eingesetzte KI ab und prüfe Anwendungen mit KI-automatisierten Pentests, bevor es ein Angreifer tut. Alles aus einer Hand.",
+  kurzvorstellung: "Die meisten KI-Projekte scheitern nicht an der Idee, sondern an der Umsetzung, am Datenschutz und an unklaren Kosten. Ich baue KI-Automation, die im echten Betrieb hält, sichere die eingesetzte KI von Anfang an ab und prüfe Anwendungen mit einer KI-gestützten Pentest-Pipeline, breiter und schneller als von Hand. Ein Ansprechpartner aus Nürnberg, remote im DACH-Raum.",
   email: "michael_fleps@aol.com",
   telefon: "+49 172 572 5081",
   telefonLink: "+491725725081",
   adresse: "Nürnberg, Bayern",
+  // Ladungsfähige Anschrift (§ 5 DDG): EINE Quelle für Impressum-Seite UND Modal.
+  strasse: "Ludwigstraße 61",
+  plzOrt: "90429 Nürnberg",
   github: "https://github.com/NEO849",
   hackerone: "https://hackerone.com/luicypher_neo",
   intigriti: "https://app.intigriti.com/researcher/profile/cypherneo",
 };
 
 // ═══════════════════════════════════════════════════════
-// LEISTUNGEN — kundenorientiert (Was Sie davon haben)
+// LEISTUNGEN, kundenorientiert (Was Sie davon haben)
 // Treibt die Leistungen-Sektion auf der Startseite.
 // ═══════════════════════════════════════════════════════
 
@@ -617,8 +620,8 @@ export const LEISTUNGEN: LeistungModel[] = [
       "Sicherheit und Fehlerfälle von Anfang an mitgebaut, nicht nachträglich aufgesetzt",
     ],
     ergebnis: "Weniger Handarbeit, planbar zum Festpreis. Laufender Ausbau als Retainer möglich.",
-    farbeRgb: "122, 162, 255",
-    akzentHex: "#7aa2ff",
+    farbeRgb: "224, 166, 90",
+    akzentHex: "#e0a65a",
   },
   {
     titel: "KI-automatisierte Pentests",
@@ -629,8 +632,8 @@ export const LEISTUNGEN: LeistungModel[] = [
       "Nachvollziehbare Befunde mit klarer Schwere-Einstufung und konkretem Fix",
     ],
     ergebnis: "Mehr geprüfte Fläche in weniger Zeit und Befunde, die Sie belegen können.",
-    farbeRgb: "129, 140, 248",
-    akzentHex: "#818cf8",
+    farbeRgb: "224, 166, 90",
+    akzentHex: "#e0a65a",
   },
   {
     titel: "KI-Sicherheits-Check",
@@ -641,8 +644,8 @@ export const LEISTUNGEN: LeistungModel[] = [
       "Konkrete Fixes und Nachkontrolle nach der Behebung",
     ],
     ergebnis: "Sicherheit, die Sie verstehen und belegen können, geprüft bevor es ein Angreifer tut.",
-    farbeRgb: "56, 189, 248",
-    akzentHex: "#38bdf8",
+    farbeRgb: "224, 166, 90",
+    akzentHex: "#e0a65a",
   },
   {
     titel: "Schatten-KI-Check",
@@ -653,14 +656,14 @@ export const LEISTUNGEN: LeistungModel[] = [
       "Maßnahmenplan als niedrigschwelliger Einstieg in KI-Governance",
     ],
     ergebnis: "Sie wissen, was läuft, und haben einen Plan, bevor daraus ein Datenleck wird.",
-    farbeRgb: "165, 180, 252",
-    akzentHex: "#a5b4fc",
+    farbeRgb: "224, 166, 90",
+    akzentHex: "#e0a65a",
   },
 ];
 
 // ═══════════════════════════════════════════════════════════════════
-// SENIOR-ELITE LABOR — Daten für die /labor-Seite
-// Single Source of Truth — keine Daten doppelt zu SecurityView.
+// SENIOR-ELITE LABOR, Daten für die /labor-Seite
+// Single Source of Truth, keine Daten doppelt zu SecurityView.
 // ═══════════════════════════════════════════════════════════════════
 
 import type {
@@ -672,7 +675,7 @@ import type {
   HardGateModel,
 } from "./typen";
 
-// Memory v2 — 5-Tier-Architektur (MemGPT-inspiriert)
+// Memory v2, 5-Tier-Architektur (MemGPT-inspiriert)
 export const MEMORY_TIERS: MemoryTierModel[] = [
   {
     tier: "Core",
@@ -680,7 +683,7 @@ export const MEMORY_TIERS: MemoryTierModel[] = [
     loaded: "bei jedem Turn",
     lifecycle: "hand-kuratiert, ≤ 195 Zeilen",
     anzahl: "1 Datei",
-    farbeRgb: "122, 162, 255",
+    farbeRgb: "224, 166, 90",
     bedeutung: "Die Inhaltsverzeichnis-Datei, die bei jeder neuen Anfrage automatisch mitgeladen wird. Verweist auf alles andere. Bewusst klein gehalten, was hier oben steht, sieht das Sprachmodell zuerst.",
   },
   {
@@ -689,7 +692,7 @@ export const MEMORY_TIERS: MemoryTierModel[] = [
     loaded: "bei Bedarf",
     lifecycle: "abgeschlossene Themen",
     anzahl: "1 Datei",
-    farbeRgb: "138, 160, 200",
+    farbeRgb: "163, 155, 143",
     bedeutung: "Themen, die ich nicht in jeder Session brauche (z.B. abgeschlossene Research-Targets oder alte iOS-Notizen). Wird nur geladen wenn ich explizit darauf zeige. Spart ca. 875 Tokens pro Session.",
   },
   {
@@ -698,7 +701,7 @@ export const MEMORY_TIERS: MemoryTierModel[] = [
     loaded: "wenn verlinkt",
     lifecycle: "Frontmatter mit Wichtigkeit, Vertrauen, Verifizierungs-Datum",
     anzahl: "~ 161 Dateien",
-    farbeRgb: "167, 139, 250",
+    farbeRgb: "214, 163, 115",
     bedeutung: "Das eigentliche Gedächtnis. Eine Datei pro Lektion oder Konzept. Jede Datei hat Metadaten: wie wichtig, wie sicher, wann zuletzt geprüft. Wird nur geladen wenn ein anderes Dokument auf sie verweist (Wiki-Link-Prinzip).",
   },
   {
@@ -721,15 +724,15 @@ export const MEMORY_TIERS: MemoryTierModel[] = [
   },
 ];
 
-// MCP-Arsenal — 22 verbundene MCPs in 4 fokussierten Kategorien.
-// Jede Kategorie hat eine Farbe als visuelles Anker — kein Emoji,
+// MCP-Arsenal, 22 verbundene MCPs in 4 fokussierten Kategorien.
+// Jede Kategorie hat eine Farbe als visuelles Anker, kein Emoji,
 // stattdessen ein farbiger Dot (konsistent zu Memory-Tier-Pills
 // und zu den Section-Headings im Workflow-Tab).
 export const MCP_KATEGORIEN: McpKategorieModel[] = [
   {
     kategorie: "Recon & Intel",
     icon: "",
-    farbeRgb: "138, 160, 200",
+    farbeRgb: "163, 155, 143",
     beschreibung: "Asset-Discovery, CVE-Lookup, Pattern-Recall (vor jeder Hunt-Phase)",
     mcps: [
       { name: "censys",       rolle: "Platform-API v3 (Eigenbau, 6 Tools)", eigenbau: true },
@@ -743,7 +746,7 @@ export const MCP_KATEGORIEN: McpKategorieModel[] = [
   {
     kategorie: "Reasoning & Memory",
     icon: "",
-    farbeRgb: "167, 139, 250",
+    farbeRgb: "214, 163, 115",
     beschreibung: "Multi-Step-Hypothesen, Cross-Target-Pattern, Code-Suche",
     mcps: [
       { name: "sequential-thinking", rolle: "Strukturiertes Multi-Step-Reasoning" },
@@ -756,7 +759,7 @@ export const MCP_KATEGORIEN: McpKategorieModel[] = [
   {
     kategorie: "Web · App · Mobile",
     icon: "",
-    farbeRgb: "79, 124, 251",
+    farbeRgb: "201, 139, 60",
     beschreibung: "Live-Browser, Caido-Bridge, APK-Decompile",
     mcps: [
       { name: "chrome-devtools",     rolle: "CDP: Browser-Control, DOM, Network (auch Mac-Chrome via SSH-Tunnel)" },
@@ -784,19 +787,19 @@ export const MCP_KATEGORIEN: McpKategorieModel[] = [
 
 // Auto-Workflows (systemd Timers + Services)
 //
-// Farben: bewusst nur ZWEI, abgeleitet vom Typ — Timer = akzent (Indigo),
+// Farben: bewusst nur ZWEI, abgeleitet vom Typ, Timer = akzent (Indigo),
 // Service = cyber (Cyan). Kritische Workflows werden über ein optionales
 // 'kritisch'-Flag markiert (im View als subtiler Dot), nicht über
-// eine dritte Farbe — das hält die Auflistung visuell ruhig und
+// eine dritte Farbe, das hält die Auflistung visuell ruhig und
 // konsistent zur restlichen Webseite (SecurityView / LaborView).
 export const AUTO_WORKFLOWS: AutoWorkflowModel[] = [
-  // ─── Timers (laufen nach Zeitplan) — alle in Akzent-Indigo ───────────
+  // ─── Timers (laufen nach Zeitplan), alle in Akzent-Indigo ───────────
   {
     name: "claude-backup.timer",
     typ: "timer",
     cadence: "täglich 04:15",
     output: "Git-Repository + rsync-Snapshot",
-    farbeRgb: "122, 162, 255",
+    farbeRgb: "224, 166, 90",
     details: "Sichert das Memory-Verzeichnis, alle Research-Notizen und Security-Berichte jede Nacht. Drei-Tier-Backup: Git-Repo, lokaler Snapshot, externer Sync. Bei Datenverlust ist alles in unter einer Minute wiederherstellbar.",
   },
   {
@@ -804,7 +807,7 @@ export const AUTO_WORKFLOWS: AutoWorkflowModel[] = [
     typ: "timer",
     cadence: "Montag 04:30",
     output: "neuer Bearer-Token für iPhone-Endpunkt",
-    farbeRgb: "122, 162, 255",
+    farbeRgb: "224, 166, 90",
     details: "Wöchentliche Rotation des Authentifizierungs-Tokens für den iPhone-Endpunkt. Begrenzt das Schadenspotenzial, falls ein Token versehentlich offengelegt würde, auf maximal eine Woche.",
   },
   {
@@ -812,7 +815,7 @@ export const AUTO_WORKFLOWS: AutoWorkflowModel[] = [
     typ: "timer",
     cadence: "stündlich (+ Zufalls-Offset)",
     output: "Sofort-Alarm bei Score ≥ 75",
-    farbeRgb: "122, 162, 255",
+    farbeRgb: "224, 166, 90",
     kritisch: true,
     details: "Pollt HackerOne-Disclosure-Reports und gleicht sie mit meinen aktiven Targets ab. Wenn ein neuer Report meinen Target-Stack betrifft oder ein bekanntes Pattern bestätigt, kommt sofort eine Benachrichtigung. First-Mover-Vorteil bei neuen Vulnerability-Klassen.",
   },
@@ -821,16 +824,16 @@ export const AUTO_WORKFLOWS: AutoWorkflowModel[] = [
     typ: "timer",
     cadence: "täglich 18:00",
     output: "Tageszusammenfassung als Markdown",
-    farbeRgb: "122, 162, 255",
+    farbeRgb: "224, 166, 90",
     details: "Sammelt alle Findings, die unter dem Sofort-Alarm-Schwellenwert lagen, und liefert sie um 18 Uhr als kompakte Tageszusammenfassung. Verhindert Alarm-Müdigkeit, ohne Informationen zu verlieren.",
   },
-  // ─── Services (laufen dauerhaft) — alle in Cyber-Cyan ────────────────
+  // ─── Services (laufen dauerhaft), alle in Cyber-Cyan ────────────────
   {
     name: "claude-bus.service",
     typ: "service",
     cadence: "dauerhaft",
     output: "Mac ↔ Server Mailbox (Tailscale)",
-    farbeRgb: "138, 160, 200",
+    farbeRgb: "163, 155, 143",
     details: "FastMCP-Server, über den Claude Desktop auf dem Mac asynchron mit Claude Code auf dem Server kommuniziert. Tailscale-geschützt, Bearer-authentifiziert, jeder Tool-Aufruf wird auditiert.",
   },
   {
@@ -838,7 +841,7 @@ export const AUTO_WORKFLOWS: AutoWorkflowModel[] = [
     typ: "service",
     cadence: "dauerhaft",
     output: "iPhone ↔ Server Mailbox (Cloudflare)",
-    farbeRgb: "138, 160, 200",
+    farbeRgb: "163, 155, 143",
     details: "Zweite Mailbox-Instanz speziell für die Claude.ai-iPhone-App. OAuth-2.1-Worker auf Cloudflare davor, strenge Pfad-Allowlist auf der Server-Seite. Mobile darf lesen, schreiben nur in den Handoff-Ordner, kein Shell-Zugriff.",
   },
   {
@@ -846,7 +849,7 @@ export const AUTO_WORKFLOWS: AutoWorkflowModel[] = [
     typ: "service",
     cadence: "dauerhaft",
     output: "Alarm bei Off-Hours / Burst / abgelehnten Zugriffen",
-    farbeRgb: "138, 160, 200",
+    farbeRgb: "163, 155, 143",
     kritisch: true,
     details: "Beobachtet das Audit-Log der beiden Mailbox-Services live. Bei verdächtigen Mustern (Aktivität nachts, viele Anfragen in kurzer Zeit, abgelehnte Pfade) kommt sofort ein Alarm. Frühwarnsystem für kompromittierte Tokens.",
   },
@@ -855,7 +858,7 @@ export const AUTO_WORKFLOWS: AutoWorkflowModel[] = [
     typ: "service",
     cadence: "Datei-Watcher",
     output: "HAR-Analyse → Markdown-Befund",
-    farbeRgb: "138, 160, 200",
+    farbeRgb: "163, 155, 143",
     details: "Überwacht den Handoff-Ordner. Sobald ich aus Caido eine HTTP-Session als HAR-Datei exportiere, läuft sie durch zehn Pattern-Detektoren (Auth, IDOR, SSRF, CORS …) und ich bekomme einen strukturierten Befund-Report inklusive Counter-Pattern-Check gegen mein Memory.",
   },
   {
@@ -863,7 +866,7 @@ export const AUTO_WORKFLOWS: AutoWorkflowModel[] = [
     typ: "service",
     cadence: "dauerhaft",
     output: "Sprachaufnahme → Claude-Session",
-    farbeRgb: "138, 160, 200",
+    farbeRgb: "163, 155, 143",
     details: "Nimmt Sprachaufnahmen vom iPhone oder Mac entgegen, schickt sie an den lokalen Whisper-Server und tippt den Text direkt in meine laufende Claude-Session. Null Anthropic-Token für Speech-to-Text, weil Whisper lokal läuft.",
   },
   {
@@ -871,7 +874,7 @@ export const AUTO_WORKFLOWS: AutoWorkflowModel[] = [
     typ: "service",
     cadence: "dauerhaft",
     output: "lokales Speech-to-Text (whisper.cpp)",
-    farbeRgb: "138, 160, 200",
+    farbeRgb: "163, 155, 143",
     details: "whisper.cpp-Server mit dem mehrsprachigen ggml-small-Modell (488 MB). Komplett offline, keine Cloud-Calls, kein Datentransfer nach außen. Latenz ~ 10-15 Sekunden für eine 5-15-Sekunden-Aufnahme.",
   },
   {
@@ -879,7 +882,7 @@ export const AUTO_WORKFLOWS: AutoWorkflowModel[] = [
     typ: "service",
     cadence: "dauerhaft",
     output: "Cloudflare-Tunnel zu m.cyp-hr.com",
-    farbeRgb: "138, 160, 200",
+    farbeRgb: "163, 155, 143",
     details: "Erzeugt einen sicheren Tunnel von Cloudflare zum Server, ohne dass ich einen Port nach außen öffnen muss. TLS automatisch erneuert, WAF + DDoS-Schutz am Edge. Der iPhone-Endpunkt + Voice-UI sind nur über diesen Tunnel erreichbar.",
   },
   {
@@ -887,17 +890,17 @@ export const AUTO_WORKFLOWS: AutoWorkflowModel[] = [
     typ: "service",
     cadence: "Docker",
     output: "Vektor-Datenbank für semantische Code-Suche",
-    farbeRgb: "138, 160, 200",
+    farbeRgb: "163, 155, 143",
     details: "Milvus-Standalone-Container, in dem die Embeddings meiner indexierten Codebases liegen. Ollama erzeugt die Embeddings lokal, claude-context legt sie hier ab, dadurch funktioniert semantische Code-Suche (etwa: 'zeig mir alle Stellen wo API-Keys verarbeitet werden') komplett ohne externe APIs.",
   },
 ];
 
-// Custom Slash-Commands (11 — selbst geschrieben)
+// Custom Slash-Commands (11, selbst geschrieben)
 export const SLASH_COMMANDS: SlashCommandModel[] = [
   // Submit + Target Pipeline
   { cmd: "/submit-gate",   purpose: "5-Phasen Final-Review: 10 Hard-Gates · Devil's-Advocate · Hacktivity-Check · Reputation-Status · Verdict: freigeben / prüfen / stoppen", gruppe: "submit-pipeline", hardRule: true },
   { cmd: "/new-target",    purpose: "7-Phasen-Onboarding: Memory-Gates · Ordner · Recon · Graph-Entity · Cross-Ref · Caido-Pre-Flight",                  gruppe: "submit-pipeline", hardRule: true },
-  // Memory-Pflege (markmem — selbst-lernendes System)
+  // Memory-Pflege (markmem, selbst-lernendes System)
   { cmd: "/memory-review",          purpose: "Interaktives Triage der Inbox (pending · surprises · contradictions): Promote/Reject pro Item", gruppe: "memory-pflege" },
   { cmd: "/memory-quiz",            purpose: "Active-Recall: zufällige Memories testen, catched dead/unclear/stale",                          gruppe: "memory-pflege" },
   { cmd: "/memory-outcome",         purpose: "Submit-Resolution → confidence backprop auf zitierte Memories (STALE-Pattern)",                  gruppe: "memory-pflege" },
@@ -909,7 +912,7 @@ export const SLASH_COMMANDS: SlashCommandModel[] = [
   { cmd: "/memory-citation-check",  purpose: "Analyse: wie oft wurde Advice OHNE [[link]] zur Memory gegeben, Pro-Self-Feedback",              gruppe: "memory-pflege" },
 ];
 
-// Custom Skills (11 — selbst geschrieben, in ~/.claude/skills/)
+// Custom Skills (11, selbst geschrieben, in ~/.claude/skills/)
 export const CUSTOM_SKILLS: CustomSkillModel[] = [
   // Master Skills
   { name: "research",              trigger: "/research",            purpose: "Multi-Spezialist-Verify-Welle (4-6 Subagenten parallel) · Live-OOB · DA-Pass · 45%-Cap", gruppe: "master-skill" },
@@ -917,7 +920,7 @@ export const CUSTOM_SKILLS: CustomSkillModel[] = [
   { name: "authrecon",             trigger: "/authrecon",           purpose: "Authenticated Recon via Mac-Chrome (eingeloggt) + SSH-Reverse-Tunnel + CDP vom VPS",      gruppe: "master-skill" },
   { name: "caido-tunnel",          trigger: "/caido-tunnel",        purpose: "Mac→VPS Caido-Bridge live: 2 Mac-Befehle + VPS-Verify + 9-Mode-Fehlermatrix",            gruppe: "master-skill" },
   { name: "projekt-indexieren",    trigger: "/projekt-indexieren",  purpose: "Codebase semantisch indexieren via Ollama+Milvus (lokal)",                                gruppe: "master-skill" },
-  // Research Lifecycle (Phase 1–10)
+  // Research Lifecycle (Phase 1-10)
   { name: "bounty-analyse-1",         trigger: "bounty analysieren",  purpose: "Voll-Analyse Programm: Scope · OOS · Reward-Range · EV-Math · Konkurrenzniveau",         gruppe: "bb-lifecycle" },
   { name: "bounty-target-setup-0",    trigger: "neues Ziel erstellen", purpose: "Ordnerstruktur + Startdateien unter ~/bugbounty/targets/<name>/",                       gruppe: "bb-lifecycle" },
   { name: "bounty-dateien-befüllen-2",trigger: "target befüllen",      purpose: "scope.md · scope_seeds · OOS · request_identity aus rohem Brief",                       gruppe: "bb-lifecycle" },
@@ -926,7 +929,7 @@ export const CUSTOM_SKILLS: CustomSkillModel[] = [
   { name: "bounty-reporting-3",       trigger: "reporting",            purpose: "Roh-Entwurf für autorisierten Report (nur belegte Fakten, kein erfundener Impact)",    gruppe: "bb-lifecycle" },
 ];
 
-// Submit Hard-Gates (12 — Pflicht vor jedem Submit)
+// Submit Hard-Gates (12, Pflicht vor jedem Submit)
 export const HARD_GATES: HardGateModel[] = [
   {
     nummer: 1,
@@ -1002,7 +1005,7 @@ export const HARD_GATES: HardGateModel[] = [
   },
 ];
 
-// Devil's Advocate — 5 Anti-Patterns
+// Devil's Advocate, 5 Anti-Patterns
 export const DA_PATTERNS: ReadonlyArray<{ titel: string; problem: string; lesson: string }> = [
   {
     titel: "Stretched-Parallel-CVE",
@@ -1034,9 +1037,9 @@ export const DA_PATTERNS: ReadonlyArray<{ titel: string; problem: string; lesson
 // Senior-Elite Hardening Highlights (für /labor Hero-Banner)
 export const ELITE_PRINZIPIEN: ReadonlyArray<{ titel: string; beschreibung: string; rgb: string }> = [
   { titel: "Disziplin vor Menge",   beschreibung: "Vor jedem Submit greifen zwölf feste Prüf-Gates, eingereicht wird nur, was sie alle besteht.",                rgb: "239, 68, 68" },
-  { titel: "Lernendes System",      beschreibung: "Ein fünfstufiges Gedächtnis mit automatischen Hooks sorgt dafür, dass jede Sitzung auf der vorherigen aufbaut.", rgb: "122, 162, 255" },
-  { titel: "Geräteübergreifend",    beschreibung: "Mac, Server und iPhone arbeiten zusammen, sicher verbunden über ein privates Netz und einen eigenen OAuth-Worker.", rgb: "138, 160, 200" },
+  { titel: "Lernendes System",      beschreibung: "Ein fünfstufiges Gedächtnis mit automatischen Hooks sorgt dafür, dass jede Sitzung auf der vorherigen aufbaut.", rgb: "224, 166, 90" },
+  { titel: "Geräteübergreifend",    beschreibung: "Mac, Server und iPhone arbeiten zusammen, sicher verbunden über ein privates Netz und einen eigenen OAuth-Worker.", rgb: "163, 155, 143" },
   { titel: "Kostenbewusst",         beschreibung: "Spracherkennung, Embeddings und die meisten OSINT-Quellen laufen lokal oder schlüssellos, ohne laufende API-Kosten.", rgb: "34, 197, 94" },
   { titel: "Ausfallsicher",         beschreibung: "Lockfiles, Wiederholungslogik und eine dauerhafte Warteschlange fangen Fehler ab, bevor sie den Ablauf stoppen.",   rgb: "245, 158, 11" },
-  { titel: "Stetiges Lernen",       beschreibung: "Aktive Wiederholung, Ergebnis-Rückkopplung und regelmäßige Refactorings halten das Wissen aktuell.",              rgb: "167, 139, 250" },
+  { titel: "Stetiges Lernen",       beschreibung: "Aktive Wiederholung, Ergebnis-Rückkopplung und regelmäßige Refactorings halten das Wissen aktuell.",              rgb: "214, 163, 115" },
 ];

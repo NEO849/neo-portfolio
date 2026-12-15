@@ -1,17 +1,17 @@
 // ═══════════════════════════════════════════════════════════════════
-// MODEL: Security-Programm — Daten für die Landing-Page /security-programm
+// MODEL: Security-Programm, Daten für die Landing-Page /security-programm
 // Reine Daten, keine Logik. Wiederverwendet LeistungModel aus daten.ts für
 // die Kompetenz-Karten (Single Source of Truth für die Karten-Optik).
 //
-// ⚠️  HONESTY-GATES — beim Ändern/Ergänzen NICHT verletzen:
+// ⚠️  HONESTY-GATES, beim Ändern/Ergänzen NICHT verletzen:
 //   - KEINE Berufshaftpflicht/Versicherung erwähnen (nur NDA/AVV/read-only/Führungszeugnis).
-//   - KEINE konkreten €-Beträge irgendwo — Staffel nur qualitativ (Stufen-Label).
+//   - KEINE konkreten €-Beträge irgendwo, Staffel nur qualitativ (Stufen-Label).
 //   - KEIN „wir haben schon Lücken gefunden"-Ton. Ehrlicher Hook: ein bestandenes
 //     Audit/Zertifikat ist kein adversarialer Test der echten Anwendungslogik.
-//   - KEINE erfundenen Zertifikate (kein OSCP o.ä.) — nur „dokumentierte Prüf-Praxis
+//   - KEINE erfundenen Zertifikate (kein OSCP o.ä.), nur „dokumentierte Prüf-Praxis
 //     auf anerkannten Bug-Bounty-Plattformen, Nachweise auf Anfrage".
-//   - Farbe: Azur (akzent.*) bleibt global führend. Lila NUR lokal als akzentFarbe-Prop
-//     an der KI-Kompetenz-Karte — kein neuer globaler Theme-Token.
+//   - Farbe: Bernstein (akzent.*) bleibt global führend. Ein wärmerer Ton NUR lokal als akzentFarbe-Prop
+//     an der KI-Kompetenz-Karte, kein neuer globaler Theme-Token.
 // ═══════════════════════════════════════════════════════════════════
 
 import type { LeistungModel } from "./daten";
@@ -30,8 +30,8 @@ export const PROGRAMM_KOMPETENZEN: LeistungModel[] = [
       "Exponierte Dienste und Fehlkonfiguration in der Infrastruktur",
     ],
     ergebnis: "Sie wissen, wo ein Angreifer ansetzen könnte, und wie Sie es schließen.",
-    farbeRgb: "122, 162, 255",
-    akzentHex: "#7aa2ff",
+    farbeRgb: "224, 166, 90",
+    akzentHex: "#e0a65a",
   },
   {
     titel: "KI- & LLM-Sicherheit",
@@ -43,9 +43,9 @@ export const PROGRAMM_KOMPETENZEN: LeistungModel[] = [
       "Cross-Tenant-Zugriff über KI-Funktionen (fremde Daten lesen)",
     ],
     ergebnis: "Klarheit, ob Ihre KI-Funktion ein Feature ist, oder ein offenes Tor.",
-    // Lila ausschließlich hier, lokal — kein neuer globaler Theme-Token.
-    farbeRgb: "167, 139, 250",
-    akzentHex: "#a78bfa",
+    // Wärmerer Ton ausschließlich hier, lokal, kein neuer globaler Theme-Token.
+    farbeRgb: "214, 163, 115",
+    akzentHex: "#d6a373",
   },
 ];
 
@@ -63,7 +63,7 @@ export const PROGRAMM_ABLAUF: readonly AblaufSchritt[] = [
     nr: "01",
     titel: "Scope & Freigabe",
     beschreibung:
-      "Wir legen gemeinsam fest, was geprüft wird, was tabu ist und in welchem Zeitfenster. Sie unterschreiben eine bedingungslose Testfreigabe. Die Vergütung ist davon getrennt geregelt.",
+      "Wir legen gemeinsam fest, was geprüft wird, was tabu ist und in welchem Zeitfenster. Sie unterschreiben eine schriftliche Testfreigabe für genau diesen Umfang. Die Vergütung ist davon getrennt geregelt.",
     tags: ["Rules of Engagement", "NDA", "Testfreigabe"],
   },
   {
@@ -178,7 +178,7 @@ export const PROGRAMM_FAQ: readonly FaqEintrag[] = [
   },
 ];
 
-// ─── 3 · Vergütungsmodell (KEINE €-Beträge — nur qualitative Stufen) ──
+// ─── 3 · Vergütungsmodell (KEINE €-Beträge, nur qualitative Stufen) ──
 
 export interface VerguetungsStufe {
   readonly severity: string;

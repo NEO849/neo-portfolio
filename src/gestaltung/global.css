@@ -11,16 +11,28 @@ html {
 }
 
 body {
-  background-color: #070a12;
-  /* Ruhige, einfarbige Aurora — Tiefe statt Neon-Doppelglow.
-     Ein großer weicher Azur-Schein oben, ein sehr leiser unten. */
+  background-color: #0d0c0b;
+  /* Tiefe durch Licht, nicht durch Farbe: eine neutrale, warme Aufhellung
+     oben und eine Vignette an den Rändern. Bewusst KEIN farbiger Glow. */
   background-image:
-    radial-gradient(120% 85% at 50% -15%, rgba(79,124,251,0.11), transparent 60%),
-    radial-gradient(90% 70% at 88% 115%, rgba(79,124,251,0.05), transparent 55%);
+    radial-gradient(110% 70% at 50% -10%, rgba(255,244,228,0.045), transparent 60%),
+    radial-gradient(140% 120% at 50% 50%, transparent 55%, rgba(0,0,0,0.45) 100%);
   background-attachment: fixed;
   overflow-x: hidden;
   font-feature-settings: "cv11", "ss01";
+  caret-color: #e0a65a;
 }
+
+/* ═══════════════ Browser-Oberflächen mitthemen ═══════════════
+   Billigstes "gebaut statt zusammengeklickt"-Signal: Auswahl, Scrollbalken,
+   Fokus-Ring folgen dem Design-System statt Browser-Standardblau. */
+::selection { background: rgba(201,139,60,0.32); color: #fff; }
+html { scrollbar-color: #3a362f #0d0c0b; scrollbar-width: thin; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #0d0c0b; }
+::-webkit-scrollbar-thumb { background: #3a362f; border: 2px solid #0d0c0b; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #4a453c; }
+:focus-visible { outline: 2px solid rgba(224,166,90,0.75); outline-offset: 2px; }
 
 /* Feines Film-Grain über der ganzen Seite — premium Materialität,
    bricht flache Verläufe ohne sichtbares Muster. GPU-schonend (static). */
@@ -66,12 +78,11 @@ body::before {
   mask-composite: exclude;
 }
 
-/* Akzent-Text-Verlauf (monochrom-blau, kein Indigo→Cyan-Neon) */
+/* Akzent-Text: bewusst VOLLTON statt Verlauf. Verlaufs-Text als Betonung
+   ist ein harter Bann im Hausstil (typisches KI-Webseiten-Merkmal). Die
+   Klasse bleibt aus Kompatibilität bestehen, rendert aber ruhig. */
 .text-akzent-verlauf {
-  background: linear-gradient(135deg, #ffffff 0%, #a9c4ff 55%, #7aa2ff 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #e0a65a;
 }
 
 /* ═══════════════ Motion-System: Premium-Lichteffekte ═══════════════ */
@@ -81,9 +92,9 @@ body::before {
 .licht-name {
   background-image: linear-gradient(
     100deg,
-    #e7edfb 0%, #e7edfb 36%,
-    #ffffff 46%, #c4d8ff 54%,
-    #e7edfb 64%, #e7edfb 100%
+    #efe9df 0%, #efe9df 36%,
+    #ffffff 46%, #f0d6aa 54%,
+    #efe9df 64%, #efe9df 100%
   );
   background-size: 230% 100%;
   background-position: 120% 0;
@@ -109,7 +120,7 @@ body::before {
     var(--glanz-basis, rgba(255,255,255,0.90)) 0%,
     var(--glanz-basis, rgba(255,255,255,0.90)) 42%,
     #ffffff 48%,
-    var(--glanz-akzent, #a9c4ff) 52%,
+    var(--glanz-akzent, #ecc489) 52%,
     var(--glanz-basis, rgba(255,255,255,0.90)) 58%,
     var(--glanz-basis, rgba(255,255,255,0.90)) 100%
   );
@@ -135,8 +146,8 @@ body::before {
   animation: name-schimmer 3.6s ease-in-out infinite;
 }
 @keyframes name-schimmer {
-  0%, 100% { filter: drop-shadow(0 0 0 rgba(122,162,255,0)) brightness(1); }
-  50%      { filter: drop-shadow(0 0 7px rgba(122,162,255,0.55)) brightness(1.12); }
+  0%, 100% { filter: drop-shadow(0 0 0 rgba(224, 166, 90,0)) brightness(1); }
+  50%      { filter: drop-shadow(0 0 7px rgba(224, 166, 90,0.55)) brightness(1.12); }
 }
 
 /* Sanftes Glow-Atmen — für ruhende Akzent-Elemente (Status, Punkte). */
@@ -168,10 +179,10 @@ body::before {
   padding: 1px;
   background: conic-gradient(
     from 0deg,
-    rgba(122,162,255,0) 0deg,
-    rgba(122,162,255,0) 210deg,
-    rgba(199,217,255,0.9) 300deg,
-    rgba(122,162,255,0) 360deg
+    rgba(224, 166, 90,0) 0deg,
+    rgba(224, 166, 90,0) 210deg,
+    rgba(240, 214, 170,0.9) 300deg,
+    rgba(224, 166, 90,0) 360deg
   );
   mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
@@ -194,13 +205,13 @@ body::before {
 
 /* ═══════════════ Akzent-Linie (entneont, monochrom) ═══════════════ */
 .akzent-linie {
-  background: linear-gradient(90deg, transparent, rgba(79,124,251,0.7), transparent);
+  background: linear-gradient(90deg, transparent, rgba(201, 139, 60,0.7), transparent);
   height: 1px;
 }
 
 /* ═══════════════ Skill-Balken (monochrom-blau) ═══════════════ */
 .skill-balken {
-  background: linear-gradient(90deg, #4f7cfb, #7aa2ff);
+  background: linear-gradient(90deg, #c98b3c, #e0a65a);
   border-radius: 4px;
   transition: width 1s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -225,13 +236,13 @@ body::before {
 
 /* ═══════════════ Selection ═══════════════ */
 ::selection {
-  background: rgba(79,124,251,0.30);
+  background: rgba(201, 139, 60,0.30);
   color: white;
 }
 
 /* ═══════════════ Accessibility: Fokus-Ring ═══════════════ */
 :focus-visible {
-  outline: 2px solid rgba(79,124,251,0.75);
+  outline: 2px solid rgba(201, 139, 60,0.75);
   outline-offset: 3px;
   border-radius: 6px;
 }
@@ -261,14 +272,14 @@ body::before {
 .terminal-eingabe {
   border-bottom: 1px solid rgba(255, 255, 255, 0.22);
   color: rgba(255, 255, 255, 0.92);
-  caret-color: #7aa2ff;
+  caret-color: #e0a65a;
   transition: border-color 0.18s ease, box-shadow 0.18s ease;
 }
 .terminal-eingabe::placeholder { color: rgba(255, 255, 255, 0.35); }
 .terminal-eingabe:focus,
 .terminal-eingabe:focus-visible {
-  border-bottom-color: #7aa2ff;
-  box-shadow: 0 1px 0 0 rgba(122, 162, 255, 0.40);
+  border-bottom-color: #e0a65a;
+  box-shadow: 0 1px 0 0 rgba(224, 166, 90, 0.40);
 }
 
 /* ═══════════════ Kontaktformular-Eingabe ═══════════════ */
@@ -289,18 +300,18 @@ body::before {
   max-width: 100%;
   padding-left: 0;
   padding-right: 0;
-  border-bottom: 1px solid rgba(122, 162, 255, 0.22);
+  border-bottom: 1px solid rgba(224, 166, 90, 0.22);
   color: rgba(255, 255, 255, 0.92);
-  caret-color: #7aa2ff;
+  caret-color: #e0a65a;
   transition: border-color 0.18s ease, box-shadow 0.18s ease;
   scroll-margin-top: 80px;
   scroll-margin-bottom: 16px;
 }
-.formular-eingabe::placeholder { color: rgba(122, 162, 255, 0.45); }
+.formular-eingabe::placeholder { color: rgba(224, 166, 90, 0.45); }
 .formular-eingabe:focus,
 .formular-eingabe:focus-visible {
-  border-bottom-color: #7aa2ff;
-  box-shadow: 0 1px 0 0 rgba(122, 162, 255, 0.45);
+  border-bottom-color: #e0a65a;
+  box-shadow: 0 1px 0 0 rgba(224, 166, 90, 0.45);
 }
 .formular-eingabe.fehler { border-bottom-color: rgba(241, 100, 108, 0.5); }
 .formular-eingabe.fehler:focus,
@@ -323,11 +334,66 @@ body::before {
 .fluss-dot { animation: fluss-dot 2.8s linear infinite; }
 
 @keyframes gate-puls {
-  0%   { box-shadow: 0 0 0 0 rgba(79, 124, 251, 0.45); }
-  70%  { box-shadow: 0 0 0 10px rgba(79, 124, 251, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(79, 124, 251, 0); }
+  0%   { box-shadow: 0 0 0 0 rgba(201, 139, 60, 0.45); }
+  70%  { box-shadow: 0 0 0 10px rgba(201, 139, 60, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(201, 139, 60, 0); }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .fluss-dot { animation: none; display: none; }
 }
+
+/* ═══════════════ Rahmen-Strahl (Abschluss-Aufruf) ═══════════════
+   Ein feiner Lichtpunkt läuft ruhig um den Rahmen. Technik: animierte
+   @property-Winkelvariable + conic-gradient, als 1px-Ring maskiert.
+   Ohne @property-Unterstützung bleibt einfach der statische Rahmen. */
+@property --strahl-winkel {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+.rahmen-strahl::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: conic-gradient(
+    from var(--strahl-winkel),
+    transparent 0deg 250deg,
+    rgba(224,166,90,0.25) 290deg,
+    rgba(243,226,200,0.95) 330deg,
+    transparent 345deg 360deg
+  );
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  animation: strahl-umlauf 7s linear infinite;
+}
+@keyframes strahl-umlauf { to { --strahl-winkel: 360deg; } }
+
+/* Spiegel-Glanz in Hausfarben: warmes Weiß als Basis, Bernstein im Reflex */
+.glanz-text {
+  --glanz-basis: rgba(244, 239, 231, 0.94);
+  --glanz-akzent: #f0d6aa;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rahmen-strahl::before { animation: none; opacity: 0.4; }
+}
+
+/* ═══════════════ Datenstrom (aktive Pipeline-Stufe) ═══════════════
+   Ein Lichtstreifen wandert durch die aktive Stufe: zeigt "hier wird
+   gerade gearbeitet". Nur transform, kein Layout. */
+.datenstrom {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent 0%, rgba(240,214,170,0.0) 30%, rgba(240,214,170,0.22) 50%, rgba(240,214,170,0) 70%, transparent 100%);
+  transform: translateX(-100%);
+  animation: datenstrom-lauf 1.8s cubic-bezier(0.45, 0, 0.15, 1) infinite;
+}
+@keyframes datenstrom-lauf { to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .datenstrom { display: none; } }

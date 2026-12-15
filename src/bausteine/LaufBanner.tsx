@@ -1,9 +1,9 @@
 // ═══════════════════════════════════════════════════════════════════
-// BAUSTEIN: LaufBanner (Effekt A — nahtloser Info-Ticker)
+// BAUSTEIN: LaufBanner (Effekt A, nahtloser Info-Ticker)
 // Ein endlos nach links laufendes Band mit kurzen Infrastruktur-/Projekt-
 // Highlights. Technik: verdoppelte Sequenz + transform: translateX(0→-50%)
 // (GPU, kein Layout-Shift). Ränder weich maskiert, Pause bei Hover/Fokus.
-// Daten + Reduced-Motion kommen aus dem ViewModel — die View rendert nur.
+// Daten + Reduced-Motion kommen aus dem ViewModel, die View rendert nur.
 // ═══════════════════════════════════════════════════════════════════
 
 import { useLaufBanner } from "../viewmodels/useLaufBanner";
@@ -15,7 +15,7 @@ interface LaufBannerProps {
   klassen?: string;
 }
 
-// Ein einzelnes Item — Akzentpunkt + Text + optional hervorgehobener Wert.
+// Ein einzelnes Item, Akzentpunkt + Text + optional hervorgehobener Wert.
 function BannerStueck({ eintrag }: { eintrag: BannerEintrag }) {
   return (
     <span className="inline-flex items-center gap-2.5 px-5 whitespace-nowrap">
@@ -60,7 +60,7 @@ export function LaufBanner({ tempoSekunden = 44, klassen = "" }: LaufBannerProps
       role="group"
       aria-label="Aktuelle Infrastruktur- und Projekt-Highlights"
     >
-      {/* Sichtbare Laufspur — rein dekorativ (verdoppelt), daher vor AT verborgen.
+      {/* Sichtbare Laufspur, rein dekorativ (verdoppelt), daher vor AT verborgen.
           Läuft durchgehend; reagiert bewusst auf keinen Klick/Hover/Fokus. */}
       <div
         aria-hidden="true"

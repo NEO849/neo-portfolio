@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════
-// BEWEGUNG: KartenLicht — Maus-Licht-Effekt
+// BEWEGUNG: KartenLicht, Maus-Licht-Effekt
 // Erzeugt einen subtilen Lichtschein der der Maus folgt.
 // Aufgabe: Tiefe & Materialität suggerieren
 // Verwendung: <KartenLicht> um jede interaktive Karte wrappen
@@ -11,7 +11,7 @@ import { useBewegungErlaubt } from "./hooks/useBewegungErlaubt";
 interface KartenLichtProps {
   children: ReactNode;
   lichtfarbe?: string;
-  intensitaet?: number;   // 0–1
+  intensitaet?: number;   // 0-1
   radius?: number;         // in px
   klassen?: string;
   stil?: CSSProperties;
@@ -19,7 +19,7 @@ interface KartenLichtProps {
 
 export function KartenLicht({
   children,
-  lichtfarbe = "79, 124, 251",
+  lichtfarbe = "201, 139, 60",
   intensitaet = 0.12,
   radius = 280,
   klassen = "",
@@ -53,7 +53,7 @@ export function KartenLicht({
       onMouseMove={beimBewegen}
       onMouseLeave={beimVerlassen}
     >
-      {/* Lichtschein — folgt der Maus */}
+      {/* Lichtschein, folgt der Maus */}
       {bewegungErlaubt && (
         <div
           aria-hidden="true"

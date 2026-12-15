@@ -264,7 +264,7 @@ function Hauptbereich({ steuerung, onSchliessen }: { steuerung: VoiceDemoSteueru
         </select>
         <button
           type="button" aria-label="Einstellungen" onClick={steuerung.einstellungenOeffnen}
-          className="grid place-items-center w-9 h-9 rounded-[10px] hover:bg-white/5" style={{ color: T.muted }}
+          className="grid place-items-center w-9 h-9 rounded-lg hover:bg-white/5" style={{ color: T.muted }}
         >
           <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.5"><circle cx="9" cy="9" r="2.5" /><path d="M9 1.5v2M9 14.5v2M3.7 3.7l1.4 1.4M12.9 12.9l1.4 1.4M1.5 9h2M14.5 9h2M3.7 14.3l1.4-1.4M12.9 5.1l1.4-1.4" strokeLinecap="round" /></svg>
         </button>
@@ -292,7 +292,7 @@ function Buehne({ steuerung }: { steuerung: VoiceDemoSteuerung }) {
 
 // Pill + kurze Anleitung im Idle, nach einer Aktion ein temporärer
 // Erfolgshinweis (blendet via ViewModel von selbst wieder aus). Kein
-// dauerhaftes Transkriptfeld — ruhiger, reduzierter Eindruck.
+// dauerhaftes Transkriptfeld, ruhiger, reduzierter Eindruck.
 function StatusZone({ steuerung }: { steuerung: VoiceDemoSteuerung }) {
   const { aufnahme, aktuellesTranskript, naechsterSatz } = steuerung;
 

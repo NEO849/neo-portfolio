@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, type ReactNode } from "react";
+import { PERSOENLICH } from "../models/daten";
 import { motion, AnimatePresence } from "framer-motion";
 
 export type LegalTab = "impressum" | "datenschutz";
@@ -97,8 +98,8 @@ function ImpressumInhalt() {
       </Abschnitt>
 
       <Abschnitt titel="Ladungsfähige Anschrift">
-        <Zeile label="Straße" wert="[entfernt]-Str. 15" />
-        <Zeile label="Ort" wert="90429 Nürnberg" />
+        <Zeile label="Straße" wert={PERSOENLICH.strasse} />
+        <Zeile label="Ort" wert={PERSOENLICH.plzOrt} />
         <Zeile label="Land" wert="Deutschland" />
       </Abschnitt>
 
@@ -111,15 +112,8 @@ function ImpressumInhalt() {
         <Zeile label="USt-IdNr." wert="DE459129384" />
       </Abschnitt>
 
-      <Abschnitt titel="Unterstützung / Zahlungen">
-        <ZeileKopierbar label="IBAN" wert="DE80 1001 0178 6044 6214 43" />
-        <Zeile label="BIC" wert="REVODEB2" />
-        <Zeile label="Bank" wert="Revolut Bank UAB, Zweigniederlassung Deutschland" />
-        <ZeileKopierbar label="Bitcoin (BTC)" wert="bc1qf666x5l4zs6tm9w69jsr9mn5glvf97fk9z6zs8" />
-      </Abschnitt>
-
       <Abschnitt titel="Verantwortlich für den Inhalt (§ 18 Abs. 2 MStV)">
-        <Absatz>Michael Fleps, [entfernt]-Str. 15, 90429 Nürnberg</Absatz>
+        <Absatz>{PERSOENLICH.name}, {PERSOENLICH.strasse}, {PERSOENLICH.plzOrt}</Absatz>
       </Abschnitt>
 
       <Abschnitt titel="Haftungshinweis">

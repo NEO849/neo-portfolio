@@ -7,7 +7,7 @@
 // ═══════════════════════════════════════════════════════════════════
 
 interface AugenbraueEigenschaften {
-  text: string;            // Label-Text — wird per CSS in Großschreibung gesetzt
+  text: string;            // Label-Text, wird per CSS in Großschreibung gesetzt
   zentriert?: boolean;     // mittig statt linksbündig ausrichten
   klassen?: string;        // zusätzliche Klassen für den Container (z. B. Abstand)
 }

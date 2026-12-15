@@ -1,8 +1,9 @@
 // ═══════════════════════════════════════════════════════
-// SEITE: DatenschutzSeite — Route: /datenschutz
+// SEITE: DatenschutzSeite, Route: /datenschutz
 // Datenschutzerklärung nach DSGVO.
 // ═══════════════════════════════════════════════════════
 
+import { GlanzTitel } from "../bewegung/GlanzTitel";
 import { motion } from "framer-motion";
 import { SEITEN_EINGANG } from "../bewegung/varianten";
 import { SeitenMeta } from "../bausteine/SeitenMeta";
@@ -23,7 +24,7 @@ export default function DatenschutzSeite() {
       <SeitenMeta titel="Datenschutzerklärung" beschreibung="Datenschutzerklärung nach DSGVO für f3-data-solutions.com." pfad="/datenschutz" />
       <motion.div variants={SEITEN_EINGANG} initial="versteckt" animate="sichtbar" exit="verlassen" className="pt-24 pb-20 px-6">
         <div className="max-w-2xl mx-auto">
-          <h1 className="font-display text-3xl font-bold text-white mb-8">Datenschutzerklärung</h1>
+          <GlanzTitel element="h1" sofort klassen="font-display text-2xl md:text-[2rem] font-bold mb-8" kinder="Datenschutzerklärung" />
 
           <div className="space-y-6 text-sm leading-relaxed text-white/70">
             <Abschnitt titel="Verantwortlicher">

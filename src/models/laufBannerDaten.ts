@@ -1,7 +1,7 @@
 // ═══════════════════════════════════════════════════════════════════
 // MODELL: Lauf-Banner der HeroView
 // Typisierte, leicht selbst pflegbare Liste der „News"-Einträge, die als
-// nahtloser Ticker durch die Hero laufen. Reine Daten — keine Logik, keine
+// nahtloser Ticker durch die Hero laufen. Reine Daten, keine Logik, keine
 // Darstellung (MVVM: Model). Texte bewusst kurz für den Lauf-Rhythmus.
 // ═══════════════════════════════════════════════════════════════════
 
@@ -12,7 +12,7 @@ export interface BannerEintrag {
   readonly symbol?: string;     // optional dezentes Akzent-Glyph (kein Emoji-Overload)
 }
 
-// Platzhalter aus der eigenen Infrastruktur-/Projektwelt — jederzeit editierbar.
+// Platzhalter aus der eigenen Infrastruktur-/Projektwelt, jederzeit editierbar.
 export const bannerEintraege: readonly BannerEintrag[] = [
   { id: "mcp",     text: "MCP-Server live auf dem VPS",      wert: "17", symbol: "▹" },
   { id: "memory",  text: "Self-Learning Memory · Lektionen", wert: "220" },

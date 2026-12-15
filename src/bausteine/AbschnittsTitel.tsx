@@ -25,7 +25,7 @@ export function AbschnittsTitel({
   klassen = "",
 }: AbschnittsTitelProps) {
   const ausrichtung = zentriert ? "items-center text-center" : "items-start text-left";
-  // Alt-Aufrufer übergeben "> slug_mit_underscores" — Terminal-Zeichen weg,
+  // Alt-Aufrufer übergeben "> slug_mit_underscores", Terminal-Zeichen weg,
   // Trenner zu Leerzeichen, als ruhiges Kategorie-Label setzen.
   const label = prefix.replace(/^[>\s]+/, "").replace(/[_]+/g, " ").trim();
 

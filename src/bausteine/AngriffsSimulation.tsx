@@ -3,7 +3,7 @@ import { useBewegungErlaubt } from "../bewegung/hooks/useBewegungErlaubt";
 import type { AngriffsKette, TerminalZeile } from "../models/referenzenDaten";
 
 // ═══════════════════════════════════════════════════════════════════
-// BAUSTEIN: AngriffsSimulation — verkettete, überlappende Terminal-Fenster.
+// BAUSTEIN: AngriffsSimulation, verkettete, überlappende Terminal-Fenster.
 // Spielt eine Angriffs-Kette (PIPELINE → RECON → FORGE → EXPLOIT → IMPACT)
 // als Kaskade echter wirkender Terminal-Fenster ab, Fenster für Fenster,
 // Zeile für Zeile. MOCK-Daten, Hosts *.example, keine echte Ausführung.
@@ -11,10 +11,10 @@ import type { AngriffsKette, TerminalZeile } from "../models/referenzenDaten";
 // ═══════════════════════════════════════════════════════════════════
 
 const PHASE_FARBE: Record<string, string> = {
-  PIPELINE: "#7aa2ff", RECON: "#38bdf8", FORGE: "#f5b544", INJECT: "#f5b544",
-  SETUP: "#7aa2ff", EXPLOIT: "#f5884b", PIVOT: "#f5884b", CHAIN: "#f5884b", IMPACT: "#f1646c",
+  PIPELINE: "#e0a65a", RECON: "#c98b3c", FORGE: "#f5b544", INJECT: "#f5b544",
+  SETUP: "#e0a65a", EXPLOIT: "#f5884b", PIVOT: "#f5884b", CHAIN: "#f5884b", IMPACT: "#f1646c",
 };
-const phaseHex = (p: string) => PHASE_FARBE[p] ?? "#7aa2ff";
+const phaseHex = (p: string) => PHASE_FARBE[p] ?? "#e0a65a";
 
 const ZEILE_FARBE: Record<TerminalZeile["art"], string> = {
   cmd: "#e6ebe7",
@@ -124,7 +124,7 @@ export function AngriffsSimulation({ kette }: { kette: AngriffsKette }) {
         {!gestartet && (
           <div className="rounded-2xl2 border border-white/[0.1] bg-[#0a0b0d] px-4 py-8 text-center">
             <p className="font-mono text-sm text-white/40">
-              Klick auf <span className="text-[#f1646c]">Angriff ausführen</span> — der Weg vom automatisierten
+              Klick auf <span className="text-[#f1646c]">Angriff ausführen</span>, der Weg vom automatisierten
               Fund bis zum maximalen Schaden, Fenster für Fenster. Simulation, Mock-Daten.
             </p>
           </div>

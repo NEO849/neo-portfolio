@@ -8,7 +8,7 @@ import { GlassTabs } from "../bausteine/GlassTabs";
 import { AufklappIndikator } from "../bausteine/AufklappIndikator";
 
 // ═══════════════════════════════════════════════════════
-// VIEW: Security Research — Tab-System
+// VIEW: Security Research, Tab-System
 // Vier Tabs: Überblick · Pipeline · Scoring · Tools
 // ═══════════════════════════════════════════════════════
 
@@ -20,14 +20,14 @@ const WORKFLOW_PHASEN = [
     name: "Target Scope",
     beschreibung: "Programme, erlaubte Assets und Testgrenzen sauber definieren.",
     outputs: ["Scope", "Plattform", "Ziele"],
-    rgb: "122,162,255",
+    rgb: "224, 166, 90",
   },
   {
     nr: "02",
     name: "Recon",
     beschreibung: "Subdomains, URLs, Parameter und Einstiegspunkte systematisch erfassen.",
     outputs: ["Live Hosts", "URLs", "Parameter"],
-    rgb: "138,160,200",
+    rgb: "163, 155, 143",
   },
   {
     nr: "03",
@@ -55,7 +55,7 @@ const WORKFLOW_PHASEN = [
     name: "Report",
     beschreibung: "Bestätigte Findings klar und mit sauberer Beweiskette dokumentieren.",
     outputs: ["Summary", "Steps", "Impact"],
-    rgb: "122,162,255",
+    rgb: "224, 166, 90",
   },
 ];
 
@@ -69,10 +69,10 @@ const TABS: { id: SecurityTab; label: string; beschreibung: string }[] = [
 const WERKZEUG_FARBEN: Record<string, string> = {
   eigenbau:   "34, 197, 94",
   proxy:      "239, 68, 68",
-  recon:      "138, 160, 200",
+  recon:      "163, 155, 143",
   scanner:    "245, 158, 11",
   osint:      "34, 197, 94",
-  automation: "167, 139, 250",
+  automation: "214, 163, 115",
 };
 
 const EASE: [number, number, number, number] = [0.25, 0.1, 0.25, 1];
@@ -90,7 +90,7 @@ export default function SecurityView() {
         klassen="mb-6"
       />
 
-      {/* Workflow Flow — Visual Pipeline */}
+      {/* Workflow Flow, Visual Pipeline */}
       <div className="mb-8 -mx-1 overflow-x-auto scrollbar-none pb-2">
         <div className="flex items-stretch gap-1.5 min-w-max px-1">
           {WORKFLOW_PHASEN.map((p, i) => (
@@ -182,8 +182,8 @@ export default function SecurityView() {
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ delay: index * 0.06, duration: 0.35 }}
                 >
-                  <InfoKarte lichtfarbe="79, 124, 251" klassen="p-5 text-center h-full">
-                    <div className="text-2xl mb-2">{stat.icon}</div>
+                  <InfoKarte lichtfarbe="201, 139, 60" klassen="p-5 text-center h-full">
+                    <div aria-hidden className="w-2 h-2 bg-akzent-400/80 mx-auto mb-3" />
                     <div className="font-display text-2xl font-bold text-white mb-0.5">{stat.wert}</div>
                     <div className="text-xs text-white/40 leading-tight">{stat.label}</div>
                   </InfoKarte>
@@ -207,10 +207,10 @@ export default function SecurityView() {
                     transition={{ delay: index * 0.05, duration: 0.32 }}
                   >
                     <InfoKarte
-                      lichtfarbe="138, 160, 200"
+                      lichtfarbe="163, 155, 143"
                       mitHoverAnimation={false}
                       akzentRand={aktiverSchritt === schritt.nummer}
-                      akzentFarbe="#8aa0c8"
+                      akzentFarbe="#a39b8f"
                       onClick={() => setAktiverSchritt(aktiverSchritt === schritt.nummer ? null : schritt.nummer)}
                       klassen="cursor-pointer group"
                     >
@@ -228,8 +228,8 @@ export default function SecurityView() {
                           </div>
                           <AufklappIndikator
                             offen={aktiverSchritt === schritt.nummer}
-                            lichtfarbe="138, 160, 200"
-                            akzentFarbe="#8aa0c8"
+                            lichtfarbe="163, 155, 143"
+                            akzentFarbe="#a39b8f"
                             groesse="sm"
                           />
                         </div>
@@ -281,7 +281,7 @@ export default function SecurityView() {
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ delay: index * 0.04, duration: 0.3 }}
                       >
-                        <InfoKarte lichtfarbe="79, 124, 251" mitHoverAnimation={false} klassen="p-3">
+                        <InfoKarte lichtfarbe="201, 139, 60" mitHoverAnimation={false} klassen="p-3">
                           <div className="flex items-center gap-3">
                             <div className="font-mono text-sm text-akzent-400 font-bold w-5 text-center flex-shrink-0">
                               {kategorie.score}
@@ -293,7 +293,7 @@ export default function SecurityView() {
                               <div className="h-1 bg-white/5 rounded-full overflow-hidden">
                                 <motion.div
                                   className="h-full rounded-full"
-                                  style={{ background: "linear-gradient(90deg, #4f7cfb, #5b6f99)" }}
+                                  style={{ background: "linear-gradient(90deg, #c98b3c, #5b6f99)" }}
                                   initial={{ width: 0 }}
                                   animate={{ width: `${breite}%` }}
                                   transition={{ delay: index * 0.04 + 0.15, duration: 0.55 }}
@@ -367,9 +367,9 @@ export default function SecurityView() {
                       transition={{ delay: index * 0.04, duration: 0.28 }}
                     >
                       <InfoKarte
-                        lichtfarbe="138, 160, 200"
+                        lichtfarbe="163, 155, 143"
                         akzentRand={aktivesWerkzeug === werkzeug.name}
-                        akzentFarbe="#8aa0c8"
+                        akzentFarbe="#a39b8f"
                         mitHoverAnimation={false}
                         klassen="p-0"
                       >
@@ -385,8 +385,8 @@ export default function SecurityView() {
                           </div>
                           <AufklappIndikator
                             offen={aktivesWerkzeug === werkzeug.name}
-                            lichtfarbe="138, 160, 200"
-                            akzentFarbe="#8aa0c8"
+                            lichtfarbe="163, 155, 143"
+                            akzentFarbe="#a39b8f"
                             groesse="sm"
                             klassen="mr-1"
                           />
@@ -427,9 +427,9 @@ export default function SecurityView() {
                       transition={{ delay: index * 0.04, duration: 0.28 }}
                     >
                       <InfoKarte
-                        lichtfarbe="138, 160, 200"
+                        lichtfarbe="163, 155, 143"
                         akzentRand={aktivesWerkzeug === werkzeug.name}
-                        akzentFarbe="#8aa0c8"
+                        akzentFarbe="#a39b8f"
                         mitHoverAnimation={false}
                         klassen="p-0"
                       >
@@ -445,8 +445,8 @@ export default function SecurityView() {
                           </div>
                           <AufklappIndikator
                             offen={aktivesWerkzeug === werkzeug.name}
-                            lichtfarbe="138, 160, 200"
-                            akzentFarbe="#8aa0c8"
+                            lichtfarbe="163, 155, 143"
+                            akzentFarbe="#a39b8f"
                             groesse="sm"
                             klassen="mr-1"
                           />

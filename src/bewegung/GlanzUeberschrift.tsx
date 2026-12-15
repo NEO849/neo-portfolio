@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════
-// BEWEGUNG: GlanzUeberschrift (Effekt B — Shine-Sweep)
+// BEWEGUNG: GlanzUeberschrift (Effekt B, Shine-Sweep)
 // Wiederverwendbarer Text-Wrapper: ein heller Reflex gleitet periodisch
 // wie auf einer Spiegelfläche über die Schrift. Veredelt Überschriften
 // in jeder View einheitlich. Animiert nur background-position (günstig),
@@ -17,7 +17,7 @@ interface GlanzUeberschriftProps {
   element?: Markierung;
   /** Shine-Sweep an/aus (Standard an). */
   glanzAktiv?: boolean;
-  /** Dauer eines Durchlaufs in Sekunden (Standard 5.5 — ruhig, aber lebendig). */
+  /** Dauer eines Durchlaufs in Sekunden (Standard 5.5, ruhig, aber lebendig). */
   dauerSekunden?: number;
   /** Akzentfarbe des Reflex-Bands; Standard aus Theme-Akzent (Azur). */
   akzentFarbe?: string;
@@ -35,7 +35,7 @@ export function GlanzUeberschrift({
   const bewegungErlaubt = useBewegungErlaubt();
   const Markierung = element as ElementType;
 
-  // Glanz nur, wenn gewünscht UND Bewegung erlaubt — sonst klarer Text.
+  // Glanz nur, wenn gewünscht UND Bewegung erlaubt, sonst klarer Text.
   const glanzAn = glanzAktiv && bewegungErlaubt;
 
   const stil: CSSProperties | undefined = glanzAn

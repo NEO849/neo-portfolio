@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════
-// VIEW: Referenzen / Belege (Enterprise) — anonymisierte echte Befunde als
+// VIEW: Referenzen / Belege (Enterprise), anonymisierte echte Befunde als
 // aufklappbare volle Report-Dokumente (Zusammenfassung → Methodik → Finding
 // → Impact → Remediation, Schwere/CVSS/CWE), Flaggschiff mit Diagramm, je
 // Befund eine ausführbare Terminal-Demo (Mock-Daten). Keine Namen, keine Re-ID.
@@ -109,7 +109,7 @@ function ReportDoc({ r }: { r: AnonymerReport }) {
 
           <div>
             <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/40 mb-2">
-              Angriffs-Simulation — vom automatisierten Fund bis zum maximalen Schaden
+              Angriffs-Simulation, vom automatisierten Fund bis zum maximalen Schaden
             </p>
             <AngriffsSimulation kette={r.angriff} />
           </div>
@@ -154,15 +154,15 @@ export default function ReferenzenView() {
     <section id="referenzen" className="py-16 px-6 max-w-5xl mx-auto">
       <AbschnittsTitel
         prefix="> referenzen"
-        untertitel="Belege statt Behauptungen. Echte Befunde aus autorisierten Tests und Bug-Bounty-Programmen — anonymisiert, als aufklappbares Report-Dokument mit ausführbarer Demo. Namen und Einzelheiten nur auf Anfrage unter Vertraulichkeit."
+        untertitel="Belege statt Behauptungen. Echte Befunde aus autorisierten Bug-Bounty-Programmen und KI-Sicherheits-Wettbewerben, anonymisiert und ausdrücklich keine Kundenprojekte, als aufklappbares Report-Dokument mit ausführbarer Demo. Namen und Einzelheiten nur auf Anfrage unter Vertraulichkeit."
         klassen="mb-8"
       />
 
-      {/* Wie wir finden — die automatisierte Pipeline */}
+      {/* Wie wir finden, die automatisierte Pipeline */}
       <div className="mb-12">
-        <h3 className="font-display text-lg font-bold text-white mb-1">Wie wir finden: die automatisierte Pipeline</h3>
+        <h3 className="font-display text-lg font-bold text-white mb-1">So wird gefunden: die automatisierte Pipeline</h3>
         <p className="text-sm text-white/50 mb-5">
-          Dieselbe Recon-Pipeline, die diese Befunde aufgespürt hat — vom Scope bis zum priorisierten Kandidaten,
+          Dieselbe Recon-Pipeline, die diese Befunde aufgespürt hat, vom Scope bis zum priorisierten Kandidaten,
           jeder Schritt reproduzierbar.
         </p>
         <PipelineKette />
@@ -179,7 +179,7 @@ export default function ReferenzenView() {
       {/* Weitere bestätigte Befunde */}
       <div className="mt-12">
         <h3 className="font-display text-lg font-bold text-white mb-1">Weitere bestätigte Befunde</h3>
-        <p className="text-sm text-white/50 mb-5">Auszug, anonymisiert — jeweils mit Demo zum Ausführen.</p>
+        <p className="text-sm text-white/50 mb-5">Auszug, anonymisiert, jeweils mit Demo zum Ausführen.</p>
         <div className="space-y-4">
           {WEITERE_BEFUNDE.map((b) => (
             <KurzBefundKarte key={b.id} b={b} />
@@ -192,11 +192,11 @@ export default function ReferenzenView() {
         <h3 className="font-display text-lg font-bold text-white mb-1">So sieht ein Ergebnis aus</h3>
         <p className="text-sm text-white/50 mb-5">
           Ein Sicherheits-Check endet mit einer klaren Ampel und nachvollziehbaren Befunden, nicht mit einer
-          Scanner-Liste. Das folgende Beispiel zeigt die Form —{" "}
+          Scanner-Liste. Das folgende Beispiel zeigt die Form -{" "}
           <span className="text-white/70">die Daten darin sind erfunden.</span>
         </p>
 
-        <InfoKarte lichtfarbe="79, 124, 251">
+        <InfoKarte lichtfarbe="201, 139, 60">
           <div className="p-6 md:p-7">
             <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/[0.07] pb-4 mb-4">
               <div>
@@ -232,7 +232,7 @@ export default function ReferenzenView() {
         <div className="flex-1 min-w-[12rem]">
           <h3 className="font-display text-base font-bold text-white">Write-up und Nachweis auf Anfrage</h3>
           <p className="text-sm text-white/60 mt-1">
-            Zu jedem Befund gibt es einen vollständigen, nachvollziehbaren Write-up — unter Vertraulichkeit,
+            Zu jedem Befund gibt es einen vollständigen, nachvollziehbaren Write-up, unter Vertraulichkeit,
             im Erstgespräch.
           </p>
         </div>

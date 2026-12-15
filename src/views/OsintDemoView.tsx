@@ -30,7 +30,7 @@ import { fasseErgebnisZusammen, extrahiereSchutz } from "../hilfsmittel/ergebnis
 import DatenflussHinweis from "../bausteine/osint/DatenflussHinweis";
 
 // ═══════════════════════════════════════════════════════
-// OSINT TOOLKIT – LIVE TERMINAL MIT ECHTEM BACKEND
+// OSINT TOOLKIT - LIVE TERMINAL MIT ECHTEM BACKEND
 // Echte Daten von der FastAPI auf dem VPS.
 // ═══════════════════════════════════════════════════════
 
@@ -56,13 +56,13 @@ const DEMO_MODULE: DemoModul[] = [
     beschreibung: "Liveness-Check für FastAPI, dnspython, httpx (mit SSRF-Guard), WhatsMyName-DB, Shodan InternetDB, RIPEstat und die CT/Archiv-Quellen (crt.sh/Wayback/CommonCrawl). Bestätigt, dass alle 8 Analyse-Werkzeuge live und produktiv sind.",
   },
   {
-    nummer: "2", name: "E-Mail Vollanalyse", farbe: "#7aa2ff",
+    nummer: "2", name: "E-Mail Vollanalyse", farbe: "#e0a65a",
     eingabeLabel: "E-Mail eingeben", beispielEingabe: "demo@example.com", eingabeTyp: "text",
     ziel: "Zeigt, ob eine E-Mail-Adresse in bekannten Datenlecks auftaucht und welche Profile & Spuren öffentlich daran hängen.",
     beschreibung: "Aggregiert MX / SPF / DMARC, HIBP, XposedOrNot, LeakCheck, Gravatar, Google-GAIA, GitHub-Discovery und PGP-Keyserver parallel. Liefert einen konsolidierten Risk-Score über alle Quellen.",
   },
   {
-    nummer: "12", name: "Soziale Präsenz", farbe: "#c084fc",
+    nummer: "12", name: "Soziale Präsenz", farbe: "#d6a373",
     eingabeLabel: "Username eingeben", beispielEingabe: "torvalds", eingabeTyp: "text",
     ziel: "Findet den kompletten digitalen Fußabdruck eines Benutzernamens (echte Profildaten auf offenen Plattformen + Existenz auf den großen Netzwerken und Hunderten weiteren Seiten).",
     beschreibung: "Offene Plattformen mit echten Daten (Bluesky, GitHub, GitLab, Reddit, Mastodon, Keybase, Hacker News, Dev.to, jeweils mit Anzeigename, Bio, Follower, Avatar, verknüpften Konten) + Breitenscan über WhatsMyName (Schnell ~12 / Vollscan 600+, Konfidenz pro Treffer). Große Netzwerke (X, LinkedIn, Facebook, Instagram, TikTok, YouTube) login-/anti-bot-geschützt: nur ToS-sauber, Existenz via öffentliche oEmbed-Endpunkte (YouTube/TikTok) bzw. Profil-Link + Google-/Bing-Dork. Kein Scraping.",
@@ -80,7 +80,7 @@ const DEMO_MODULE: DemoModul[] = [
     beschreibung: "Extrahiert EXIF-Metadaten und GPS-Koordinaten, berechnet pHash / aHash / dHash. Generiert 14 Suchlinks über 5 Kategorien: Mainstream (Google Lens / TinEye / Bing), Regional (Yandex / Baidu), Face (PimEyes / FaceCheck / Search4Faces), Art (SauceNAO / IQDB) und Celebrity (PicTriev).",
   },
   {
-    nummer: "5", name: "Domain & Shodan", farbe: "#8aa0c8",
+    nummer: "5", name: "Domain & Shodan", farbe: "#a39b8f",
     eingabeLabel: "Domain eingeben", beispielEingabe: "github.com", eingabeTyp: "text",
     ziel: "Bewertet, wie gut eine Domain abgesichert ist und welche Ports & Schwachstellen nach außen sichtbar sind.",
     beschreibung: "Parallel: DNS (A / AAAA / MX / NS / SPF / DMARC), WHOIS, ASN via Team Cymru, HTTP-Security-Header-Audit und Shodan InternetDB (offene Ports, bekannte CVEs, Tags). Liefert zwei Risk-Scores: HTTP-Sec und Network-Exposure.",
@@ -98,7 +98,7 @@ const DEMO_MODULE: DemoModul[] = [
     beschreibung: "Autoritative Routing- und Ownership-Daten via RIPEstat (RIPE NCC, keyless): announced Prefix, ASN(s), AS-Holder (Betreiber) und der Abuse-Kontakt der IP. Ergänzt Shodan (Ports/CVEs) um die Frage: WEM gehört diese IP und WIE wird sie geroutet?",
   },
   {
-    nummer: "11", name: "Censys Host-Intel", farbe: "#38bdf8",
+    nummer: "11", name: "Censys Host-Intel", farbe: "#c98b3c",
     eingabeLabel: "IP oder Domain", beispielEingabe: "8.8.8.8", eingabeTyp: "text",
     ziel: "Zeigt, welche Dienste ein Server nach außen offen hat, wo er steht und wem er gehört (die autoritative Host-Sicht, die Shodan ergänzt).",
     beschreibung: "Censys Platform: Services (Port/Protokoll/Transport), Standort (Stadt/Land/Koordinaten), Autonomous System, WHOIS-Organisation inkl. Abuse-Kontakt und Reverse-DNS. Akzeptiert IP oder Domain (wird aufgelöst).",
@@ -113,7 +113,7 @@ const DEMO_MODULE: DemoModul[] = [
 
 // ─── Premium-UI: Icons je Modul (schlanke Inline-SVGs, keine Dependency) ──
 // Strich als hell→azur-Verlauf (Def in der Section, einmal pro Seite) statt
-// flacher Einfarbigkeit — identisch zu den Bereichs-Icons im Hero.
+// flacher Einfarbigkeit, identisch zu den Bereichs-Icons im Hero.
 const ICO = {
   width: 20, height: 20, viewBox: "0 0 24 24", fill: "none",
   stroke: "url(#osint-icon-grad)", strokeWidth: 1.6,
@@ -135,7 +135,7 @@ const MODUL_ICON: Record<string, ReactNode> = {
 
 // 3-Schritt-Indikator (Auswahl → Eingabe → Ergebnis). EIN responsives Layout
 // für alle Größen: die vollen nummerierten Schritte + Labels bleiben immer
-// sichtbar — auf Mobile nur kompakter dimensioniert (kleinere Kreise/Labels,
+// sichtbar, auf Mobile nur kompakter dimensioniert (kleinere Kreise/Labels,
 // Verbinder schrumpfen via flex-1). Schritte selbst sind flex-shrink-0, werden
 // also nie abgeschnitten. Kein horizontaler Scroll, kein Cutoff.
 const FLOW_SCHRITTE = ["Auswahl", "Eingabe", "Ergebnis"] as const;
@@ -146,11 +146,11 @@ function FlowStepper({ phase }: { phase: "menue" | "eingabe" | "laden" | "ausgab
   return (
     <div className="flex items-center gap-1.5 sm:gap-3 w-full sm:w-auto min-w-0">
       {FLOW_SCHRITTE.map((s, i) => {
-        // Indigo (#6D7CFF) → Cyan (#33D6FF) → Teal (#19D3B4) — Premium-Designsystem.
+        // Indigo (#c98b3c) → Cyan (#ecc489) → Teal (#19D3B4), Premium-Designsystem.
         const zustand = i < aktiv ? "erledigt" : i === aktiv ? "aktiv" : "offen";
         const kreisStil =
           zustand === "aktiv"
-            ? { backgroundImage: "linear-gradient(135deg, #6D7CFF, #33D6FF)", boxShadow: "0 0 0 4px rgba(51,214,255,0.12), 0 6px 18px rgba(51,214,255,0.35)" }
+            ? { backgroundImage: "linear-gradient(135deg, #c98b3c, #ecc489)", boxShadow: "0 0 0 4px rgba(51,214,255,0.12), 0 6px 18px rgba(51,214,255,0.35)" }
             : zustand === "erledigt"
             ? { backgroundColor: "rgba(25,211,180,0.15)", border: "1px solid rgba(25,211,180,0.45)" }
             : { backgroundColor: "rgba(109,124,255,0.08)", border: "1px solid rgba(51,214,255,0.18)" };
@@ -219,7 +219,7 @@ const ERGEBNIS_HINWEIS: Record<string, string> = {
 };
 
 // ─── Terminal-Hilfsfunktionen ─────────────────────────────────────
-// Box: 36 Zeichen breit — passt auf Mobile ohne horizontalen Scroll.
+// Box: 36 Zeichen breit, passt auf Mobile ohne horizontalen Scroll.
 
 const R  = "+----------------------------------+";
 const K  = (t: string) => `|  ${t.substring(0, 32).padEnd(32)}|`;
@@ -604,7 +604,7 @@ function sozialePraesenzZuTerminal(s: SozialePraesenzErgebnis): string[] {
 }
 
 // ═══════════════════════════════════════════════════════════════════
-// SENIOR-ELITE RENDERER — konsolidiert (8 Module)
+// SENIOR-ELITE RENDERER, konsolidiert (8 Module)
 // ═══════════════════════════════════════════════════════════════════
 
 // ─── E-Mail VOLLANALYSE: merge Basis (DNS/MX/SPF) + Recon (GHunt) ──
@@ -671,7 +671,7 @@ function emailVollZuTerminal(e: EmailErgebnis, r: EmailReconErgebnis | null): st
     }
   }
 
-  // HIBP — nutze tiefere Recon-Variante falls verfügbar, sonst Basis-Variante
+  // HIBP, nutze tiefere Recon-Variante falls verfügbar, sonst Basis-Variante
   zeilen.push("", S("HIBP DATENLECKS"));
   if (r?.hibp?.geprueft && r.hibp.domain_betroffen) {
     zeilen.push(`  [!]  ${r.hibp.anzahl_breaches} Breach(es) fuer Domain`);
@@ -687,7 +687,7 @@ function emailVollZuTerminal(e: EmailErgebnis, r: EmailReconErgebnis | null): st
     zeilen.push("  HIBP nicht erreichbar");
   }
 
-  // XposedOrNot — Email-Level Breach (HIBP-Replacement)
+  // XposedOrNot, Email-Level Breach (HIBP-Replacement)
   if (r?.xposedornot?.geprueft) {
     zeilen.push("", S("XPOSEDORNOT BREACHES"));
     const n = r.xposedornot.anzahl_breaches ?? 0;
@@ -712,7 +712,7 @@ function emailVollZuTerminal(e: EmailErgebnis, r: EmailReconErgebnis | null): st
     }
   }
 
-  // LeakCheck — 3. Index-Quelle
+  // LeakCheck, 3. Index-Quelle
   if (r?.leakcheck?.geprueft) {
     zeilen.push("", S("LEAKCHECK"));
     const n = r.leakcheck.anzahl ?? 0;
@@ -727,7 +727,7 @@ function emailVollZuTerminal(e: EmailErgebnis, r: EmailReconErgebnis | null): st
     }
   }
 
-  // PGP Keyserver — Existenz-Check
+  // PGP Keyserver, Existenz-Check
   if (r?.pgp?.geprueft) {
     zeilen.push("", S("PGP KEYSERVER"));
     if (r.pgp.hat_pgp_key) {
@@ -771,7 +771,7 @@ function emailVollZuTerminal(e: EmailErgebnis, r: EmailReconErgebnis | null): st
     }
   }
 
-  // Risiko — nimm den höheren der beiden
+  // Risiko, nimm den höheren der beiden
   const rmBasis  = e.risiko?.punkte ?? 0;
   const rmRecon  = r?.risiko?.punkte ?? 0;
   if (e.risiko || r?.risiko) {
@@ -783,7 +783,7 @@ function emailVollZuTerminal(e: EmailErgebnis, r: EmailReconErgebnis | null): st
     for (const d of r?.risiko?.details ?? [])   zeilen.push(`  [!]  ${trunc(d, 26)}`);
   }
 
-  // EmailRep.io — Reputation + verknüpfte Profile
+  // EmailRep.io, Reputation + verknüpfte Profile
   if (r?.emailrep?.geprueft) {
     zeilen.push("", S("EMAILREP REPUTATION"));
     if (r.emailrep.reputation) zeilen.push(WW("Reputation", String(r.emailrep.reputation)));
@@ -1152,11 +1152,11 @@ function ipIntelZuTerminal(r: IpIntelErgebnis): string[] {
 
 // ─── Download-Utilities ──────────────────────────────────────────
 // Desktop: Standard Blob-Download via <a download>.
-// iOS: Ausschließlich Web Share API — kein Blob-Fallback.
+// iOS: Ausschließlich Web Share API, kein Blob-Fallback.
 //   Blob-Downloads auf iOS landen in der Safari-Downloadliste und erzeugen
 //   eine navigierbare Blob-URL. Das QuickLook-Preview re-navigiert diese URL →
 //   bei revoced/ungültiger URL springt Safari in die Browser-History (z.B. Indeed).
-//   Web Share API schickt die Datei direkt ins Ziel (Files, Mail, AirDrop) —
+//   Web Share API schickt die Datei direkt ins Ziel (Files, Mail, AirDrop) -
 //   keine Downloadliste, keine Blob-URL-History, kein QuickLook-Problem.
 
 const isIOS = (): boolean => /iPad|iPhone|iPod/.test(navigator.userAgent);
@@ -1176,19 +1176,19 @@ function blobDownload(blob: Blob, dateiname: string): void {
 function downloadDatei(dateiname: string, inhalt: string, mimeType: string): void {
   const blob = new Blob([inhalt], { type: mimeType });
 
-  // Web Share API — auf iOS der einzig sichere Pfad (kein Blob in Downloadliste)
+  // Web Share API, auf iOS der einzig sichere Pfad (kein Blob in Downloadliste)
   try {
     const file = new File([blob], dateiname, { type: mimeType });
     if (typeof navigator.canShare === "function" && navigator.canShare({ files: [file] })) {
       navigator.share({ files: [file], title: dateiname }).catch(() => {
-        // User hat Share Sheet abgebrochen oder Fehler — auf iOS kein Fallback
+        // User hat Share Sheet abgebrochen oder Fehler, auf iOS kein Fallback
         if (!isIOS()) blobDownload(blob, dateiname);
       });
       return;
     }
   } catch { /* Web Share nicht verfügbar */ }
 
-  // Desktop: Blob-Download — auf iOS nicht aufrufen (QuickLook-Problem)
+  // Desktop: Blob-Download, auf iOS nicht aufrufen (QuickLook-Problem)
   if (!isIOS()) blobDownload(blob, dateiname);
 }
 
@@ -1260,7 +1260,7 @@ export default function OsintDemoView() {
   }, []);
 
   useEffect(() => {
-    // Typing-Animation nur in der Raw-Ansicht — im Report wird sofort gerendert.
+    // Typing-Animation nur in der Raw-Ansicht, im Report wird sofort gerendert.
     if (phase !== "ausgabe" || ausgabeZeilen.length === 0 || zeigeReport) return;
     setZeilenIndex(0);
     setFertig(false);
@@ -1279,13 +1279,13 @@ export default function OsintDemoView() {
   }, [phase, ausgabeZeilen, zeigeReport]);
 
   useEffect(() => {
-    // Auto-Scroll nur während des Typings (Raw) — nicht im Report (Lesefluss).
+    // Auto-Scroll nur während des Typings (Raw), nicht im Report (Lesefluss).
     if (zeigeReport) return;
     if (terminalRef.current) terminalRef.current.scrollTop = terminalRef.current.scrollHeight;
   }, [zeilenIndex, zeigeReport]);
 
   useEffect(() => {
-    // Eingabe fokussieren OHNE den Browser zum Springen zu zwingen — das
+    // Eingabe fokussieren OHNE den Browser zum Springen zu zwingen, das
     // saubere Positionieren übernimmt der scrollIntoView-Effekt unten.
     if (phase === "eingabe" && eingabeRef.current) eingabeRef.current.focus({ preventScroll: true });
   }, [phase]);
@@ -1293,7 +1293,7 @@ export default function OsintDemoView() {
   useEffect(() => {
     // Bei jedem Phasenwechsel die Konsole an den oberen Rand holen, damit
     // Modulauswahl bzw. Eingabe nie „unter der Falte" beginnt (kein Hochscrollen
-    // mehr nötig). Beim allerersten Render bewusst nicht — sonst springt die
+    // mehr nötig). Beim allerersten Render bewusst nicht, sonst springt die
     // Seite beim Laden zur Konsole statt zur Überschrift.
     if (ersterRender.current) {
       ersterRender.current = false;
@@ -1498,7 +1498,7 @@ export default function OsintDemoView() {
     return "text-white/72";
   };
 
-  // Aktionsleiste (Downloads + Neustart) — geteilt zwischen Report- und Raw-Ansicht.
+  // Aktionsleiste (Downloads + Neustart), geteilt zwischen Report- und Raw-Ansicht.
   const aktionsLeiste = (
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }} className="mt-6 border-t border-white/[0.06] pt-4">
       <div className="flex flex-wrap items-center gap-2.5">
@@ -1533,13 +1533,13 @@ export default function OsintDemoView() {
 
   return (
     <section id="osint" className="py-16 px-6 max-w-5xl mx-auto">
-      {/* Verlaufs-Strich für die Modul-Icons (hell oben → azur unten) — wie im Hero */}
+      {/* Verlaufs-Strich für die Modul-Icons (hell oben → azur unten), wie im Hero */}
       <svg width="0" height="0" aria-hidden className="absolute pointer-events-none">
         <defs>
           <linearGradient id="osint-icon-grad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#dbe6ff" />
-            <stop offset="55%" stopColor="#9bbcff" />
-            <stop offset="100%" stopColor="#5c87f7" />
+            <stop offset="0%" stopColor="#f3e2c8" />
+            <stop offset="55%" stopColor="#e6b878" />
+            <stop offset="100%" stopColor="#c98b3c" />
           </linearGradient>
         </defs>
       </svg>
@@ -1579,13 +1579,13 @@ export default function OsintDemoView() {
           </div>
         </div>
 
-        {/* Konsolen-Körper — fließt natürlich in der Seite (kein verschachtelter
+        {/* Konsolen-Körper, fließt natürlich in der Seite (kein verschachtelter
             Scroll), damit die Modulauswahl nicht „unter der Falte" klemmt. */}
         <div ref={terminalRef}
           className="relative p-5 md:p-7 min-h-[420px] overflow-x-hidden">
           <AnimatePresence mode="wait">
 
-            {/* Menü — Modul-Auswahl als Premium-Karten */}
+            {/* Menü, Modul-Auswahl als Premium-Karten */}
             {phase === "menue" && (
               <motion.div key="menue" variants={PHASEN_WECHSEL} initial="versteckt" animate="sichtbar" exit="verlassen">
                 <p className="text-[13px] text-white/55 mb-5">
@@ -1609,18 +1609,18 @@ export default function OsintDemoView() {
                       >
                         <span aria-hidden className="sheen" />
                         <div className="flex items-start gap-3.5">
-                          {/* Icon-Plättchen — Azur-Glas mit Tiefe (wie Hero) */}
+                          {/* Icon-Plättchen, Azur-Glas mit Tiefe (wie Hero) */}
                           <span
                             className="relative grid place-items-center w-10 h-10 rounded-xl2 flex-shrink-0 border border-akzent-500/25 group-hover:border-akzent-500/45 transition-all duration-300 group-hover:scale-105"
                             style={{
-                              background: "linear-gradient(140deg, rgba(79,124,251,0.18), rgba(79,124,251,0.03))",
-                              boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12), 0 6px 16px rgba(79,124,251,0.10)",
+                              background: "linear-gradient(140deg, rgba(201, 139, 60,0.18), rgba(201, 139, 60,0.03))",
+                              boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12), 0 6px 16px rgba(201, 139, 60,0.10)",
                             }}
                           >
                             <span aria-hidden className="absolute inset-0 rounded-xl2 opacity-50 group-hover:opacity-100 transition-opacity duration-500"
-                              style={{ background: "radial-gradient(circle at 50% 42%, rgba(122,162,255,0.40), transparent 70%)" }} />
+                              style={{ background: "radial-gradient(circle at 50% 42%, rgba(224, 166, 90,0.40), transparent 70%)" }} />
                             <span aria-hidden className="icon-ring opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                            <span className="relative drop-shadow-[0_1px_3px_rgba(79,124,251,0.35)]">{MODUL_ICON[modul.nummer] ?? null}</span>
+                            <span className="relative drop-shadow-[0_1px_3px_rgba(201, 139, 60,0.35)]">{MODUL_ICON[modul.nummer] ?? null}</span>
                           </span>
                           <div className="min-w-0 flex-1">
                             <div className="flex items-center gap-2 flex-wrap">
@@ -1644,7 +1644,7 @@ export default function OsintDemoView() {
                   })}
                 </div>
 
-                {/* Projekt unterstützen — dezent */}
+                {/* Projekt unterstützen, dezent */}
                 <div className="mt-7 pt-5 border-t border-white/[0.06] flex items-center justify-between gap-3 flex-wrap">
                   <span className="text-[12px] text-white/45">Frei nutzbar · keine Anmeldung · keine Speicherung</span>
                   <Knopf
@@ -1671,7 +1671,7 @@ export default function OsintDemoView() {
                 <div className="flex items-center gap-3 mb-4">
                   <span className="relative grid place-items-center w-10 h-10 rounded-xl2 flex-shrink-0 border border-akzent-500/25"
                     style={{
-                      background: "linear-gradient(140deg, rgba(79,124,251,0.18), rgba(79,124,251,0.03))",
+                      background: "linear-gradient(140deg, rgba(201, 139, 60,0.18), rgba(201, 139, 60,0.03))",
                       boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)",
                     }}>
                     {MODUL_ICON[aktivesModul.nummer] ?? null}
@@ -1716,7 +1716,7 @@ export default function OsintDemoView() {
                   </div>
                 )}
 
-                {/* Module ohne Texteingabe (z. B. Status) — direkter Start */}
+                {/* Module ohne Texteingabe (z. B. Status), direkter Start */}
                 {aktivesModul.eingabeTyp !== "text" && (
                   <Knopf variante="aktion" onClick={eingabeAbsenden}>Jetzt prüfen →</Knopf>
                 )}
@@ -1757,7 +1757,7 @@ export default function OsintDemoView() {
 
                 <DatenflussHinweis nummer={aktivesModul.nummer} />
 
-                {/* Imgur-Anleitung — nur bei Modul 6 */}
+                {/* Imgur-Anleitung, nur bei Modul 6 */}
                 {aktivesModul?.nummer === "6" && (
                   <div className="mt-5 border-t border-white/[0.06] pt-4 text-[11px] font-mono leading-relaxed">
                     <div className="text-akzent-400/65 mb-2.5">[?] Bild-URL erforderlich - Anleitung</div>
@@ -1831,7 +1831,7 @@ export default function OsintDemoView() {
             {/* Ausgabe */}
             {phase === "ausgabe" && (
               <motion.div key="ausgabe" variants={PHASEN_WECHSEL} initial="versteckt" animate="sichtbar" exit="verlassen">
-                {/* Zurück zur Modul-Auswahl — immer verfügbar */}
+                {/* Zurück zur Modul-Auswahl, immer verfügbar */}
                 <button onClick={zurueckSetzen}
                   className="inline-flex items-center gap-1.5 text-[12px] text-white/55 hover:text-white/80 transition-colors mb-4">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M15 6l-6 6 6 6" /></svg>
@@ -1845,7 +1845,7 @@ export default function OsintDemoView() {
                 {/* Status-Modul: hochwertige Live-Status-Karte */}
                 {aktivesModul?.nummer === "1" && <StatusKarte daten={rohdaten as GesundheitErgebnis | null} />}
 
-                {/* Defensiver Mehrwert: „Was kann ich dagegen tun?" — NUR wenn ein
+                {/* Defensiver Mehrwert: „Was kann ich dagegen tun?", NUR wenn ein
                     echtes Sicherheitsproblem vorliegt (Schwere kritisch/auffällig),
                     als EINE ausklappbare Card (IT-Forensik-Rolle). */}
                 {(() => {
@@ -1931,7 +1931,7 @@ export default function OsintDemoView() {
         </div>
       </div>
 
-      {/* Maltego-Style Graph — nur bei Modul 8 (Orchestrator) mit Graph-Daten */}
+      {/* Maltego-Style Graph, nur bei Modul 8 (Orchestrator) mit Graph-Daten */}
       {(fertig || zeigeReport) && aktivesModul?.nummer === "8" && rohdaten && (rohdaten as OrchestratorErgebnis).graph && (
         <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4 }} className="mt-6">
           <div className="flex items-center gap-2.5 px-5 py-3 rounded-t-2xl2 border border-white/[0.08] border-b-0 bg-white/[0.03] backdrop-blur-xl">

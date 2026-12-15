@@ -1,7 +1,7 @@
 // ═══════════════════════════════════════════════════════════════════
 // BAUSTEIN: AusklappKarte
 // Gemeinsames Gerüst für alle aufklappbaren Karten (Projekte, Über-mich,
-// Labor) — eine Quelle, kein Drift. Die ganze Karte ist klickbar, oben
+// Labor), eine Quelle, kein Drift. Die ganze Karte ist klickbar, oben
 // rechts dreht ein „+" zu „×", und der Detail-Bereich öffnet mit einer
 // Trennlinie. Der wechselnde Inhalt kommt über `kopf` (eingeklappt) und
 // `detail` (ausgeklappt) herein.
@@ -13,7 +13,7 @@ import { InfoKarte } from "./InfoKarte";
 import { AufklappIndikator } from "./AufklappIndikator";
 
 interface AusklappKarteProps {
-  /** RGB ohne Klammern, z.B. "79, 124, 251" — für Licht-/Hover-Effekt. */
+  /** RGB ohne Klammern, z.B. "201, 139, 60", für Licht-/Hover-Effekt. */
   lichtfarbe: string;
   /** CSS-Farbe (Hex oder rgb()) für linken Akzentrand + „+"-Toggle. */
   akzentFarbe: string;

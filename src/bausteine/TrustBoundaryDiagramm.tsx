@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { useBewegungErlaubt } from "../bewegung/hooks/useBewegungErlaubt";
 
 // ═══════════════════════════════════════════════════════════════════
-// BAUSTEIN: TrustBoundaryDiagramm — Cross-Environment-Schlüssel-Verwechslung.
+// BAUSTEIN: TrustBoundaryDiagramm, Cross-Environment-Schlüssel-Verwechslung.
 // Zwei Umgebungen mit IDENTISCHEM Signatur-Schlüssel. Ein in der Sandbox
 // geforgtes JWT wandert über die (gebrochene) Vertrauensgrenze und wird in
 // Produktion als echt akzeptiert. De-identifiziert, reduced-motion-fest.
@@ -22,8 +22,8 @@ function Fingerprint({ hex }: { hex: string }) {
 
 function Jwt({ dim }: { dim?: boolean }) {
   const seg = [
-    { t: "header", c: "#7aa2ff" },
-    { t: "payload", c: "#a5b4fc" },
+    { t: "header", c: "#e0a65a" },
+    { t: "payload", c: "#ecc489" },
     { t: "signature", c: "#f1646c" },
   ];
   return (
@@ -68,14 +68,14 @@ export function TrustBoundaryDiagramm() {
   const erlaubt = useBewegungErlaubt();
   return (
     <div className="overflow-hidden rounded-3xl2 border border-white/[0.08] p-5 md:p-6"
-      style={{ background: "radial-gradient(120% 90% at 50% 0%, rgba(79,124,251,0.07), transparent 60%), #0a0d14" }}>
+      style={{ background: "radial-gradient(120% 90% at 50% 0%, rgba(201, 139, 60,0.07), transparent 60%), #0a0d14" }}>
       {/* feines Raster */}
       <div className="relative">
         <div className="pointer-events-none absolute inset-0 opacity-[0.5]"
           style={{ backgroundImage: "linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px)", backgroundSize: "28px 28px", maskImage: "radial-gradient(ellipse 80% 70% at 50% 40%,#000 40%,transparent 80%)" }} />
 
         <div className="relative flex flex-col items-stretch gap-4 md:flex-row md:items-center">
-          <Umgebung rolle="Umgebung 1 · offen registrierbar" name="Sandbox / Test" hex="#a9c4ff" farbeRgb="169, 196, 255" badge="Token geforgt" />
+          <Umgebung rolle="Umgebung 1 · offen registrierbar" name="Sandbox / Test" hex="#ecc489" farbeRgb="169, 196, 255" badge="Token geforgt" />
 
           {/* Vertrauensgrenze + Schlüssel-Node */}
           <div className="relative flex min-h-[7rem] items-center justify-center md:w-40" aria-hidden>
@@ -104,7 +104,7 @@ export function TrustBoundaryDiagramm() {
             )}
           </div>
 
-          <Umgebung rolle="Umgebung 2 · echte Kundendaten" name="Produktion" hex="#7aa2ff" farbeRgb="122, 162, 255" badge="✓ akzeptiert" />
+          <Umgebung rolle="Umgebung 2 · echte Kundendaten" name="Produktion" hex="#e0a65a" farbeRgb="224, 166, 90" badge="✓ akzeptiert" />
         </div>
       </div>
 
@@ -113,7 +113,7 @@ export function TrustBoundaryDiagramm() {
         <p className="text-[13px] leading-relaxed text-white/70">
           Beide Umgebungen signieren mit <span className="text-white">demselben Schlüssel</span>. Ein in der
           offen registrierbaren Sandbox geforgtes Admin-Token trägt eine Signatur, die auch Produktion als echt
-          akzeptiert — die Trennung von Test und Produktion ist kryptografisch aufgehoben.
+          akzeptiert, die Trennung von Test und Produktion ist kryptografisch aufgehoben.
         </p>
       </div>
     </div>

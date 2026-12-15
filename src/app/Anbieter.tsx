@@ -14,7 +14,7 @@ interface AnbieterProps {
 }
 
 export function Anbieter({ children }: AnbieterProps) {
-  // reducedMotion="user": Framer respektiert global das OS-Setting — bei
+  // reducedMotion="user": Framer respektiert global das OS-Setting, bei
   // aktivierter Bewegungsreduktion entfallen Transform-/Opacity-Animationen
   // seitenweit (ergänzt die CSS-Guards für Sweep/Ticker/Matrix).
   return (
