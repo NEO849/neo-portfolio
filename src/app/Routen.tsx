@@ -28,6 +28,7 @@ const VoiceDemoSeite  = lazyMitNeuversuch(() => import("../seiten/VoiceDemoSeite
 const ReferenzenSeite = lazyMitNeuversuch(() => import("../seiten/ReferenzenSeite"));
 const ImpressumSeite  = lazyMitNeuversuch(() => import("../seiten/ImpressumSeite"));
 const DatenschutzSeite = lazyMitNeuversuch(() => import("../seiten/DatenschutzSeite"));
+const AGBSeite        = lazyMitNeuversuch(() => import("../seiten/AGBSeite"));
 
 // Fallback während eine Seite geladen wird
 function SeitenLadeindikator() {
@@ -126,6 +127,7 @@ export function Routen() {
           <Route path="/security-programm" element={<SecurityProgrammSeite />} />
           <Route path="/impressum"     element={<ImpressumSeite />} />
           <Route path="/datenschutz"   element={<DatenschutzSeite />} />
+          <Route path="/agb"           element={<AGBSeite />} />
           <Route path="*"              element={<NichtGefundenSeite />} />
         </Routes>
       </Suspense>
