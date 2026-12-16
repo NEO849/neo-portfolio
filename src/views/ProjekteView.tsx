@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { motion, useReducedMotion } from "framer-motion";
+import { useMemo, useState } from "react";
+import { motion } from "framer-motion";
 import { PROJEKTE } from "../models/daten";
 import type { ProjektModel } from "../models/typen";
 import { AbschnittsTitel } from "../bausteine/AbschnittsTitel";
@@ -8,6 +8,8 @@ import { AusklappKarte } from "../bausteine/AusklappKarte";
 import { Knopf } from "../bausteine/Knopf";
 import { GlassTabs, type GlassTab } from "../bausteine/GlassTabs";
 import { BilderLightbox } from "../bausteine/BilderLightbox";
+import { PeekKarussell } from "../bausteine/PeekKarussell";
+import { projektMedienEintraege } from "../models/projektMedien";
 import { KATEGORIE_KONFIGURATION, kategorieKonfig } from "../models/kategorieKonfiguration";
 
 // ─── Kategorie-Konfiguration ──────────────────────────────────────
@@ -21,103 +23,45 @@ const FILTER_TABS: GlassTab[] = [
   { id: "tooling",     label: "Tooling" },
 ];
 
-// ─── Projekt-Medien (Video links, Bilder rechts) ─────────────────
-// Zeigt, falls vorhanden, einen stummen Demo-Loop prominent links und die
-// Bilder rechts daneben (ab lg). Ohne Video: grössere Bild-Galerie.
-// Bilder werden per object-contain vollständig gezeigt (kein Fehl-Crop),
-// Klick öffnet die bestehende Lightbox.
+// ─── Projekt-Medien (Peek-Karussell: Video + Bilder) ─────────────
+// Zeigt die Medien eines Projekts als horizontales Peek-Karussell: das
+// mittige Medium prominent, die Nachbarn angeschnitten + weich geblurrt
+// (App-Store-Stil). Video (falls vorhanden) ist das erste Medium und
+// spielt stumm im Loop, sobald es mittig ist. Ein Tap aufs mittige Medium
+// öffnet die Vollbild-Lightbox (`pausiert` hält dann das Inline-Video an).
 
 function ProjektMedien({
   projekt,
   akzent,
-  onBildKlick,
+  onOeffnen,
+  pausiert,
 }: {
   projekt: ProjektModel;
   akzent: string;
-  onBildKlick: (index: number) => void;
+  onOeffnen: (index: number) => void;
+  pausiert: boolean;
 }) {
-  const reduce = useReducedMotion();
-  const bilder = projekt.bilder ?? [];
-  const video = projekt.video;
-  if (!video && bilder.length === 0) return null;
-
-  const galerie = (
-    <ul className={video ? "grid grid-cols-2 gap-2.5" : "grid grid-cols-2 sm:grid-cols-3 gap-2.5"}>
-      {bilder.map((bild, i) => (
-        <li key={bild.quelle}>
-          <button
-            type="button"
-            onClick={() => onBildKlick(i)}
-            aria-label={`Bild gross anzeigen: ${bild.titel}`}
-            className="group relative block w-full aspect-[4/3] overflow-hidden rounded-xl2 border border-white/10 bg-black/40 outline-none transition-colors focus-visible:ring-2 focus-visible:ring-akzent-400/70 hover:border-white/25"
-          >
-            <img
-              src={bild.quelle}
-              alt={bild.titel}
-              loading="lazy"
-              decoding="async"
-              className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.03]"
-            />
-            <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-2 py-1 text-[10px] text-white/85 truncate">
-              {bild.titel}
-            </span>
-          </button>
-        </li>
-      ))}
-    </ul>
-  );
-
-  if (!video) {
-    return (
-      <div>
-        <p className="font-mono text-[11px] tracking-widest mb-2.5" style={{ color: `${akzent}99` }}>
-          BILDER
-        </p>
-        {galerie}
-      </div>
-    );
-  }
+  const medien = useMemo(() => projektMedienEintraege(projekt, akzent), [projekt, akzent]);
+  if (medien.length === 0) return null;
 
   return (
     <div>
-      <p className="font-mono text-[11px] tracking-widest mb-2.5" style={{ color: `${akzent}99` }}>
-        VIDEO &amp; BILDER
+      <p className="font-mono text-[11px] tracking-widest mb-1.5" style={{ color: `${akzent}99` }}>
+        {projekt.video ? "VIDEO & BILDER" : "BILDER"}
       </p>
-      <div className="grid gap-3 lg:grid-cols-[1.5fr_1fr] lg:items-start">
-        <figure className="m-0 min-w-0">
-          <div
-            className="overflow-hidden rounded-xl2 border border-white/10 bg-black"
-            style={{ boxShadow: `0 0 0 1px ${akzent}22, 0 8px 30px -12px ${akzent}55` }}
-          >
-            <video
-              className="block w-full aspect-video object-cover"
-              src={video.quelle}
-              poster={video.poster}
-              muted
-              loop
-              playsInline
-              autoPlay={!reduce}
-              controls={!!reduce}
-              preload="metadata"
-              aria-label={video.titel}
-            />
-          </div>
-          {(video.titel || video.text) && (
-            <figcaption className="mt-1.5 text-[11px] text-white/55 leading-snug">
-              <span className="text-white/75">{video.titel}</span>
-              {video.text ? ` — ${video.text}` : ""}
-            </figcaption>
-          )}
-        </figure>
-        {bilder.length > 0 && galerie}
-      </div>
+      <PeekKarussell
+        eintraege={medien}
+        ariaLabel={`Medien von ${projekt.titel}`}
+        onOeffnen={onOeffnen}
+        pausiert={pausiert}
+      />
     </div>
   );
 }
 
 // ─── Projekt-Karte ────────────────────────────────────────────────
 
-function ProjektKarte({ projekt, onBildKlick }: { projekt: ProjektModel; onBildKlick: (index: number) => void }) {
+function ProjektKarte({ projekt, onOeffnen, pausiert }: { projekt: ProjektModel; onOeffnen: (index: number) => void; pausiert: boolean }) {
   const [offen, setOffen] = useState(false);
   const cfg = kategorieKonfig(projekt.kategorie);
 
@@ -187,8 +131,8 @@ function ProjektKarte({ projekt, onBildKlick }: { projekt: ProjektModel; onBildK
             </ul>
           </div>
 
-          {/* Medien: Video (falls vorhanden) links, Bilder rechts daneben */}
-          <ProjektMedien projekt={projekt} akzent={cfg.akzentFarbe} onBildKlick={onBildKlick} />
+          {/* Medien: Peek-Karussell (Video + Bilder), Tap öffnet Vollbild */}
+          <ProjektMedien projekt={projekt} akzent={cfg.akzentFarbe} onOeffnen={onOeffnen} pausiert={pausiert} />
 
           {(projekt.linkGithub || projekt.linkLive || projekt.linkDemo) && (
             <div className="flex flex-wrap gap-2 pt-1">
@@ -304,7 +248,8 @@ export default function ProjekteView() {
           >
             <ProjektKarte
               projekt={projekt}
-              onBildKlick={(i) => setLightbox({ projekt, index: i })}
+              onOeffnen={(i) => setLightbox({ projekt, index: i })}
+              pausiert={lightbox?.projekt === projekt}
             />
           </motion.div>
         ))}

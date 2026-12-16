@@ -19,17 +19,18 @@ export const NAVIGATION: NavigationModel[] = [
 export const PROJEKTE: ProjektModel[] = [
   {
     titel: "PRIFRAME - On-Device Video- & Bild-Anonymisierung",
-    bilder: [
-      { quelle: "/projekte/priframe/live.webp", titel: "Live im Browser", text: "PRIFRAME läuft komplett im Browser, auf dem eigenen Gerät. Nichts wird hochgeladen." },
-      { quelle: "/projekte/priframe/detect.webp", titel: "Erkennung on-device", text: "Ein KI-Modell erkennt Gesicht und Pose direkt im Browser, mit Live-Telemetrie." },
-      { quelle: "/projekte/priframe/redact.webp", titel: "Unkenntlich gemacht", text: "Der erkannte Kopf wird durch einen massiven schwarzen Kreis ersetzt, nicht rückrechenbar." },
-    ],
     video: {
-      quelle: "/projekte/priframe/anim-redact.mp4",
-      poster: "/projekte/priframe/anim-redact-poster.webp",
-      titel: "Erkennen, dann schwärzen",
-      text: "Selbst erstellte Animation: live im Browser erkannt, der Kopf wandert hinter einen massiven, nicht rückrechenbaren schwarzen Kreis.",
+      quelle: "/projekte/priframe/film.mp4",
+      poster: "/projekte/priframe/film-poster.webp",
+      titel: "PRIFRAME in Bewegung",
+      text: "Erkennen und Schwärzen live im Browser, on-device, nichts wird hochgeladen.",
     },
+    bilder: [
+      { quelle: "/projekte/priframe/app-1.webp", titel: "Jedes Gesicht ist ein Datensatz", text: "Ein Gesicht wird on-device erkannt und markiert, direkt im Browser." },
+      { quelle: "/projekte/priframe/app-2.webp", titel: "Auch in Bewegung", text: "Die Erkennung verfolgt den Kopf über die Frames hinweg, nicht nur im Standbild." },
+      { quelle: "/projekte/priframe/app-3.webp", titel: "512 Zahlen, lokal", text: "Das Gesicht wird lokal zu 512 Zahlen verarbeitet, die Aufnahme verlässt das Gerät nie." },
+      { quelle: "/projekte/priframe/foto.webp", titel: "Was weg ist, ist weg", text: "Deckende Schwärzung (Information = 0) statt weicher, rückrechenbarer Unschärfe." },
+    ],
     kurzbeschreibung: "Gesichter und Personen in Videos und Bildern unkenntlich machen, vollständig im Browser, auf dem eigenen Gerät. Kein Upload, nichts verlässt den Rechner.",
     langbeschreibung: "PRIFRAME erkennt Gesichter und Personen über ein im Browser laufendes KI-Modell (on-device, WebGPU/WASM) und anonymisiert sie frame-genau. Weil die Verarbeitung lokal passiert, verlassen die Aufnahmen nie das Gerät, das macht es datenschutzfreundlich und für sensibles Material geeignet.",
     mehrwert: "Sensible Aufnahmen DSGVO-freundlich anonymisieren, ohne sie je hochzuladen, Datenschutz by design.",
@@ -47,7 +48,16 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "myHOME - Öffentlicher Wohnungs-Aggregator (ihome.haus)",
+    video: {
+      quelle: "/projekte/myhome/film.mp4",
+      poster: "/projekte/myhome/film-poster.webp",
+      titel: "ihome.haus in Bewegung",
+      text: "Die 3D-Karte und die Live-Suche in Bewegung, Treffer aus vielen Quellen auf einen Blick.",
+    },
     bilder: [
+      { quelle: "/projekte/myhome/app-1.webp", titel: "Alle Treffer an einem Ort", text: "Der Feed bündelt Wohnungen aus über zwölf Quellen, provisionsfreie sind markiert." },
+      { quelle: "/projekte/myhome/app-2.webp", titel: "3D-Karte Nürnberg", text: "Alle Treffer als Pins auf der Karte, mit Direktlink zur Original-Quelle." },
+      { quelle: "/projekte/myhome/app-3.webp", titel: "Genau filtern", text: "Zimmer, Warmmiete, Umkreis und Ausstattung, auch stadtübergreifend." },
       { quelle: "/projekte/myhome/home.webp", titel: "Karte & Treffer", text: "Wohnungen aus vielen Quellen auf einer Karte, dedupliziert und mit Direktlink zur Quelle." },
     ],
     kurzbeschreibung: "Eine öffentliche Wohnungssuche für Nürnberg, die Angebote aus vielen Quellen bündelt, Dubletten entfernt und auf einer Karte zeigt, mit Konto, Merkliste und Suchaufträgen.",
@@ -137,7 +147,9 @@ export const PROJEKTE: ProjektModel[] = [
   {
     titel: "CLODE - Echtzeit-Sprach-Hub",
     bilder: [
-      { quelle: "/projekte/clode/app.webp", titel: "Hört zu", text: "Der Sprach-Hub lauscht und zeigt live, was gerade passiert: Transkription, Einordnung und Quelle." },
+      { quelle: "/projekte/clode/app-1.webp", titel: "Hört zu", text: "Der Sprach-Hub lauscht und zeigt live die Telemetrie: Spracherkennung, Verarbeitung und Quelle." },
+      { quelle: "/projekte/clode/app-2.webp", titel: "Raum und Dateien", text: "Sicherer, nur lesender Zugriff auf die eigenen Dateien, als Baum sichtbar." },
+      { quelle: "/projekte/clode/app-3.webp", titel: "Kanäle und Modi", text: "Sprach-Kanäle und Modi (Update, Briefing) direkt umschaltbar." },
     ],
     kurzbeschreibung: "Ein selbst gebauter Sprach-Assistent mit Echtzeit-Streaming: einsprechen, Antwort hören, mit sicherem lesendem Datei-Zugriff und strukturierten Code-Erklärungen.",
     langbeschreibung: "CLODE ist ein Echtzeit-Sprach-Hub: Spracheingabe wird gestreamt transkribiert, beantwortet und als Sprache ausgegeben, mit Prompt-Caching und Abo-Fallback. Dazu ein sicherer, nur lesender Datei-Zugriff, strukturierte Code-Erklärungen und Chat-Historie. Läuft im eigenen Tailscale-Netz.",

@@ -19,6 +19,7 @@ import { useCallback, useEffect, useMemo, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import type { ProjektModel } from "../models/typen";
 import { kategorieKonfig } from "../models/kategorieKonfiguration";
+import { projektMedienEintraege } from "../models/projektMedien";
 import { PeekKarussell, type PeekEintrag } from "./PeekKarussell";
 import { SchliessenKnopf } from "./SchliessenKnopf";
 
@@ -35,7 +36,7 @@ const FOKUSSIERBAR =
   'a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
 export function BilderLightbox({ projekt, startIndex = 0, onSchliessen }: BilderLightboxProps) {
-  const offen = !!projekt && (projekt.bilder?.length ?? 0) > 0;
+  const offen = !!projekt && (!!projekt.video || (projekt.bilder?.length ?? 0) > 0);
   const panelRef = useRef<HTMLDivElement>(null);
   // Element, das vor dem Öffnen fokussiert war, bekommt den Fokus zurück.
   const ausloeserRef = useRef<HTMLElement | null>(null);
@@ -99,20 +100,17 @@ export function BilderLightbox({ projekt, startIndex = 0, onSchliessen }: Bilder
 
   const konfig = projekt ? kategorieKonfig(projekt.kategorie) : null;
 
-  // Foto-Einträge: jedes Bild des Projekts mit dem Kategorie-Akzent.
+  // Medien-Einträge: exakt dieselbe Liste wie das Inline-Karussell (Video
+  // zuerst, dann Bilder) → der Start-Index aus der Karte trifft dasselbe
+  // Medium, ohne Versatz.
   const fotoEintraege = useMemo<PeekEintrag[]>(() => {
-    if (!projekt?.bilder || !konfig) return [];
-    return projekt.bilder.map((bild) => ({
-      quelle: bild.quelle,
-      titel: bild.titel,
-      untertitel: bild.text,
-      akzentFarbe: konfig.akzentFarbe,
-    }));
+    if (!projekt || !konfig) return [];
+    return projektMedienEintraege(projekt, konfig.akzentFarbe);
   }, [projekt, konfig]);
 
   return (
     <AnimatePresence>
-      {offen && projekt && projekt.bilder && konfig && (
+      {offen && projekt && konfig && fotoEintraege.length > 0 && (
         <>
           {/* Backdrop */}
           <motion.div

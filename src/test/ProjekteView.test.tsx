@@ -30,10 +30,23 @@ describe("ProjekteView — Detail", () => {
     expect(screen.getAllByText("WAS ES BRINGT")).toHaveLength(PROJEKTE.length);
   });
 
-  it("zeigt je Projektbild einen Vorschau-Button, der die grosse Ansicht öffnet", () => {
+  it("zeigt je Projekt mit Medien ein Karussell und öffnet die Vollbild-Ansicht", () => {
     renderProjekteAufgeklappt();
-    const erwartet = PROJEKTE.reduce((n, p) => n + (p.bilder?.length ?? 0), 0);
-    const buttons = screen.queryAllByRole("button", { name: /Bild gross anzeigen:/ });
-    expect(buttons).toHaveLength(erwartet);
+
+    // Ein Karussell je Projekt, das Medien hat (Video und/oder Bilder).
+    const mitMedien = PROJEKTE.filter(
+      (p) => !!p.video || (p.bilder?.length ?? 0) > 0,
+    ).length;
+    const karussells = screen.getAllByRole("region", { name: /^Medien von / });
+    expect(karussells).toHaveLength(mitMedien);
+
+    // In jsdom feuert der IntersectionObserver nicht → je Karussell bleibt
+    // das erste Medium mittig/aktiv und trägt das „Öffnen:"-Label.
+    const oeffnen = screen.getAllByRole("button", { name: /^Öffnen:/ });
+    expect(oeffnen).toHaveLength(mitMedien);
+
+    // Tap aufs mittige Medium öffnet die Vollbild-Lightbox (role=dialog).
+    fireEvent.click(oeffnen[0]);
+    expect(screen.getByRole("dialog")).toBeInTheDocument();
   });
 });

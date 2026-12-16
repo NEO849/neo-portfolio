@@ -60,6 +60,11 @@ export interface PeekEintrag {
   readonly untertitel?: string;
   /** Hex-Akzentfarbe (für Glow, aktiven Dot). */
   readonly akzentFarbe: string;
+  /**
+   * Optional: Ist dieser Eintrag ein Video, spielt es stumm im Loop, sobald
+   * es mittig (aktiv) ist. `quelle` dient dann als Poster/Blur-Hintergrund.
+   */
+  readonly videoQuelle?: string;
 }
 
 interface PeekKarussellProps {
@@ -81,6 +86,12 @@ interface PeekKarussellProps {
    * die erklärende Detailview führt. Default = Caption unten (Foto-Ebene).
    */
   readonly titelOben?: boolean;
+  /**
+   * Wenn true, pausieren Video-Einträge, auch wenn sie mittig sind (z.B.
+   * während ein Vollbild-Overlay dasselbe Projekt zeigt, damit nicht zwei
+   * Videos gleichzeitig laufen).
+   */
+  readonly pausiert?: boolean;
 }
 
 // ─── Stagger-Stufen (Yormas-Rezept, in Akzentfarbe getönt) ──────────
@@ -127,6 +138,7 @@ export function PeekKarussell({
   onOeffnen,
   ariaLabel,
   titelOben = false,
+  pausiert = false,
 }: PeekKarussellProps) {
   const reduziert = useReducedMotion() ?? false;
   const anzahl = eintraege.length;
@@ -416,16 +428,28 @@ export function PeekKarussell({
                                  blur-2xl saturate-[1.15] opacity-60"
                     />
                     <div className="absolute inset-0 bg-grund-950/40" aria-hidden="true" />
-                    {/* Scharfes Screenshot-Bild contained/zentriert darüber. */}
-                    <img
-                      src={eintrag.quelle}
-                      alt={eintrag.titel}
-                      loading={eager ? "eager" : "lazy"}
-                      decoding="async"
-                      draggable={false}
-                      className="absolute inset-0 h-full w-full object-contain
-                                 drop-shadow-[0_18px_40px_rgba(0,0,0,0.55)]"
-                    />
+                    {/* Scharfes Medium contained/zentriert darüber: Video (spielt
+                        stumm im Loop, sobald mittig) oder Standbild. */}
+                    {eintrag.videoQuelle ? (
+                      <KarussellVideo
+                        src={eintrag.videoQuelle}
+                        poster={eintrag.quelle}
+                        titel={eintrag.titel}
+                        istAktiv={istAktiv}
+                        reduziert={reduziert}
+                        pausiert={pausiert}
+                      />
+                    ) : (
+                      <img
+                        src={eintrag.quelle}
+                        alt={eintrag.titel}
+                        loading={eager ? "eager" : "lazy"}
+                        decoding="async"
+                        draggable={false}
+                        className="absolute inset-0 h-full w-full object-contain
+                                   drop-shadow-[0_18px_40px_rgba(0,0,0,0.55)]"
+                      />
+                    )}
                     {/* Dezenter Akzent-Schimmer oben (kein Text mehr im Bild). */}
                     <div
                       aria-hidden="true"
@@ -434,6 +458,19 @@ export function PeekKarussell({
                         background: `linear-gradient(to bottom, ${eintrag.akzentFarbe}1f, transparent)`,
                       }}
                     />
+                    {/* Video-Kennzeichen (unaufdringlich, unten links). */}
+                    {eintrag.videoQuelle && (
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute bottom-3 left-3 flex items-center gap-1.5
+                                   rounded-full bg-black/55 px-2.5 py-1 backdrop-blur-sm"
+                      >
+                        <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" className="text-white">
+                          <path d="M8 5v14l11-7z" />
+                        </svg>
+                        <span className="font-mono text-[10px] tracking-wide text-white/85">Video</span>
+                      </span>
+                    )}
                   </button>
                 </motion.figure>
               </li>
@@ -542,5 +579,66 @@ function NavPfeil({
         <path d="M9 18l6-6-6-6" />
       </svg>
     </button>
+  );
+}
+
+// ─── Karussell-Video: spielt stumm im Loop, sobald es mittig (aktiv) ist ─
+// Setzt zurück, sobald es die Mitte verlässt, damit beim Zurückkommen von
+// vorn gespielt wird. Bei prefers-reduced-motion kein Autoplay, aber mit
+// Steuerung (manuell abspielbar). `poster` ist das Standbild (= Blur-Quelle).
+
+function KarussellVideo({
+  src,
+  poster,
+  titel,
+  istAktiv,
+  reduziert,
+  pausiert,
+}: {
+  readonly src: string;
+  readonly poster: string;
+  readonly titel: string;
+  readonly istAktiv: boolean;
+  readonly reduziert: boolean;
+  readonly pausiert: boolean;
+}) {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const sollSpielen = istAktiv && !reduziert && !pausiert;
+
+  useEffect(() => {
+    const el = videoRef.current;
+    if (!el) return;
+    if (sollSpielen) {
+      const versuch = el.play();
+      // Autoplay kann vom Browser abgelehnt werden (z.B. Energiesparmodus) —
+      // das ist kein Fehler, der Poster bleibt sichtbar.
+      if (versuch && typeof versuch.catch === "function") versuch.catch(() => {});
+    } else {
+      el.pause();
+      if (!istAktiv) {
+        try {
+          el.currentTime = 0;
+        } catch {
+          /* manche Umgebungen erlauben kein Setzen vor Metadaten — ignorieren */
+        }
+      }
+    }
+  }, [sollSpielen, istAktiv]);
+
+  return (
+    <video
+      ref={videoRef}
+      src={src}
+      poster={poster}
+      muted
+      loop
+      playsInline
+      preload="metadata"
+      controls={reduziert && istAktiv}
+      aria-label={titel}
+      draggable={false}
+      className="absolute inset-0 h-full w-full object-contain
+                 drop-shadow-[0_18px_40px_rgba(0,0,0,0.55)]"
+    />
   );
 }
