@@ -24,6 +24,12 @@ export const PROJEKTE: ProjektModel[] = [
       { quelle: "/projekte/priframe/detect.webp", titel: "Erkennung on-device", text: "Ein KI-Modell erkennt Gesicht und Pose direkt im Browser, mit Live-Telemetrie." },
       { quelle: "/projekte/priframe/redact.webp", titel: "Unkenntlich gemacht", text: "Der erkannte Kopf wird durch einen massiven schwarzen Kreis ersetzt, nicht rückrechenbar." },
     ],
+    video: {
+      quelle: "/projekte/priframe/anim-redact.mp4",
+      poster: "/projekte/priframe/anim-redact-poster.webp",
+      titel: "Erkennen, dann schwärzen",
+      text: "Selbst erstellte Animation: live im Browser erkannt, der Kopf wandert hinter einen massiven, nicht rückrechenbaren schwarzen Kreis.",
+    },
     kurzbeschreibung: "Gesichter und Personen in Videos und Bildern unkenntlich machen, vollständig im Browser, auf dem eigenen Gerät. Kein Upload, nichts verlässt den Rechner.",
     langbeschreibung: "PRIFRAME erkennt Gesichter und Personen über ein im Browser laufendes KI-Modell (on-device, WebGPU/WASM) und anonymisiert sie frame-genau. Weil die Verarbeitung lokal passiert, verlassen die Aufnahmen nie das Gerät, das macht es datenschutzfreundlich und für sensibles Material geeignet.",
     mehrwert: "Sensible Aufnahmen DSGVO-freundlich anonymisieren, ohne sie je hochzuladen, Datenschutz by design.",
@@ -62,7 +68,9 @@ export const PROJEKTE: ProjektModel[] = [
   {
     titel: "airgap-re - Sicheres Reverse-Engineering (MCP)",
     bilder: [
-      { quelle: "/projekte/airgap-re/hero.webp", titel: "Glovebox statt Werkbank", text: "Jede fremde Datei wird in einer netzlosen Kammer analysiert, Egress ist strukturell unmöglich." },
+      { quelle: "/projekte/airgap-re/hero-gh.webp", titel: "airgap-re", text: "Sicheres Reverse-Engineering als MCP-Server, Glovebox statt Werkbank." },
+      { quelle: "/projekte/airgap-re/chamber.webp", titel: "Netzlose Kammer", text: "Jede fremde Datei wird in einer bubblewrap-Kammer ohne Netz und mit nur lesbarem Dateisystem untersucht." },
+      { quelle: "/projekte/airgap-re/compare.webp", titel: "Glovebox vs. Werkbank", text: "Offene Analyse gegen abgeschottete Kammer, direkt gegenübergestellt." },
     ],
     kurzbeschreibung: "Ein Open-Source-MCP-Server, der einem KI-Agenten statische Analyse-Werkzeuge gibt und jede nicht vertrauenswürdige Datei in einer abgeschotteten Kammer untersucht, ohne sie je auszuführen.",
     langbeschreibung: "airgap-re stellt einem KI-Agenten ein kleines Set statischer Analyse-Werkzeuge für fremde Programmdateien bereit. Jede Datei wird in einer bubblewrap-Kammer ohne Netz und mit nur lesbarem Dateisystem untersucht, nie ausgeführt, Egress ist strukturell unmöglich. Prinzip: Glovebox statt Werkbank. Öffentlich auf GitHub, CI grün, MIT-Lizenz.",
@@ -82,6 +90,7 @@ export const PROJEKTE: ProjektModel[] = [
   {
     titel: "A-Team 2.0 - Offenes Skill-Pack für Claude Code",
     bilder: [
+      { quelle: "/projekte/a-team/hero.webp", titel: "A-Team 2.0", text: "Das offene Skill-Pack als Marken-Hero, Agenten und Skills als ein System." },
       { quelle: "/projekte/a-team/network.webp", titel: "Ein lebendes Netzwerk", text: "Agenten und Skills als zusammenspielendes Netzwerk, nach Domänen gruppiert." },
     ],
     kurzbeschreibung: "Ein öffentlich geteiltes Paket aus Spezialisten-Agenten, Skills und Commands für Claude Code, choreografiert als zusammenspielendes Netzwerk.",
@@ -101,6 +110,15 @@ export const PROJEKTE: ProjektModel[] = [
   },
   {
     titel: "trust-matrix - BOLA/IDOR-Evidenz über eine Identitäts-Matrix",
+    video: {
+      quelle: "/projekte/trust-matrix/demo.mp4",
+      poster: "/projekte/trust-matrix/demo-poster.webp",
+      titel: "Dieselbe Anfrage, viele Identitäten",
+      text: "Original-Demo aus dem Repo: ein GET läuft über die Identitäts-Matrix, die Antworten werden verglichen.",
+    },
+    bilder: [
+      { quelle: "/projekte/trust-matrix/social-preview.webp", titel: "trust-matrix", text: "Open-Source-Werkzeug für triage-sichere BOLA/IDOR-Evidenz, nur lesend." },
+    ],
     kurzbeschreibung: "Ein Open-Source-Tool, das denselben GET-Request über eine Matrix von Identitäten wiederholt, um fehlende Zugriffskontrollen (BOLA/IDOR) sichtbar zu machen, triage-sicher und nur lesend.",
     langbeschreibung: "trust-matrix spielt einen einzelnen GET-Request gegen mehrere Identitäten durch (Eigentümer, anderes Konto, anonym, abgelaufen, gesperrt) und vergleicht die Antworten, um fehlende Zugriffskontrollen zu belegen. Nur GET, standardmäßig Trockenlauf, PII wird redigiert, ein Fund bleibt CANDIDATE und nie automatisch CONFIRMED, also saubere Beweisführung ohne Seiteneffekte. Öffentlich auf GitHub.",
     mehrwert: "Zugriffs-Lücken sauber belegen, ohne Daten zu verändern oder PII offenzulegen.",
@@ -170,7 +188,9 @@ export const PROJEKTE: ProjektModel[] = [
   {
     titel: "agentdeck - Live-Agenten-Panel für Claude Code (Open Source)",
     bilder: [
-      { quelle: "/projekte/agentdeck/hero.png", titel: "Live-Agenten-Panel", text: "Alle laufenden Agenten über Sessions hinweg im Blick." },
+      { quelle: "/projekte/agentdeck/hero-gh.webp", titel: "Live-Agenten-Panel", text: "Alle laufenden Agenten über Sessions hinweg im Blick." },
+      { quelle: "/projekte/agentdeck/architecture.webp", titel: "Architektur", text: "Additive, rückbaubare Integrationsschicht, kein Fork." },
+      { quelle: "/projekte/agentdeck/dataflow.webp", titel: "Datenfluss", text: "Vom Claude-Code-Hook ins Live-Panel." },
     ],
     kurzbeschreibung: "Eine Integrationsschicht, die ein Live-Panel aller laufenden KI-Agenten (Status, Prompts, Tool-Calls, Git-Stand) in einem Befehl in die Terminal-Arbeitsumgebung bringt. Öffentlich auf GitHub.",
     langbeschreibung: "agentdeck ist kein Fork, sondern die Integrationsschicht, die hiroppys tmux-agent-sidebar additiv und rückbaubar in Claude Code einbindet, ein Befehl, null Lock-in. Headless-VPS-tauglich, MIT-lizenziert.",
@@ -224,6 +244,7 @@ export const PROJEKTE: ProjektModel[] = [
     linkGithub: "https://github.com/NEO849/markmem",
     galerieSlug: "markmem",
     bilder: [
+      { quelle: "/projekte/markmem/hero.webp", titel: "markmem", text: "Selbst-lernendes KI-Gedächtnis auf Markdown + git, Open Source." },
       // Echte Screenshots (iPhone über SSH)
       { quelle: "/projekte/markmem/markmem_real_0.png", titel: "Start-Animation", text: "Echter Screenshot (iPhone über SSH): der animierte Auftakt des Live-Dashboards beim Start." },
       { quelle: "/projekte/markmem/markmem_real_1.png", titel: "Live-Zustand", text: "Korpus nach Typ, Transformation, Tiers gegen das Lade-Limit und die Recall-Qualität auf einen Blick." },
@@ -233,6 +254,12 @@ export const PROJEKTE: ProjektModel[] = [
       { quelle: "/projekte/markmem/markmem_memdash_1.webp", titel: "Demo - Mittel-Modus", text: "Dieselben Demo-Daten in kompakterem Layout für schmalere Fenster." },
       { quelle: "/projekte/markmem/markmem_memdash_2.webp", titel: "Demo - Schmal-Modus", text: "Schmal-Modus (Mobil): gestapelt, ohne Rahmen. Jede Zeile bleibt im Fenster." },
     ],
+    video: {
+      quelle: "/projekte/markmem/demo.mp4",
+      poster: "/projekte/markmem/demo-poster.webp",
+      titel: "memDash in Bewegung",
+      text: "Original-Demo aus dem Repo: das responsive Live-Dashboard im Betrieb.",
+    },
     zeitraum: "2026 - heute",
     status: "aktiv",
   },

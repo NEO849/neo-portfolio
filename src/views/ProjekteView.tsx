@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { PROJEKTE } from "../models/daten";
 import type { ProjektModel } from "../models/typen";
 import { AbschnittsTitel } from "../bausteine/AbschnittsTitel";
@@ -21,12 +21,105 @@ const FILTER_TABS: GlassTab[] = [
   { id: "tooling",     label: "Tooling" },
 ];
 
+// ─── Projekt-Medien (Video links, Bilder rechts) ─────────────────
+// Zeigt, falls vorhanden, einen stummen Demo-Loop prominent links und die
+// Bilder rechts daneben (ab lg). Ohne Video: grössere Bild-Galerie.
+// Bilder werden per object-contain vollständig gezeigt (kein Fehl-Crop),
+// Klick öffnet die bestehende Lightbox.
+
+function ProjektMedien({
+  projekt,
+  akzent,
+  onBildKlick,
+}: {
+  projekt: ProjektModel;
+  akzent: string;
+  onBildKlick: (index: number) => void;
+}) {
+  const reduce = useReducedMotion();
+  const bilder = projekt.bilder ?? [];
+  const video = projekt.video;
+  if (!video && bilder.length === 0) return null;
+
+  const galerie = (
+    <ul className={video ? "grid grid-cols-2 gap-2.5" : "grid grid-cols-2 sm:grid-cols-3 gap-2.5"}>
+      {bilder.map((bild, i) => (
+        <li key={bild.quelle}>
+          <button
+            type="button"
+            onClick={() => onBildKlick(i)}
+            aria-label={`Bild gross anzeigen: ${bild.titel}`}
+            className="group relative block w-full aspect-[4/3] overflow-hidden rounded-xl2 border border-white/10 bg-black/40 outline-none transition-colors focus-visible:ring-2 focus-visible:ring-akzent-400/70 hover:border-white/25"
+          >
+            <img
+              src={bild.quelle}
+              alt={bild.titel}
+              loading="lazy"
+              decoding="async"
+              className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+            />
+            <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-2 py-1 text-[10px] text-white/85 truncate">
+              {bild.titel}
+            </span>
+          </button>
+        </li>
+      ))}
+    </ul>
+  );
+
+  if (!video) {
+    return (
+      <div>
+        <p className="font-mono text-[11px] tracking-widest mb-2.5" style={{ color: `${akzent}99` }}>
+          BILDER
+        </p>
+        {galerie}
+      </div>
+    );
+  }
+
+  return (
+    <div>
+      <p className="font-mono text-[11px] tracking-widest mb-2.5" style={{ color: `${akzent}99` }}>
+        VIDEO &amp; BILDER
+      </p>
+      <div className="grid gap-3 lg:grid-cols-[1.5fr_1fr] lg:items-start">
+        <figure className="m-0 min-w-0">
+          <div
+            className="overflow-hidden rounded-xl2 border border-white/10 bg-black"
+            style={{ boxShadow: `0 0 0 1px ${akzent}22, 0 8px 30px -12px ${akzent}55` }}
+          >
+            <video
+              className="block w-full aspect-video object-cover"
+              src={video.quelle}
+              poster={video.poster}
+              muted
+              loop
+              playsInline
+              autoPlay={!reduce}
+              controls={!!reduce}
+              preload="metadata"
+              aria-label={video.titel}
+            />
+          </div>
+          {(video.titel || video.text) && (
+            <figcaption className="mt-1.5 text-[11px] text-white/55 leading-snug">
+              <span className="text-white/75">{video.titel}</span>
+              {video.text ? ` — ${video.text}` : ""}
+            </figcaption>
+          )}
+        </figure>
+        {bilder.length > 0 && galerie}
+      </div>
+    </div>
+  );
+}
+
 // ─── Projekt-Karte ────────────────────────────────────────────────
 
 function ProjektKarte({ projekt, onBildKlick }: { projekt: ProjektModel; onBildKlick: (index: number) => void }) {
   const [offen, setOffen] = useState(false);
   const cfg = kategorieKonfig(projekt.kategorie);
-  const bilder = projekt.bilder ?? [];
 
   return (
     <AusklappKarte
@@ -94,37 +187,8 @@ function ProjektKarte({ projekt, onBildKlick }: { projekt: ProjektModel; onBildK
             </ul>
           </div>
 
-          {/* Vorschau-Leiste, horizontal scrollbar, Klick öffnet den grossen Viewer */}
-          {bilder.length > 0 && (
-            <div>
-              <p className="font-mono text-[11px] tracking-widest mb-2.5" style={{ color: `${cfg.akzentFarbe}99` }}>
-                BILDER
-              </p>
-              <ul className="flex gap-3 overflow-x-auto snap-x snap-mandatory pb-2 -mx-1 px-1">
-                {bilder.map((bild, i) => (
-                  <li key={bild.quelle} className="snap-start flex-shrink-0">
-                    <button
-                      type="button"
-                      onClick={() => onBildKlick(i)}
-                      aria-label={`Bild gross anzeigen: ${bild.titel}`}
-                      className="group relative block w-28 sm:w-32 aspect-[3/4] overflow-hidden rounded-xl2 border border-white/10 outline-none transition-colors focus-visible:ring-2 focus-visible:ring-akzent-400/70 hover:border-white/25"
-                    >
-                      <img
-                        src={bild.quelle}
-                        alt={bild.titel}
-                        loading="lazy"
-                        decoding="async"
-                        className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
-                      />
-                      <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent px-2 py-1 text-[10px] text-white/85 truncate">
-                        {bild.titel}
-                      </span>
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
+          {/* Medien: Video (falls vorhanden) links, Bilder rechts daneben */}
+          <ProjektMedien projekt={projekt} akzent={cfg.akzentFarbe} onBildKlick={onBildKlick} />
 
           {(projekt.linkGithub || projekt.linkLive || projekt.linkDemo) && (
             <div className="flex flex-wrap gap-2 pt-1">
