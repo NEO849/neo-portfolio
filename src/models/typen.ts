@@ -12,6 +12,18 @@ export interface ProjektBild {
   readonly text: string;
 }
 
+/** Ein kurzer, selbst erstellter Demo-/Produkt-Loop (MP4, stumm, Endlosschleife). */
+export interface ProjektVideo {
+  /** Pfad ab /public zum MP4, z.B. "/projekte/markmem/demo.mp4". */
+  readonly quelle: string;
+  /** Standbild (Poster) vor dem Abspielen, Pfad ab /public. */
+  readonly poster?: string;
+  /** Kurzer Titel des Videos. */
+  readonly titel: string;
+  /** Ein Satz Kontext zum Video. */
+  readonly text?: string;
+}
+
 export interface ProjektModel {
   readonly titel: string;
   readonly kurzbeschreibung: string;
@@ -29,6 +41,8 @@ export interface ProjektModel {
   readonly galerieSlug?: string;
   /** Screenshots für die Bildergalerie (gleiche Bilder wie im README). */
   readonly bilder?: ProjektBild[];
+  /** Optionaler Demo-/Produkt-Loop. Wird, falls vorhanden, links neben den Bildern gezeigt. */
+  readonly video?: ProjektVideo;
   readonly zeitraum: string;
   readonly status?: "aktiv" | "abgeschlossen" | "in-entwicklung";
 }
