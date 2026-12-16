@@ -30,9 +30,11 @@ const STUFEN_TAKT_MS = 3600;
 interface Eigenschaften {
   /** Überschrift ausblenden, wenn die Seite selbst schon einen Titel hat. */
   ohneTitel?: boolean;
+  /** Weniger Abstand oben, wenn der Abschnitt direkt unter dem Hero steht. */
+  obenKompakt?: boolean;
 }
 
-export default function PipelineView({ ohneTitel = false }: Eigenschaften) {
+export default function PipelineView({ ohneTitel = false, obenKompakt = false }: Eigenschaften) {
   const [aktiv, setAktiv] = useState(0);
   const [laeuft, setLaeuft] = useState(false);
   const bewegungErlaubt = useBewegungErlaubt();
@@ -100,7 +102,7 @@ export default function PipelineView({ ohneTitel = false }: Eigenschaften) {
   );
 
   return (
-    <section id="pipeline" className="py-20 px-6 max-w-6xl mx-auto">
+    <section id="pipeline" className={`${obenKompakt ? "pt-4 pb-16 scroll-mt-24" : "py-20"} px-6 max-w-6xl mx-auto`}>
       {!ohneTitel && (
         <div className="grid md:grid-cols-[1fr_2fr] gap-8 md:gap-16 mb-12 items-end">
           <GlanzTitel klassen="font-display font-bold text-2xl md:text-[2rem] tracking-[-0.02em] leading-tight" kinder="So wird gefunden" />
