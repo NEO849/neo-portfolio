@@ -55,3 +55,15 @@ window.scrollTo = vi.fn();
 // scrollIntoView gibt's in jsdom nicht — das PeekKarussell ruft es beim
 // programmatischen Zentrieren (Dot/Pfeil/Nachbar-Tap) auf.
 Element.prototype.scrollIntoView = vi.fn();
+
+// HTMLMediaElement.play/pause sind in jsdom nicht implementiert — das
+// KarussellVideo ruft sie auf, sobald ein Video-Slide mittig wird. Stummer
+// Stub (play gibt ein aufgelöstes Promise zurück, wie im Browser).
+Object.defineProperty(HTMLMediaElement.prototype, 'play', {
+  configurable: true,
+  value: vi.fn().mockResolvedValue(undefined),
+});
+Object.defineProperty(HTMLMediaElement.prototype, 'pause', {
+  configurable: true,
+  value: vi.fn(),
+});
