@@ -10,18 +10,17 @@
 // durch). Bei reduzierter Bewegung kein Autoplay, Texte sofort sichtbar.
 // ═══════════════════════════════════════════════════════════════════
 
-import { lazy, Suspense, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { PIPELINE } from "../../models/angebotDaten";
 import { DEMO_EREIGNISSE, DEMO_ZIEL } from "../../models/nutzenDaten";
 import { GlanzTitel } from "../../bewegung/GlanzTitel";
 import { useBewegungErlaubt } from "../../bewegung/hooks/useBewegungErlaubt";
-import { useMedienAbfrage } from "../../bewegung/hooks/useMedienAbfrage";
 import { KURVEN } from "../../bewegung/varianten";
 import { protokollFuer } from "../../dienste/protokoll";
+import TrichterLebend from "../../bausteine/TrichterLebend";
 
-// three.js bleibt ein eigener Chunk — nur auf Desktop + bei erlaubter Bewegung geladen.
-const Trichter3D = lazy(() => import("../../bausteine/raum3d/Trichter3D"));
+// Trichterbreiten als stabile Modul-Konstante (für TrichterLebend-Canvas).
 const BREITEN = PIPELINE.map((s) => s.breite);
 
 const log = protokollFuer("pipeline-demo");
@@ -38,10 +37,6 @@ export default function PipelineView({ ohneTitel = false, obenKompakt = false }:
   const [aktiv, setAktiv] = useState(0);
   const [laeuft, setLaeuft] = useState(false);
   const bewegungErlaubt = useBewegungErlaubt();
-  const istDesktop = useMedienAbfrage("(min-width: 1024px)");
-  // 3D-Trichter nur, wo er sinnvoll ist: Desktop + erlaubte Bewegung.
-  // Sonst (mobil / reduced-motion / WebGL-Fehler) die bewährte 2D-Liste.
-  const trichter3DAktiv = bewegungErlaubt && istDesktop;
 
   // Autoplay: eine Stufe pro Takt, am Ende stoppen (kein Endlos-Karussell).
   useEffect(() => {
@@ -66,40 +61,6 @@ export default function PipelineView({ ohneTitel = false, obenKompakt = false }:
   };
 
   const stufe = PIPELINE[aktiv];
-
-  // Bewährte 2D-Trichter-Liste: Fallback für mobil / reduced-motion / WebGL-Fehler.
-  const trichter2D = (
-    <ol className="flex flex-col items-center gap-2 flex-1 justify-center" aria-label="Stufen der Prüf-Pipeline">
-      {PIPELINE.map((eintrag, index) => {
-        const istAktiv = index === aktiv;
-        const erledigt = index < aktiv;
-        return (
-          <li key={eintrag.titel} className="w-full flex justify-center">
-            <button
-              type="button"
-              onClick={() => { setLaeuft(false); setAktiv(index); }}
-              aria-current={istAktiv ? "step" : undefined}
-              style={{ width: `${(0.56 + eintrag.breite * 0.44) * 100}%` }}
-              className={[
-                "relative overflow-hidden rounded-md border px-3 py-3 text-left transition-colors duration-300 min-h-[52px]",
-                istAktiv ? "border-akzent-400/70 bg-akzent-400/[0.12]" : erledigt ? "border-akzent-500/25 bg-akzent-500/[0.05]" : "border-white/[0.08] bg-white/[0.02] hover:border-white/20",
-              ].join(" ")}
-            >
-              {/* Datenstrom: wandernde Lichtkante in der aktiven Stufe */}
-              {istAktiv && bewegungErlaubt && <span aria-hidden className="datenstrom" />}
-              <span className="relative flex items-center justify-between gap-3">
-                <span className="flex items-center gap-2.5 min-w-0">
-                  <span className={`font-mono text-[11px] ${istAktiv ? "text-akzent-300" : "text-white/40"}`}>{index + 1}</span>
-                  <span className={`font-display font-semibold text-sm truncate ${istAktiv ? "text-white" : "text-white/75"}`}>{eintrag.titel}</span>
-                </span>
-                <span className="font-mono text-[11px] text-white/45 truncate hidden sm:inline">{eintrag.menge}</span>
-              </span>
-            </button>
-          </li>
-        );
-      })}
-    </ol>
-  );
 
   return (
     <section id="pipeline" className={`${obenKompakt ? "pt-4 pb-16 scroll-mt-24" : "py-20"} px-6 max-w-6xl mx-auto`}>
@@ -128,47 +89,62 @@ export default function PipelineView({ ohneTitel = false, obenKompakt = false }:
             </button>
           </div>
 
-          {trichter3DAktiv ? (
-            <div className="relative flex-1 min-h-[360px]">
-              <Suspense fallback={null}>
-                <Trichter3D
-                  aktiv={aktiv}
-                  breiten={BREITEN}
-                  bewegt={bewegungErlaubt}
-                  klassen="absolute inset-0"
-                  fallback={null}
-                />
-              </Suspense>
-              {/* Barrierefreie Stufen-Steuerung über dem Canvas, zugleich Legende.
-                  Bleibt funktional, auch wenn WebGL ausfällt (Canvas dann leer). */}
-              <ol
-                className="absolute left-0 inset-y-0 z-10 flex flex-col justify-center gap-1.5 pr-2"
-                aria-label="Stufen der Prüf-Pipeline"
+          {/* Stufen-Schiene: Steuerung UND Legende (echtes DOM, barrierefrei) */}
+          <ol className="flex flex-wrap gap-1.5 mb-4" aria-label="Stufen der Prüf-Pipeline">
+            {PIPELINE.map((eintrag, index) => {
+              const istAktiv = index === aktiv;
+              const erledigt = index < aktiv;
+              return (
+                <li key={eintrag.titel} className="flex-1 min-w-[58px]">
+                  <button
+                    type="button"
+                    onClick={() => { setLaeuft(false); setAktiv(index); }}
+                    aria-current={istAktiv ? "step" : undefined}
+                    className={[
+                      "w-full flex flex-col items-start gap-0.5 rounded-md border px-2 py-2 text-left transition-colors min-h-[44px]",
+                      istAktiv
+                        ? "border-akzent-400/70 bg-akzent-400/[0.12]"
+                        : erledigt
+                          ? "border-akzent-500/25 bg-akzent-500/[0.05] hover:border-white/20"
+                          : "border-white/[0.08] bg-white/[0.02] hover:border-white/20",
+                    ].join(" ")}
+                  >
+                    <span className={`font-mono text-[10px] ${istAktiv ? "text-akzent-300" : "text-white/40"}`}>{index + 1}</span>
+                    <span className={`font-display font-semibold text-[12px] leading-tight ${istAktiv ? "text-white" : "text-white/70"}`}>{eintrag.titel}</span>
+                  </button>
+                </li>
+              );
+            })}
+          </ol>
+
+          {/* Bühne: der lebende Trichter (dekoratives Canvas) + Mengen-Label */}
+          <div className="relative flex-1 min-h-[280px]">
+            <TrichterLebend aktiv={aktiv} bewegt={bewegungErlaubt} breiten={BREITEN} klassen="absolute inset-0 w-full h-full" />
+            <div className="absolute left-3 bottom-3 pointer-events-none max-w-[62%]">
+              <p
+                className="font-display font-bold text-white text-base md:text-lg leading-tight"
+                style={{ textShadow: "0 0 22px rgba(224,166,90,0.45)" }}
               >
-                {PIPELINE.map((eintrag, index) => {
-                  const istAktiv = index === aktiv;
-                  return (
-                    <li key={eintrag.titel}>
-                      <button
-                        type="button"
-                        onClick={() => { setLaeuft(false); setAktiv(index); }}
-                        aria-current={istAktiv ? "step" : undefined}
-                        className={[
-                          "group flex items-center gap-2 rounded-md border px-2.5 py-1.5 text-left transition-colors min-h-[34px] backdrop-blur-sm",
-                          istAktiv ? "border-akzent-400/70 bg-grund-950/75" : "border-white/[0.06] bg-grund-950/40 hover:border-white/25",
-                        ].join(" ")}
-                      >
-                        <span className={`font-mono text-[11px] ${istAktiv ? "text-akzent-300" : "text-white/40"}`}>{index + 1}</span>
-                        <span className={`font-display font-semibold text-[13px] ${istAktiv ? "text-white" : "text-white/70"}`}>{eintrag.titel}</span>
-                      </button>
-                    </li>
-                  );
-                })}
-              </ol>
+                {stufe.menge}
+              </p>
             </div>
-          ) : (
-            trichter2D
-          )}
+          </div>
+
+          {/* Chips: was die Stufe konkret bearbeitet — bewusst UNTER dem Trichter,
+              rechtsbündig, NICHT im Trichter (Betreiber-Vorgabe). */}
+          <ul
+            className="mt-4 flex flex-wrap justify-end gap-1.5"
+            aria-label={`Bearbeitet in Stufe ${aktiv + 1} (${stufe.titel})`}
+          >
+            {stufe.chips.map((chip) => (
+              <li
+                key={chip}
+                className="font-mono text-[10px] px-2 py-1 rounded-full border border-akzent-400/25 bg-grund-950/60 text-white/70"
+              >
+                {chip}
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* ── Erklärung der Stufe + Demo-Protokoll ── */}
