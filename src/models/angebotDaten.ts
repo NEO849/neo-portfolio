@@ -186,6 +186,7 @@ export interface PipelineStufe {
   readonly fuerSie: string;             // was das dem Kunden bringt
   readonly menge: string;               // Größenordnung (bewusst in Worten, keine erfundenen Zahlen)
   readonly breite: number;              // Trichterbreite 0..1 für die Grafik
+  readonly chips: readonly string[];    // was die Stufe konkret bearbeitet (aus technik/fuerSie, keine erfundenen Zahlen)
 }
 
 export const PIPELINE: readonly PipelineStufe[] = [
@@ -195,6 +196,7 @@ export const PIPELINE: readonly PipelineStufe[] = [
     fuerSie: "Auch vergessene Testsysteme und alte Schnittstellen werden gefunden.",
     menge: "Tausende Einstiegspunkte",
     breite: 1,
+    chips: ["Subdomains", "Seiten", "Schnittstellen", "Parameter"],
   },
   {
     titel: "Priorisieren",
@@ -202,6 +204,7 @@ export const PIPELINE: readonly PipelineStufe[] = [
     fuerSie: "Prüfzeit fließt dorthin, wo ein Angriff am meisten Schaden anrichtet.",
     menge: "Hunderte Kandidaten",
     breite: 0.72,
+    chips: ["Login ↑", "Zahlungen ↑", "Datenzugriff ↑", "Statik ↓"],
   },
   {
     titel: "Angreifen",
@@ -209,6 +212,7 @@ export const PIPELINE: readonly PipelineStufe[] = [
     fuerSie: "Gefunden wird, was Scanner übersehen: Fehler in der Logik Ihrer Anwendung.",
     menge: "Dutzende Verdachtsfälle",
     breite: 0.46,
+    chips: ["KI-Agenten", "Rechte", "Abläufe", "Logik"],
   },
   {
     titel: "Beweisen",
@@ -216,6 +220,7 @@ export const PIPELINE: readonly PipelineStufe[] = [
     fuerSie: "Keine falschen Alarme. Nur was wirklich ausnutzbar ist, landet im Bericht.",
     menge: "Wenige echte Befunde",
     breite: 0.26,
+    chips: ["12 Prüfschranken", "Hand-Repro", "0 Fehlalarm"],
   },
   {
     titel: "Beheben",
@@ -223,5 +228,6 @@ export const PIPELINE: readonly PipelineStufe[] = [
     fuerSie: "Ihr Team weiß genau, was zu tun ist, und Sie haben den Beleg schwarz auf weiß.",
     menge: "Geschlossene Lücken",
     breite: 0.14,
+    chips: ["Nachweis", "Lösung", "Nachtest ✓"],
   },
 ];
