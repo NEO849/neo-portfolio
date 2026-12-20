@@ -8,7 +8,7 @@ import { GRUNDSAETZE } from "../../models/firmaDaten";
 
 export default function GrundsaetzeView() {
   return (
-    <section id="grundsaetze" className="py-20 px-6 max-w-6xl mx-auto grid md:grid-cols-[1fr_2fr] gap-10 md:gap-16">
+    <section id="grundsaetze" className="py-[var(--abstand-sektion)] px-6 max-w-6xl mx-auto grid md:grid-cols-[1fr_2fr] gap-10 md:gap-16">
       <div>
         <GlanzTitel klassen="font-display font-bold text-2xl md:text-[2rem] tracking-[-0.02em] leading-tight mb-4" kinder="Grundsätze" />
         <p className="text-white/60 leading-relaxed">

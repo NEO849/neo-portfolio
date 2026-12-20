@@ -53,7 +53,7 @@ export default function LiveFeedView() {
   const rubrikName = RUBRIKEN.find((r) => r.schluessel === aktiv)?.label ?? "";
 
   return (
-    <section id="lagebild" className="py-20 px-6 max-w-6xl mx-auto">
+    <section id="lagebild" className="py-[var(--abstand-sektion)] px-6 max-w-6xl mx-auto">
       <div className="mb-10 max-w-2xl">
         <p className="font-mono text-xs uppercase tracking-[0.2em] text-akzent-400 mb-4">Lagebild</p>
         <GlanzTitel klassen="font-display font-bold text-2xl md:text-[2rem] tracking-[-0.02em] leading-tight mb-4" kinder="Was gerade in der Sicherheitslage passiert" />

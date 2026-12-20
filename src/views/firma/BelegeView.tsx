@@ -34,7 +34,7 @@ export default function BelegeView() {
   const maximum = Math.max(1, ...REIHENFOLGE.map((schwere) => belege.nachSchwere[schwere]));
 
   return (
-    <section id="belege" className="py-20 px-6">
+    <section id="belege" className="py-[var(--abstand-sektion)] px-6">
       <div className="max-w-6xl mx-auto border border-white/[0.08] bg-grund-900/70 rounded-lg grid md:grid-cols-[1.1fr_1fr]">
         <div className="p-8 md:p-12 border-b md:border-b-0 md:border-r border-white/[0.08]">
           <GlanzTitel klassen="font-display font-bold text-2xl md:text-[2rem] tracking-[-0.02em] leading-tight mb-5" kinder="Belege statt Behauptungen" />

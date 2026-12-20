@@ -12,8 +12,8 @@ import { PERSOENLICH } from "../../models/daten";
 
 export default function AnsprechpartnerView() {
   return (
-    <section id="ansprechpartner" className="py-20 px-6 max-w-6xl mx-auto">
-      <div className="grid md:grid-cols-[1fr_2fr] gap-10 md:gap-16 border-t border-white/[0.08] pt-12">
+    <section id="ansprechpartner" className="py-[var(--abstand-sektion)] px-6 max-w-6xl mx-auto">
+      <div className="grid md:grid-cols-[1fr_2fr] gap-10 md:gap-16 border-t border-white/[0.08] pt-[var(--abstand-sektion)]">
         <div>
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-white/45 mb-4">Ihr Ansprechpartner</p>
           <div className="flex items-center gap-4">
@@ -41,7 +41,7 @@ export default function AnsprechpartnerView() {
       </div>
 
       {/* Abschluss: der eine klare Aufruf */}
-      <div className="relative rahmen-strahl mt-20 rounded-lg border border-akzent-500/30 bg-[linear-gradient(135deg,rgba(201,139,60,0.10),rgba(201,139,60,0.02)_60%)] p-8 md:p-12 grid md:grid-cols-[2fr_1fr] gap-8 items-center">
+      <div className="relative rahmen-strahl mt-[var(--abstand-sektion)] rounded-lg border border-akzent-500/30 bg-[linear-gradient(135deg,rgba(201,139,60,0.10),rgba(201,139,60,0.02)_60%)] p-8 md:p-12 grid md:grid-cols-[2fr_1fr] gap-8 items-center">
         <div>
           <GlanzTitel klassen="font-display font-bold text-xl md:text-[1.6rem] tracking-[-0.02em] leading-tight mb-3" kinder="Ein kurzes Gespräch klärt, was sich zu prüfen lohnt." />
           <p className="text-white/65 leading-relaxed">

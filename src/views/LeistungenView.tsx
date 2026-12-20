@@ -19,7 +19,7 @@ const LEISTUNGEN_UNTERTITEL =
 
 export default function LeistungenView() {
   return (
-    <section id="leistungen" className="py-20 px-6 max-w-6xl mx-auto">
+    <section id="leistungen" className="py-[var(--abstand-sektion)] px-6 max-w-6xl mx-auto">
       <div className="grid md:grid-cols-[1fr_2fr] gap-8 md:gap-16 mb-12 items-end">
         <GlanzTitel klassen="font-display font-bold text-2xl md:text-[2rem] tracking-[-0.02em] leading-tight" kinder="Leistungen" />
         <p className="text-white/60 leading-relaxed max-w-xl">{LEISTUNGEN_UNTERTITEL}</p>
