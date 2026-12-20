@@ -1,0 +1,365 @@
+{
+  "erzeugt": "2026-12-20T11:19:20.095Z",
+  "eintraege": [
+    {
+      "rubrik": "news",
+      "titel": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
+      "quelle": "heise Security",
+      "datum": "2026-12-19T11:49:00.000Z",
+      "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html",
+      "bild": "/daten/feed/img/8cc238d2e032da33.jpg",
+      "teaser": "Wer die Shelly Cloud etwa zur Fernsteuerung der Heimautomatisierung nutzt, muss wegen eines IT-Vorfalls neue Zugangsdaten erstellen."
+    },
+    {
+      "rubrik": "news",
+      "titel": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-19T07:23:54.000Z",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "bild": "/daten/feed/img/d186da417624e096.png",
+      "teaser": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server…"
+    },
+    {
+      "rubrik": "news",
+      "titel": "Friday Squid Blogging: Two Hours of Squid",
+      "quelle": "Schneier on Security",
+      "datum": "2026-12-18T22:03:46.000Z",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+      "bild": "/daten/feed/cover-news.svg",
+      "teaser": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you…"
+    },
+    {
+      "rubrik": "news",
+      "titel": "Quishing per Einschreiben: Betrüger verschicken gefälschte Bank-Schreiben",
+      "quelle": "heise Security",
+      "datum": "2026-12-18T16:32:00.000Z",
+      "url": "https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html",
+      "bild": "/daten/feed/img/1360d51d121e2f65.jpg",
+      "teaser": "Kriminelle verschicken erneut gefälschte Briefe im Namen der apoBank, sogar als Einschreiben und mit anderen Maschen. Aber auch andere Banken sind betroffen."
+    },
+    {
+      "rubrik": "news",
+      "titel": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-17T19:48:21.000Z",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "bild": "/daten/feed/img/f5a824a24f0c2b0d.jpg",
+      "teaser": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js…"
+    },
+    {
+      "rubrik": "news",
+      "titel": "New Cryptanalytic Results Against ECC",
+      "quelle": "Schneier on Security",
+      "datum": "2026-12-17T12:06:30.000Z",
+      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "bild": "/daten/feed/cover-news.svg",
+      "teaser": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas…"
+    },
+    {
+      "rubrik": "news",
+      "titel": "Stop the STOP CSAM Act",
+      "quelle": "Cryptography Engineering",
+      "datum": "2026-12-11T15:48:04.000Z",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "bild": "/daten/feed/img/4812cc6092536409.jpg",
+      "teaser": "This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one. I wanted to put it somewhere more permanent. I realize everyone has bigger things to worry about right now. But while we were all…"
+    },
+    {
+      "rubrik": "news",
+      "titel": "Answering your questions about Anthropic's lattice cryptography results",
+      "quelle": "Trail of Bits",
+      "datum": "2026-12-01T18:30:00.000Z",
+      "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+      "bild": "/daten/feed/img/a350ec2a4e4590d5.png",
+      "teaser": "Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical…"
+    },
+    {
+      "rubrik": "news",
+      "titel": "Understanding the Root Cause of CVE‑2026‑119618",
+      "quelle": "Praetorian",
+      "datum": "2026-11-24T21:16:56.000Z",
+      "url": "https://www.praetorian.com/blog/cve-2026-119618-2/",
+      "bild": "/daten/feed/img/38ce7771b7dc32f3.jpg",
+      "teaser": "Investigating CVE‑2026‑119618 Recently, Apache released an advisory for CVE-2026-119618, an improper synchronization vulnerability in mod_http2 that causes heap corruption and, according to Apache, can lead to remote…"
+    },
+    {
+      "rubrik": "news",
+      "titel": "Operazione Fashion Weak: Scoperta cyber-truffa a danno di oltre 70 aziende del luxury. 10.000 le persone truffate e 1000 siti fraudolenti",
+      "quelle": "SicuraNext",
+      "datum": "2026-10-15T12:45:58.000Z",
+      "url": "https://sicuranext.com/news/operazione-fashionweak-scoperta-cyber-truffa-a-danno-di-oltre-70-aziende-del-luxury-10-000-le-persone-truffate-e-1000-siti-fraudolenti/",
+      "bild": "/daten/feed/img/3e992aa30687a1c8.png",
+      "teaser": "Il team Sicuranext ha scoperto e analizzato una infrastruttura criminale di proporzioni enormi in grado di replicare in massa e-commerce […] L'articolo Operazione Fashion Weak: Scoperta cyber-truffa a danno di oltre 70…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Buchungsplattform Trivago Deals: Offenbar Datenleck",
+      "quelle": "heise Security",
+      "datum": "2026-12-20T09:01:00.000Z",
+      "url": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html",
+      "bild": "/daten/feed/img/92ef4e236a72b6d0.jpg",
+      "teaser": "Phishing-Nachrichten zu Hotelbuchungen treffen nun auch Kunden, die bei Trivago Deals gebucht haben. Offenbar gab es einen IT-Vorfall."
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-19T15:26:32.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "bild": "/daten/feed/img/0eeaaf283c755f9d.jpg",
+      "teaser": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-19T15:17:34.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "bild": "/daten/feed/img/f424744f68aa4644.jpg",
+      "teaser": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-19T06:49:06.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "bild": "/daten/feed/img/0fa2550e721ae62f.jpg",
+      "teaser": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-18T17:45:31.000Z",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "bild": "/daten/feed/img/39b24bbe9da4d51a.jpg",
+      "teaser": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Windows Internals: Look, Ma, No Reboots! — Inside Driver Hot-Swap",
+      "quelle": "Connor McGarr",
+      "datum": "2026-12-18T00:00:00.000Z",
+      "url": "https://connormcgarr.github.io/driver-hot-swap/",
+      "bild": "/daten/feed/img/09d897727b5fea75.png",
+      "teaser": "Examining the Driver Hot-Swap feature on Windows"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Introducing Manticore, a Go library for Building Security Tools",
+      "quelle": "SpecterOps",
+      "datum": "2026-12-17T17:00:00.000Z",
+      "url": "https://specterops.io/blog/2026/12/17/introducing-manticore-a-go-library-for-building-security-tools/",
+      "bild": "/daten/feed/img/6f5fa3d9e455e023.png",
+      "teaser": "TL;DR: I’m releasing Manticore, an open-source, cross-platform Go library to help people build offensive and defensive security tools. It pairs high-level clients for common tasks with fine-grained control over…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Cutting Through the Noise: Choosing the Right SAST Scanner for Your Team",
+      "quelle": "Include Security",
+      "datum": "2026-12-16T17:56:05.000Z",
+      "url": "https://blog.includesecurity.com/2026/12/cutting-through-the-noise-choosing-the-right-sast-scanner-for-your-team/",
+      "bild": "/daten/feed/img/d653276e47149ac1.png",
+      "teaser": "In this blog, our consultant Mark details a company's buyer's guide for AI-driven SAST scanners just in time for the holidays! We cover the differences between AI scanners and traditional, rigid, pattern-focused…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Glucose in the Air: Breaking CGMs Over Bluetooth",
+      "quelle": "Doyensec",
+      "datum": "2026-12-13T23:00:00.000Z",
+      "url": "https://blog.doyensec.com/2026/12/14/breaking-cgms-over-bluetooth.html",
+      "bild": "/daten/feed/img/a3f3b2ce1b2cccc7.jpg",
+      "teaser": "We’re back home, after our “Glucose in the Air: Wireless Medical IoT Without a Trust Anchor” presentation at Black Hat Europe . In Part 1 we introduced the Continuous Glucose Monitor (CGM) ecosystem, the four sensors…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Experimenting with Jev for Offensive Security",
+      "quelle": "xpnsec (Adam Chester)",
+      "datum": "2026-09-23T20:47:16.000Z",
+      "url": "https://blog.xpnsec.com/articles/#jev-for-offsec",
+      "bild": "/daten/feed/cover-angriffe.svg",
+      "teaser": "This article looks at the Jev model and how it performs with offensive security tasks, including real-time OPSEC evaluation and hunting for sensitive files."
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "Node.js 26.15.1 wird zum kritischen Sicherheitsupdate",
+      "quelle": "heise Security",
+      "datum": "2026-12-19T12:51:00.000Z",
+      "url": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html",
+      "bild": "/daten/feed/img/f1321d38e557f5c8.jpg",
+      "teaser": "Das Node.js-Projekt sieht sich gezwungen, während der Randzeiten die neue Version 26.15.1 zum kritischen Sicherheitsupdate zu erklären."
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "Side-channel attack could leak 1Password vault data to any site",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-18T19:54:51.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "bild": "/daten/feed/img/f78e79f15365a5fc.jpg",
+      "teaser": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "Viele Lücken, erste Exploits: Apple-Nutzer sollten dringend patchen",
+      "quelle": "heise Security",
+      "datum": "2026-12-18T17:50:00.000Z",
+      "url": "https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html",
+      "bild": "/daten/feed/img/91d210d36bd2e0cf.jpg",
+      "teaser": "Ob iPhone, Mac oder iPad: Nutzer sollten Geräte unbedingt auf 27.3 bringen. Für ältere Systeme fehlen teils Patches, auf iOS lauert trotz Update ein Zero-Day."
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-18T17:44:35.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "bild": "/daten/feed/img/1b1606d16c629f00.jpg",
+      "teaser": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help…"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "LinkPi ENC1: You're live... as root",
+      "quelle": "Quarkslab",
+      "datum": "2026-12-16T23:00:00.000Z",
+      "url": "https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html",
+      "bild": "/daten/feed/img/e17ad67ce089caee.png",
+      "teaser": "Compact video encoders are everywhere. Churches, classrooms, conference rooms, live events and so on. They sit on the network, take a signal and push it to RTMP, SRT, NDI or HLS servers, and nobody really thinks about…"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "The Apple Security Update Review for December 2026",
+      "quelle": "Zero Day Initiative",
+      "datum": "2026-12-16T17:43:38.000Z",
+      "url": "https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026",
+      "bild": "/daten/feed/img/36d324637d3a280b.png",
+      "teaser": "Welcome back to our monthly look at Apple security patches. Apple shipped a big one this cycle, with fixes spanning nearly the whole product line at once. You may have noticed the design is a bit different this month…"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "CVE-2026-119618: What We Know About the Critical Apache mod_http2 Race Condition",
+      "quelle": "Praetorian",
+      "datum": "2026-11-12T14:16:26.000Z",
+      "url": "https://www.praetorian.com/blog/cve-2026-119618/",
+      "bild": "/daten/feed/img/916fae35812183a8.webp",
+      "teaser": "Critical Apache HTTP Server Vulnerability: What Defenders Need to Know On November 11, 2026, the Apache Software Foundation disclosed CVE-2026-119618, a critical race condition in mod_http2, the module that provides…"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "Dangerous Device: Exploiting CVE-2026-31695 in the Linux Kernel via struct device",
+      "quelle": "Alexander Popov",
+      "datum": "2026-11-02T10:37:00.000Z",
+      "url": "https://a13xp0p0v.tech/2026/11/02/CVE-2026-31695.html",
+      "bild": "/daten/feed/cover-schwachstellen.svg",
+      "teaser": "Several months ago, I discovered and fixed an interesting Linux kernel vulnerability CVE-2026-31695, which was caused by a logical bug in network device management. This vulnerability had been present in the kernel…"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "The Last Proof of Human Craft: Forging a Microsoft Edge Full Chain with Logic Bugs Only!",
+      "quelle": "Orange Tsai",
+      "datum": "2026-10-28T04:58:51.000Z",
+      "url": "https://blog.orange.tw/posts/2026-10-the-last-proof-of-human-craft-browser-full-chain/",
+      "bild": "/daten/feed/img/6e075886d094c4d5.webp",
+      "teaser": "This is what I built for Pwn2Own Berlin 2026 — a completely handmade, logic-only Microsoft Edge Full Chain, with no memory corruption, and no AI at all! 🔥"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "From Virtual Share to Physical Shell: Leveraging Windows’ Inconsistent Access Control for LPE",
+      "quelle": "Exodus Intelligence",
+      "datum": "2026-07-27T15:02:32.000Z",
+      "url": "https://blog.exodusintel.com/2026/07/27/from-virtual-share-to-physical-shell-leveraging-windows-inconsistent-access-control-for-lpe/",
+      "bild": "/daten/feed/cover-schwachstellen.svg",
+      "teaser": "By Siddh Shah Overview This blog post describes exploiting two vulnerabilities patched in the Microsoft Windows December 2025 security updates. In the update, three CVEs were assigned to the vulnerable component, two…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-19T23:56:01.000Z",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "bild": "/daten/feed/img/d89e433cd95b15a4.jpg",
+      "teaser": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Quoting Maciej Cegłowski",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-19T21:53:24.000Z",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "quelle": "Interconnects (Nathan Lambert)",
+      "datum": "2026-12-19T14:24:43.000Z",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "bild": "/daten/feed/img/039afa9e3ed237a9.jpg",
+      "teaser": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-19T06:57:04.000Z",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "bild": "/daten/feed/img/353369ce6c69f186.png",
+      "teaser": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-18T15:00:10.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "bild": "/daten/feed/img/a967da1e232b52bf.jpg",
+      "teaser": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-18T12:02:23.000Z",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "bild": "/daten/feed/img/b40ab29ae16de528.jpg",
+      "teaser": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "AI Used to Recover Shredded Documents",
+      "quelle": "Schneier on Security",
+      "datum": "2026-12-18T12:01:55.000Z",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "quelle": "Hugging Face Blog",
+      "datum": "2026-12-18T05:00:13.000Z",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "bild": "/daten/feed/img/7d859b8e4ed3df61.jpg",
+      "teaser": ""
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "quelle": "Import AI (Jack Clark)",
+      "datum": "2026-12-07T14:02:45.000Z",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "bild": "/daten/feed/img/d5473e5c36511584.png",
+      "teaser": "Who decides about the moon?"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Disposable Tooling - Building LLM-Generated Mythic Agents from Prompt to Deployment",
+      "quelle": "xpnsec (Adam Chester)",
+      "datum": "2026-07-29T23:19:16.000Z",
+      "url": "https://blog.xpnsec.com/disposable-tooling/",
+      "bild": "/daten/feed/img/e593575529f68daf.webp",
+      "teaser": "In this post I walk through each major milestone that has been taken in my quest to explore building LLM-generated Mythic agents from prompt to deployment. Starting at the beginning, I’ll show what worked, what didn’t…"
+    }
+  ]
+}

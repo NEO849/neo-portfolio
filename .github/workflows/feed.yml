@@ -1,0 +1,62 @@
+# Live-Feed aktualisieren — baut public/daten/feed.json aus ÖFFENTLICHEN RSS-Quellen.
+#
+# Läuft alle 6 Stunden und manuell. Keine Secrets nötig; es werden ausschließlich
+# öffentliche Feeds und deren Vorschaubilder abgerufen (keine internen Systeme).
+#
+# Deploy-Hinweis: Das Deployment läuft hier über deploy-pages.yml (Wrangler → Cloudflare
+# Pages) und startet bei Push auf main. Ein Commit mit dem GITHUB_TOKEN löst KEINE weiteren
+# Workflows aus, daher stößt der letzte Schritt den Deploy explizit per workflow_dispatch an.
+# Wenn das Cloudflare-Pages-Projekt stattdessen direkt mit dem Repo verbunden ist,
+# deployt Cloudflare automatisch auf den Commit und der Schritt ist nur ein No-Op-Zusatz.
+
+name: Live-Feed aktualisieren
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write   # Commit von public/daten/feed*
+  actions: write    # Deploy-Workflow anstoßen
+
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Feed bauen
+        run: node tools/feed/build_feed.mjs
+
+      - name: Änderungen committen (nur bei Diff)
+        id: commit
+        run: |
+          git add -A public/daten/feed.json public/daten/feed
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Keine Änderung."
+          else
+            git config user.name "feed-bot"
+            git config user.email "feed-bot@users.noreply.github.com"
+            git commit -m "chore(feed): Live-Feed aktualisiert"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Deploy anstoßen
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-pages.yml --ref main

@@ -1,7 +1,7 @@
 // ═══════════════════════════════════════════════════════════════════
 // KONFIGURATION: Hauptnavigation (eine Quelle für Kopf, Mobil-Menü, Fuß)
 // Firmen-Logik: zuerst Leistungen und Belege, dann Technik und Firma.
-// Der Start-Link entfällt (das Logo führt zur Startseite). "Kontakt" ist
+// "Heimat" (/) ist der erste Eintrag (Willkommens-Bildschirm). "Kontakt" ist
 // als Handlungsaufruf markiert und wird im Kopf als Knopf dargestellt.
 // Pfade bleiben unverändert, damit bestehende Links und SEO erhalten bleiben.
 // ═══════════════════════════════════════════════════════════════════
@@ -14,6 +14,7 @@ export interface NavEintrag {
 }
 
 export const NAV_EINTRAEGE: NavEintrag[] = [
+  { pfad: "/",           label: "Heimat" },
   { pfad: "/ihr-nutzen",  label: "Leistung & Preise" },
   { pfad: "/security",    label: "Pentests" },
   { pfad: "/referenzen",  label: "Referenzen" },

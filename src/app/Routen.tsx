@@ -15,6 +15,7 @@ import { lazyMitNeuversuch } from "./chunkSelbstheilung";
 // Lazy-Imports: Jede Seite wird nur geladen wenn sie aufgerufen wird.
 // lazyMitNeuversuch verhält sich wie React.lazy(), heilt aber Stale-Chunks
 // nach einem Deploy automatisch (Retry → einmaliger Hard-Reload).
+const HeimatSeite     = lazyMitNeuversuch(() => import("../seiten/HeimatSeite"));
 const StartSeite      = lazyMitNeuversuch(() => import("../seiten/StartSeite"));
 const UeberMichSeite  = lazyMitNeuversuch(() => import("../seiten/UeberMichSeite"));
 const ProjekteSeite   = lazyMitNeuversuch(() => import("../seiten/ProjekteSeite"));
@@ -72,6 +73,7 @@ function ScrollZuTop() {
 function useRoutenVorladen() {
   useEffect(() => {
     const vorladen = () => {
+      void import("../seiten/HeimatSeite");
       void import("../seiten/UeberMichSeite");
       void import("../seiten/ProjekteSeite");
       void import("../seiten/SecuritySeite");
@@ -113,7 +115,8 @@ export function Routen() {
       */}
       <Suspense key={ort.pathname} fallback={<SeitenLadeindikator />}>
         <Routes location={ort}>
-          <Route path="/"              element={<StartSeite />} />
+          <Route path="/"              element={<HeimatSeite />} />
+          <Route path="/firmenauftritt" element={<StartSeite />} />
           <Route path="/ueber-mich"    element={<UeberMichSeite />} />
           <Route path="/projekte"      element={<ProjekteSeite />} />
           <Route path="/security"      element={<SecuritySeite />} />
