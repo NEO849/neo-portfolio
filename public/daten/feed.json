@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-20T17:25:02.021Z",
+  "erzeugt": "2026-12-20T21:44:48.094Z",
   "eintraege": [
     {
       "rubrik": "news",
@@ -345,12 +345,12 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "quelle": "Hugging Face Blog",
-      "datum": "2026-12-18T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "bild": "/daten/feed/img/faa6e1921a4b8098.png",
-      "teaser": ""
+      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "quelle": "Import AI (Jack Clark)",
+      "datum": "2026-12-07T14:02:45.000Z",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "bild": "/daten/feed/img/d5473e5c36511584.png",
+      "teaser": "Who decides about the moon?"
     },
     {
       "rubrik": "ki-durchbrueche",
@@ -358,7 +358,7 @@
       "quelle": "xpnsec (Adam Chester)",
       "datum": "2026-07-29T23:19:16.000Z",
       "url": "https://blog.xpnsec.com/disposable-tooling/",
-      "bild": "/daten/feed/img/e593575529f68daf.webp",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
       "teaser": "In this post I walk through each major milestone that has been taken in my quest to explore building LLM-generated Mythic agents from prompt to deployment. Starting at the beginning, I’ll show what worked, what didn’t…"
     }
   ]
