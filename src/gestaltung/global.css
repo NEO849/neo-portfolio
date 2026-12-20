@@ -3,6 +3,10 @@
 @tailwind utilities;
 
 /* ═══════════════ Globale Basis ═══════════════ */
+:root {
+  /* EIN zentraler Sektionsabstand (je Seite oben/unten): Lücke zwischen Sektionen = 2x Wert */
+  --abstand-sektion: clamp(2rem, 4vw, 3.5rem);
+}
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 88px; /* Offset für fixe NavBar (72px) + Luft */

@@ -31,8 +31,11 @@ interface Props {
 
 // Feld-Maße in Weltkoordinaten
 const RADIUS = 6; // Kuppel-Radius
-const KUPPEL_PUNKTE = 1500; // Partikel auf der Kuppelhülle
+const KUPPEL_PUNKTE = 2200; // Partikel auf der Kuppelhülle (dichter = präsenter)
 const IMPULS_ANZAHL = 28; // gleichzeitige Angreifer-Impulse
+// Die Kuppel sitzt bewusst rechts der Mitte, damit die Botschaft links frei liegt.
+const FELD_OFFSET_X = 2.8;
+const FELD_OFFSET_Y = -2.6;
 
 // Bernstein (#e0a65a) als normalisierte RGB-Komponenten für die Vertex-Farben
 const AMBER_R = 0.878;
@@ -225,11 +228,12 @@ function VerteidigungsSzene() {
   const normale = useMemo(() => new THREE.Vector3(), []);
 
   // Glühpuls an der Trefferstelle: Kuppel-Partikel im Umkreis aufhellen.
+  // Weiterer Radius (dp > 0.9) + höhere Kappe → der Einschlag flammt sichtbar auf.
   const trefferGluehen = (n: THREE.Vector3, staerke: number): void => {
     const { richtungen, flash } = bau;
     for (let j = 0; j < richtungen.length; j++) {
       const dp = richtungen[j].dot(n);
-      if (dp > 0.95) flash[j] = Math.min(1.6, flash[j] + ((dp - 0.95) / 0.05) * staerke);
+      if (dp > 0.9) flash[j] = Math.min(3.0, flash[j] + ((dp - 0.9) / 0.1) * staerke);
     }
   };
 
@@ -257,7 +261,7 @@ function VerteidigungsSzene() {
         normale.copy(imp.pos).normalize();
         imp.vel.reflect(normale).multiplyScalar(0.92);
         imp.abgelenkt = true;
-        trefferGluehen(normale, 1.0);
+        trefferGluehen(normale, 1.8);
       }
       if (dist > RADIUS * 2.4) neuBahn(imp);
       impulsPos[i * 3] = imp.pos.x;
@@ -266,11 +270,12 @@ function VerteidigungsSzene() {
     }
     impulsGeo.attributes.position.needsUpdate = true;
 
-    // Kuppel-Farben: Grundglut (atmend) + abklingende Treffer-Glut
+    // Kuppel-Farben: kräftige Grundglut (atmend) + abklingende Treffer-Glut.
+    // Grundglut ~0.9 → die Kuppel leuchtet jetzt satt, nicht nur angedeutet.
     const { farben, flash, kuppelGeo } = bau;
-    const grund = 0.3 + 0.05 * Math.sin(t * 0.5);
+    const grund = 0.9 + 0.1 * Math.sin(t * 0.5);
     for (let j = 0; j < flash.length; j++) {
-      flash[j] = Math.max(0, flash[j] - d * 1.5);
+      flash[j] = Math.max(0, flash[j] - d * 1.8);
       const helligkeit = grund + flash[j];
       farben[j * 3] = AMBER_R * helligkeit;
       farben[j * 3 + 1] = AMBER_G * helligkeit;
@@ -280,46 +285,76 @@ function VerteidigungsSzene() {
   });
 
   return (
-    <group ref={feldRef} position={[0, -2.6, 0]}>
-      {/* Struktur-Bögen der Kuppel — sehr dezent */}
-      <lineSegments geometry={bau.arcGeo}>
-        <lineBasicMaterial color="#865923" transparent opacity={0.16} toneMapped={false} />
-      </lineSegments>
+    // Äußere Gruppe = feste Position (rechts der Mitte). Innere Gruppe atmet
+    // und dreht sanft — so bleibt die Drehung auf die Kuppel zentriert.
+    <group position={[FELD_OFFSET_X, FELD_OFFSET_Y, 0]}>
+      <group ref={feldRef}>
+        {/* Weicher Kern-/Zentralglow: die "satt glühende Kugel" hinter dem Schild.
+            Zwei additive Sprites (breiter Halo + heller Kern) → Bloom greift hier
+            am stärksten und gibt dem Hero sein präsentes Leucht-Zentrum. */}
+        <sprite position={[0, RADIUS * 0.44, 0]} scale={[RADIUS * 3.1, RADIUS * 3.1, 1]}>
+          <spriteMaterial
+            map={bau.textur}
+            color="#e0a65a"
+            transparent
+            opacity={0.42}
+            depthWrite={false}
+            toneMapped={false}
+            blending={THREE.AdditiveBlending}
+          />
+        </sprite>
+        <sprite position={[0, RADIUS * 0.44, 0]} scale={[RADIUS * 1.35, RADIUS * 1.35, 1]}>
+          <spriteMaterial
+            map={bau.textur}
+            color="#f3e2c8"
+            transparent
+            opacity={0.6}
+            depthWrite={false}
+            toneMapped={false}
+            blending={THREE.AdditiveBlending}
+          />
+        </sprite>
 
-      {/* Silhouette (Dächer + Burg-Andeutung) als Horizontlinie */}
-      <lineSegments geometry={bau.silGeo}>
-        <lineBasicMaterial color="#c98b3c" transparent opacity={0.5} toneMapped={false} />
-      </lineSegments>
+        {/* Struktur-Bögen der Kuppel — der "Schild" liest jetzt klar als Kuppel */}
+        <lineSegments geometry={bau.arcGeo}>
+          <lineBasicMaterial color="#c98b3c" transparent opacity={0.32} toneMapped={false} />
+        </lineSegments>
 
-      {/* Schutz-Kuppel aus glühenden Datenpartikeln */}
-      <points geometry={bau.kuppelGeo}>
-        <pointsMaterial
-          size={0.09}
-          map={bau.textur}
-          vertexColors
-          transparent
-          opacity={0.95}
-          sizeAttenuation
-          depthWrite={false}
-          toneMapped={false}
-          blending={THREE.AdditiveBlending}
-        />
-      </points>
+        {/* Silhouette (Dächer + Burg-Andeutung) als Horizontlinie */}
+        <lineSegments geometry={bau.silGeo}>
+          <lineBasicMaterial color="#e0a65a" transparent opacity={0.65} toneMapped={false} />
+        </lineSegments>
 
-      {/* Angreifer-Impulse — hell, glühend */}
-      <points geometry={bau.impulsGeo}>
-        <pointsMaterial
-          color="#ecc489"
-          size={0.17}
-          map={bau.textur}
-          transparent
-          opacity={0.95}
-          sizeAttenuation
-          depthWrite={false}
-          toneMapped={false}
-          blending={THREE.AdditiveBlending}
-        />
-      </points>
+        {/* Schutz-Kuppel aus glühenden Datenpartikeln */}
+        <points geometry={bau.kuppelGeo}>
+          <pointsMaterial
+            size={0.13}
+            map={bau.textur}
+            vertexColors
+            transparent
+            opacity={1}
+            sizeAttenuation
+            depthWrite={false}
+            toneMapped={false}
+            blending={THREE.AdditiveBlending}
+          />
+        </points>
+
+        {/* Angreifer-Impulse — hell, glühend */}
+        <points geometry={bau.impulsGeo}>
+          <pointsMaterial
+            color="#f3e2c8"
+            size={0.22}
+            map={bau.textur}
+            transparent
+            opacity={1}
+            sizeAttenuation
+            depthWrite={false}
+            toneMapped={false}
+            blending={THREE.AdditiveBlending}
+          />
+        </points>
+      </group>
     </group>
   );
 }
@@ -348,30 +383,51 @@ function StatischesFeld({ klassen, bewegt }: { klassen: string; bewegt: boolean 
 
   return (
     <div className={`${klassen} overflow-hidden bg-grund-950`} aria-hidden>
+      {/* Weicher Kern-/Zentralglow in mehreren Lagen = die "glühende Kugel".
+          Pulsiert sanft (nur bei erlaubter Bewegung), sonst ruhiges Standbild. */}
       <div
-        className={`absolute left-1/2 bottom-[14%] -translate-x-1/2 w-[65%] aspect-square rounded-full blur-3xl bg-akzent-500/10 ${
+        className={`absolute left-1/2 bottom-[16%] -translate-x-1/2 w-[80%] aspect-square rounded-full blur-[90px] bg-akzent-500/25 ${
           bewegt ? "animate-puls-langsam" : ""
         }`}
+      />
+      <div
+        className={`absolute left-1/2 bottom-[22%] -translate-x-1/2 w-[46%] aspect-square rounded-full blur-[60px] bg-akzent-300/30 ${
+          bewegt ? "animate-puls-langsam" : ""
+        }`}
+        style={{ animationDelay: "1.3s" }}
       />
       <svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full">
         <defs>
           <linearGradient id="hs-kuppel" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#f3e2c8" stopOpacity="0.9" />
-            <stop offset="100%" stopColor="#c98b3c" stopOpacity="0.15" />
+            <stop offset="0%" stopColor="#f3e2c8" stopOpacity="1" />
+            <stop offset="100%" stopColor="#c98b3c" stopOpacity="0.25" />
           </linearGradient>
+          <radialGradient id="hs-kern" cx="50%" cy="100%" r="75%">
+            <stop offset="0%" stopColor="#f3e2c8" stopOpacity="0.55" />
+            <stop offset="45%" stopColor="#e0a65a" stopOpacity="0.22" />
+            <stop offset="100%" stopColor="#e0a65a" stopOpacity="0" />
+          </radialGradient>
+          <filter id="hs-glow" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="3.2" />
+          </filter>
         </defs>
-        <path
-          d={`M${cx - r},${cy} A${r},${r} 0 0 1 ${cx + r},${cy}`}
-          fill="none"
-          stroke="url(#hs-kuppel)"
-          strokeWidth="1.5"
-        />
-        <g fill="#ecc489">
+        {/* Kern-Glühfläche direkt in der Kuppelmitte */}
+        <circle cx={cx} cy={cy} r={r * 0.9} fill="url(#hs-kern)" />
+        {/* Kuppelbogen doppelt: weicher Glührand + scharfe Linie */}
+        <path d={`M${cx - r},${cy} A${r},${r} 0 0 1 ${cx + r},${cy}`} fill="none" stroke="url(#hs-kuppel)" strokeWidth="5" opacity="0.5" filter="url(#hs-glow)" />
+        <path d={`M${cx - r},${cy} A${r},${r} 0 0 1 ${cx + r},${cy}`} fill="none" stroke="url(#hs-kuppel)" strokeWidth="2" />
+        {/* Kuppel-Partikel mit weichem Schein darunter */}
+        <g fill="#f3e2c8" filter="url(#hs-glow)" opacity="0.8">
           {punkte.map((p, i) => (
-            <circle key={i} cx={p.x} cy={p.y} r={i % 3 === 0 ? 2.1 : 1.3} opacity={0.75} />
+            <circle key={`g${i}`} cx={p.x} cy={p.y} r={i % 3 === 0 ? 3.4 : 2.2} />
           ))}
         </g>
-        <polyline points={sil.join(" ")} fill="none" stroke="#c98b3c" strokeWidth="1.5" opacity="0.6" />
+        <g fill="#f3e2c8">
+          {punkte.map((p, i) => (
+            <circle key={i} cx={p.x} cy={p.y} r={i % 3 === 0 ? 2.4 : 1.5} opacity={0.95} />
+          ))}
+        </g>
+        <polyline points={sil.join(" ")} fill="none" stroke="#e0a65a" strokeWidth="2" opacity="0.75" />
       </svg>
     </div>
   );
@@ -394,17 +450,18 @@ export default function HeimatSignatur({ klassen = "" }: Props) {
         <Canvas
           dpr={[1, 1.75]}
           gl={{ alpha: true, antialias: true, powerPreference: "high-performance", failIfMajorPerformanceCaveat: false }}
-          camera={{ position: [0, 0.6, 16], fov: 46 }}
+          camera={{ position: [0, 0.8, 14.5], fov: 46 }}
           frameloop="always"
           style={{ background: "transparent" }}
         >
-          <fog attach="fog" args={["#0d0c0b", 12, 34]} />
+          <fog attach="fog" args={["#0d0c0b", 18, 40]} />
           <Suspense fallback={null}>
             <VerteidigungsSzene />
           </Suspense>
-          {/* Bloom: nur die hellen Treffer-Glut und die Kuppel glühen auf */}
+          {/* Bloom: niedrigere Schwelle + höhere Intensität → die ganze Kuppel
+              glüht satt, Treffer flammen hell auf (geschmackvoll, kein Neon). */}
           <EffectComposer enableNormalPass={false}>
-            <Bloom luminanceThreshold={0.55} luminanceSmoothing={0.3} intensity={0.9} radius={0.72} mipmapBlur />
+            <Bloom luminanceThreshold={0.38} luminanceSmoothing={0.2} intensity={1.25} radius={0.85} mipmapBlur />
           </EffectComposer>
         </Canvas>
       </div>

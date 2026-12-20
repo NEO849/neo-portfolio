@@ -22,14 +22,15 @@ const einblenden = (verzoegerung: number) => ({
 
 export default function HeimatHeroView() {
   return (
-    <section id="heimat" className="relative min-h-[100svh] flex items-center overflow-hidden pt-24 pb-20">
+    <section id="heimat" className="relative min-h-[100svh] flex items-center overflow-hidden pt-20 pb-12">
       <div aria-hidden className="absolute inset-0 pointer-events-none">
         <Suspense fallback={null}>
           <HeimatSignatur klassen="absolute inset-0" />
         </Suspense>
-        {/* Lesbarkeit: Text links, Bühne rechts frei */}
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(13,12,11,0.92)_0%,rgba(13,12,11,0.7)_38%,rgba(13,12,11,0.15)_70%,rgba(13,12,11,0)_100%)] max-md:bg-[linear-gradient(180deg,rgba(13,12,11,0.6)_0%,rgba(13,12,11,0.9)_100%)]" />
-        <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-grund-950 to-transparent" />
+        {/* Lesbarkeit: Text links stark abgedunkelt, die leuchtende Kuppel-Masse
+            rechts (ab ~56 %) bleibt frei und präsent — KEIN Dunkel über dem Visual. */}
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(13,12,11,0.94)_0%,rgba(13,12,11,0.82)_32%,rgba(13,12,11,0.3)_56%,rgba(13,12,11,0)_74%)] max-md:bg-[linear-gradient(180deg,rgba(13,12,11,0.5)_0%,rgba(13,12,11,0.88)_100%)]" />
+        <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-grund-950 to-transparent" />
       </div>
 
       <div className="relative z-10 w-full max-w-6xl mx-auto px-6">

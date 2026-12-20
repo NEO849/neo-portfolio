@@ -20,7 +20,7 @@ const STATIONEN: ReadonlyArray<string> = [
 
 export default function UeberDieSchulterView() {
   return (
-    <section id="ueber-die-schulter" className="py-20 px-6 max-w-6xl mx-auto grid md:grid-cols-[1fr_1fr] gap-12 md:gap-20 border-t border-white/[0.08]">
+    <section id="ueber-die-schulter" className="py-[var(--abstand-sektion)] px-6 max-w-6xl mx-auto grid md:grid-cols-[1fr_1fr] gap-12 md:gap-20 border-t border-white/[0.08]">
       <motion.div variants={EINBLENDEN} initial="versteckt" whileInView="sichtbar" viewport={{ once: true, margin: "-70px" }}>
         <p className="font-mono text-xs uppercase tracking-[0.2em] text-akzent-400 mb-4">Über die Schulter geschaut</p>
         <GlanzTitel klassen="font-display font-bold text-2xl md:text-[2rem] tracking-[-0.02em] leading-tight mb-6" kinder="25 Jahre in der Elektronik, von der Pike auf gelernt." />

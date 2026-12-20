@@ -14,7 +14,7 @@ const SOZIALE_LINKS = [
 
 export function Fusszeile() {
   return (
-    <footer className="border-t border-white/[0.06] mt-8">
+    <footer className="border-t border-white/[0.06]">
       <div className="max-w-6xl mx-auto px-6 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
 
@@ -91,7 +91,6 @@ export function Fusszeile() {
         <div className="pt-8 border-t border-white/[0.05] flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-white/55 font-mono">
             <span className="text-akzent-400">© {aktuellesJahr()} {PERSOENLICH.firma}</span>
-            {" · Inhaber "}{PERSOENLICH.name}
           </p>
           <p className="text-xs text-white/60 font-mono flex items-center gap-3">
             <Link to="/impressum" className="hover:text-akzent-400 transition-colors">Impressum</Link>
