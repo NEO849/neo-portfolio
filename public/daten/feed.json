@@ -1,6 +1,24 @@
 {
-  "erzeugt": "2026-12-21T05:51:42.994Z",
+  "erzeugt": "2026-12-21T15:43:04.814Z",
   "eintraege": [
+    {
+      "rubrik": "news",
+      "titel": "Single-Sign-on-System Keycloak: Lücke ermöglicht Kontoübernahme",
+      "quelle": "heise Security",
+      "datum": "2026-12-21T12:57:00.000Z",
+      "url": "https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html",
+      "bild": "/daten/feed/img/3d3c7210d1e6d417.jpg",
+      "teaser": "In Keycloak klafft eine kritische Lücke, die Angreifern aus dem Netz die Übernahme von Konten ermöglicht. Ein Update ist verfügbar."
+    },
+    {
+      "rubrik": "news",
+      "titel": "Meta Spies on Muse Conversations",
+      "quelle": "Schneier on Security",
+      "datum": "2026-12-21T12:02:10.000Z",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "bild": "/daten/feed/cover-news.svg",
+      "teaser": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that…"
+    },
     {
       "rubrik": "news",
       "titel": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
@@ -30,30 +48,12 @@
     },
     {
       "rubrik": "news",
-      "titel": "Quishing per Einschreiben: Betrüger verschicken gefälschte Bank-Schreiben",
-      "quelle": "heise Security",
-      "datum": "2026-12-18T16:32:00.000Z",
-      "url": "https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html",
-      "bild": "/daten/feed/img/1360d51d121e2f65.jpg",
-      "teaser": "Kriminelle verschicken erneut gefälschte Briefe im Namen der apoBank, sogar als Einschreiben und mit anderen Maschen. Aber auch andere Banken sind betroffen."
-    },
-    {
-      "rubrik": "news",
       "titel": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
       "quelle": "The Hacker News",
       "datum": "2026-12-17T19:48:21.000Z",
       "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
       "bild": "/daten/feed/img/f5a824a24f0c2b0d.jpg",
       "teaser": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js…"
-    },
-    {
-      "rubrik": "news",
-      "titel": "New Cryptanalytic Results Against ECC",
-      "quelle": "Schneier on Security",
-      "datum": "2026-12-17T12:06:30.000Z",
-      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-      "bild": "/daten/feed/cover-news.svg",
-      "teaser": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas…"
     },
     {
       "rubrik": "news",
@@ -93,48 +93,48 @@
     },
     {
       "rubrik": "angriffe",
-      "titel": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "titel": "Coinbase data breach exposes customer KYC verification information",
       "quelle": "BleepingComputer",
-      "datum": "2026-12-21T03:53:54.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-      "bild": "/daten/feed/img/ef0b1ba09c92677f.jpg",
-      "teaser": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords…"
+      "datum": "2026-12-21T15:26:55.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "bild": "/daten/feed/img/975cc5a3faadb485.jpg",
+      "teaser": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification…"
     },
     {
       "rubrik": "angriffe",
-      "titel": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-20T15:26:44.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-      "bild": "/daten/feed/img/a3a01b6e1be067e3.jpg",
-      "teaser": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Österreich: Verfassungsgerichtshof kippt den Bundestrojaner",
-      "quelle": "heise Security",
-      "datum": "2026-12-20T14:19:00.000Z",
-      "url": "https://www.heise.de/news/Oesterreich-Verfassungsgerichtshof-kippt-den-Bundestrojaner-11567252.html",
-      "bild": "/daten/feed/img/6ed03189414898be.jpg",
-      "teaser": "Der Verfassungsgerichtshof in Wien hebt die Messenger-Überwachung auf. Ein Einsatz staatlicher Malware bleibt prinzipiell möglich, aber nur in engen Grenzen."
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Hugendubel und ebook.de erneut von Cyberangriff betroffen",
-      "quelle": "heise Security",
-      "datum": "2026-12-20T12:29:00.000Z",
-      "url": "https://www.heise.de/news/Hugendubel-und-ebook-de-erneut-von-Cyberangriff-betroffen-11567198.html",
-      "bild": "/daten/feed/img/b300b8625952796c.png",
-      "teaser": "Nach einer Attacke sind die Shops von Hugendubel und ebook.de vorerst nicht erreichbar. Schon im November gab es einen ähnlichen Vorfall."
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "titel": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
       "quelle": "The Hacker News",
-      "datum": "2026-12-19T06:49:06.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "bild": "/daten/feed/img/0fa2550e721ae62f.jpg",
-      "teaser": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known…"
+      "datum": "2026-12-21T15:10:41.000Z",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "bild": "/daten/feed/img/5beb49116870d745.jpg",
+      "teaser": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-21T15:01:11.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "bild": "/daten/feed/img/7b42ac5d2349ce5d.jpg",
+      "teaser": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-21T12:29:54.000Z",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "bild": "/daten/feed/img/56fe7e017d0f8f93.jpg",
+      "teaser": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments",
+      "quelle": "heise Security",
+      "datum": "2026-12-21T12:08:00.000Z",
+      "url": "https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html",
+      "bild": "/daten/feed/img/95167b4f2444a56e.jpg",
+      "teaser": "Cyberkriminelle haben Daten von IKEA, mydealz, Yodeck, Eurostar und Native Instruments abgezogen. Teils gelang das durch Einbrüche bei Dienstleistern."
     },
     {
       "rubrik": "angriffe",
@@ -183,6 +183,15 @@
     },
     {
       "rubrik": "schwachstellen",
+      "titel": "Angriffe auf Schwachstellen in Mitel MiCollab und Acronis Backup",
+      "quelle": "heise Security",
+      "datum": "2026-12-21T07:51:00.000Z",
+      "url": "https://www.heise.de/news/Angriffe-auf-Schwachstellen-in-Mitel-MiCollab-und-Acronis-Backup-11567506.html",
+      "bild": "/daten/feed/img/32493c2d5e003429.jpg",
+      "teaser": "Weitere Sicherheitslecks werden im Internet attackiert. Acht davon stecken in Mitels Kommunikationssoftware, zwei im Backup-Plug-in von Acronis."
+    },
+    {
+      "rubrik": "schwachstellen",
       "titel": "Node.js 26.15.1 wird zum kritischen Sicherheitsupdate",
       "quelle": "heise Security",
       "datum": "2026-12-19T12:51:00.000Z",
@@ -198,15 +207,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
       "bild": "/daten/feed/img/f78e79f15365a5fc.jpg",
       "teaser": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "Viele Lücken, erste Exploits: Apple-Nutzer sollten dringend patchen",
-      "quelle": "heise Security",
-      "datum": "2026-12-18T17:50:00.000Z",
-      "url": "https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html",
-      "bild": "/daten/feed/img/91d210d36bd2e0cf.jpg",
-      "teaser": "Ob iPhone, Mac oder iPad: Nutzer sollten Geräte unbedingt auf 27.3 bringen. Für ältere Systeme fehlen teils Patches, auf iOS lauert trotz Update ein Zero-Day."
     },
     {
       "rubrik": "schwachstellen",
@@ -273,6 +273,24 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-21T12:21:36.000Z",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "bild": "/daten/feed/img/88617c38e35dbe55.jpg",
+      "teaser": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Your Post-Quantum Migration Needs Five Deadlines",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-21T11:30:00.000Z",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "bild": "/daten/feed/img/057d5c625c237347.jpg",
+      "teaser": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "The Web Component (Datasette Advent Day 20)",
       "quelle": "Simon Willison",
       "datum": "2026-12-20T22:50:17.000Z",
@@ -300,30 +318,12 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-19T06:57:04.000Z",
-      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-      "bild": "/daten/feed/img/353369ce6c69f186.png",
-      "teaser": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "Chatbots Are Your Frontline and Your Biggest Risk",
       "quelle": "BleepingComputer",
       "datum": "2026-12-18T15:00:10.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
       "bild": "/daten/feed/img/a967da1e232b52bf.jpg",
       "teaser": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-18T12:02:23.000Z",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "bild": "/daten/feed/img/b40ab29ae16de528.jpg",
-      "teaser": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers…"
     },
     {
       "rubrik": "ki-durchbrueche",
