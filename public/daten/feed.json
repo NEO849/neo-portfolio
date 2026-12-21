@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-20T21:44:48.094Z",
+  "erzeugt": "2026-12-21T05:51:42.994Z",
   "eintraege": [
     {
       "rubrik": "news",
@@ -93,6 +93,15 @@
     },
     {
       "rubrik": "angriffe",
+      "titel": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-21T03:53:54.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "bild": "/daten/feed/img/ef0b1ba09c92677f.jpg",
+      "teaser": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords…"
+    },
+    {
+      "rubrik": "angriffe",
       "titel": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
       "quelle": "BleepingComputer",
       "datum": "2026-12-20T15:26:44.000Z",
@@ -117,15 +126,6 @@
       "url": "https://www.heise.de/news/Hugendubel-und-ebook-de-erneut-von-Cyberangriff-betroffen-11567198.html",
       "bild": "/daten/feed/img/b300b8625952796c.png",
       "teaser": "Nach einer Attacke sind die Shops von Hugendubel und ebook.de vorerst nicht erreichbar. Schon im November gab es einen ähnlichen Vorfall."
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-19T15:26:32.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "bild": "/daten/feed/img/0eeaaf283c755f9d.jpg",
-      "teaser": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's…"
     },
     {
       "rubrik": "angriffe",
@@ -273,21 +273,21 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "The Web Component (Datasette Advent Day 20)",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-20T22:50:17.000Z",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "bild": "/daten/feed/img/237d49fca2107987.jpg",
+      "teaser": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
       "quelle": "Simon Willison",
       "datum": "2026-12-19T23:56:01.000Z",
       "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
       "bild": "/daten/feed/img/d89e433cd95b15a4.jpg",
       "teaser": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Quoting Maciej Cegłowski",
-      "quelle": "Simon Willison",
-      "datum": "2026-12-19T21:53:24.000Z",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely…"
     },
     {
       "rubrik": "ki-durchbrueche",
@@ -345,12 +345,12 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "quelle": "Import AI (Jack Clark)",
-      "datum": "2026-12-07T14:02:45.000Z",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "bild": "/daten/feed/img/d5473e5c36511584.png",
-      "teaser": "Who decides about the moon?"
+      "titel": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "quelle": "Hugging Face Blog",
+      "datum": "2026-12-18T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "bild": "/daten/feed/img/faa6e1921a4b8098.png",
+      "teaser": ""
     },
     {
       "rubrik": "ki-durchbrueche",
