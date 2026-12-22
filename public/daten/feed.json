@@ -1,14 +1,23 @@
 {
-  "erzeugt": "2026-12-22T14:18:10.331Z",
+  "erzeugt": "2026-12-22T23:16:19.599Z",
   "eintraege": [
     {
       "rubrik": "news",
-      "titel": "Samba: Passworthashes durch kritische Lücke abgreifbar",
+      "titel": "Doxxing fast aller Journalisten Frankreichs, zurück bis 1945",
       "quelle": "heise Security",
-      "datum": "2026-12-22T08:05:00.000Z",
-      "url": "https://www.heise.de/news/Samba-Passworthashes-durch-kritische-Luecke-abgreifbar-11569004.html",
-      "bild": "/daten/feed/img/26772efd72662084.png",
-      "teaser": "Samba-Updates schließen unter anderem eine kritische Lücke in dem Netzwerkserver, durch die Passworthashes entfleuchen können."
+      "datum": "2026-12-22T22:18:00.000Z",
+      "url": "https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html",
+      "bild": "/daten/feed/img/8be29d6a7d4286e9.jpg",
+      "teaser": "„Ich mag Journalisten nicht”, begründet der Täter das umfassende Doxxing französischer Journalisten, samt Pseudonymen, Adressen und Ausweisfotos."
+    },
+    {
+      "rubrik": "news",
+      "titel": "Digitale Brieftasche: BSI gibt grünes Licht für d-you – allerdings mit Auflagen",
+      "quelle": "heise Security",
+      "datum": "2026-12-22T16:31:00.000Z",
+      "url": "https://www.heise.de/news/Digitale-Brieftasche-BSI-gibt-gruenes-Licht-fuer-d-you-allerdings-mit-Auflagen-11569793.html",
+      "bild": "/daten/feed/img/c17f2b881f468eca.jpg",
+      "teaser": "Deutschlands IT-Sicherheitsbehörde hat keine Einwände gegen den Start von d-you am 2. Januar. Das gilt aber unter Bedingungen und nicht für alle Szenarien."
     },
     {
       "rubrik": "news",
@@ -18,15 +27,6 @@
       "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
       "bild": "/daten/feed/img/42a83faad576e7a2.jpg",
       "teaser": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December…"
-    },
-    {
-      "rubrik": "news",
-      "titel": "Shinyhunters soll Mord an Sicherheitsforscher beauftragt haben",
-      "quelle": "heise Security",
-      "datum": "2026-12-22T04:40:00.000Z",
-      "url": "https://www.heise.de/news/Shinyhunters-soll-Mord-an-Sicherheitsforscher-beauftragt-haben-11568896.html",
-      "bild": "/daten/feed/img/67d32f7fe2587784.jpg",
-      "teaser": "Ein niederländischer IT-Verbrecher soll aus dem Gefängnis heraus zwei Morde in Auftrag gegeben haben. Ein Ziel war ein ehemaliger Googler."
     },
     {
       "rubrik": "news",
@@ -93,48 +93,48 @@
     },
     {
       "rubrik": "angriffe",
-      "titel": "Archetyp dark web marketplace admin gets nine years in prison",
+      "titel": "Insurance giant Sompo warns of breach exposing 27.6 million records",
       "quelle": "BleepingComputer",
-      "datum": "2026-12-22T12:17:34.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "bild": "/daten/feed/img/8dae03e8e6e4ee82.jpg",
-      "teaser": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]"
+      "datum": "2026-12-22T22:32:06.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "bild": "/daten/feed/img/6cf82e7c186c040f.jpg",
+      "teaser": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]"
     },
     {
       "rubrik": "angriffe",
-      "titel": "Escaping the Lean web editor's sandbox",
-      "quelle": "Trail of Bits",
-      "datum": "2026-12-22T12:00:00.000Z",
-      "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
-      "bild": "/daten/feed/img/77019e8e17cca5f4.webp",
-      "teaser": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "titel": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
       "quelle": "BleepingComputer",
-      "datum": "2026-12-22T11:11:31.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "bild": "/daten/feed/img/ceaa5e9a98978214.jpg",
-      "teaser": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]"
+      "datum": "2026-12-22T21:25:12.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "bild": "/daten/feed/img/c1ede484613b869d.jpg",
+      "teaser": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]"
     },
     {
       "rubrik": "angriffe",
-      "titel": "Ivanti stoppt IT-Service-Management-Cloud nach Cybervorfall",
-      "quelle": "heise Security",
-      "datum": "2026-12-22T07:47:00.000Z",
-      "url": "https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html",
-      "bild": "/daten/feed/img/6e7c8836902ed220.jpg",
-      "teaser": "Um die Folgen eines Cyberangriffs einzudämmen, hat Ivanti die IT-Service-Management-Cloud offline genommen. Admins müssen ran."
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "titel": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
       "quelle": "The Hacker News",
-      "datum": "2026-12-22T02:28:11.000Z",
-      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "bild": "/daten/feed/img/666985459f68f9d3.jpg",
-      "teaser": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19…"
+      "datum": "2026-12-22T17:42:41.000Z",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "bild": "/daten/feed/img/b28d6e43bc409ea8.jpg",
+      "teaser": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-22T17:31:20.000Z",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "bild": "/daten/feed/img/16e382235dd7537c.jpg",
+      "teaser": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Afterbuy nach Cyberangriff: Neustart im Weihnachtsgeschäft",
+      "quelle": "heise Security",
+      "datum": "2026-12-22T17:07:00.000Z",
+      "url": "https://www.heise.de/news/Afterbuy-nach-Cyberangriff-Neustart-im-Weihnachtsgeschaeft-11569823.html",
+      "bild": "/daten/feed/img/2722c9e355e7113b.png",
+      "teaser": "Ein Cyberangriff legte die E-Commerce-Plattform Afterbuy lahm. Zudem kam es zum Datenabfluss bei zahlreichen Kunden."
     },
     {
       "rubrik": "angriffe",
@@ -219,12 +219,12 @@
     },
     {
       "rubrik": "schwachstellen",
-      "titel": "LinkPi ENC1: You're live... as root",
+      "titel": "Analysis of a proprietary mesh network protocol",
       "quelle": "Quarkslab",
-      "datum": "2026-12-16T23:00:00.000Z",
-      "url": "https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html",
-      "bild": "/daten/feed/img/e17ad67ce089caee.png",
-      "teaser": "Compact video encoders are everywhere. Churches, classrooms, conference rooms, live events and so on. They sit on the network, take a signal and push it to RTMP, SRT, NDI or HLS servers, and nobody really thinks about…"
+      "datum": "2026-12-21T23:00:00.000Z",
+      "url": "https://blog.quarkslab.com/analysis-of-a-proprietary-mesh-network-protocol.html",
+      "bild": "/daten/feed/img/58593a8b74bbfc80.jpg",
+      "teaser": "Telink Mesh, a proprietary mesh network protocol used by IoT vendors, was reverse-engineered through radio and firmware analysis. The research uncovered several vulnerabilities: a crackable encryption key, insecure OTA…"
     },
     {
       "rubrik": "schwachstellen",
@@ -270,6 +270,24 @@
       "url": "https://blog.exodusintel.com/2026/07/27/from-virtual-share-to-physical-shell-leveraging-windows-inconsistent-access-control-for-lpe/",
       "bild": "/daten/feed/cover-schwachstellen.svg",
       "teaser": "By Siddh Shah Overview This blog post describes exploiting two vulnerabilities patched in the Microsoft Windows December 2025 security updates. In the update, three CVEs were assigned to the vulnerable component, two…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "German police investigate teen behind AI-built Prime Market drug platform",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-22T18:50:58.000Z",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "bild": "/daten/feed/img/e0610a02e83617b6.jpg",
+      "teaser": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-22T16:32:08.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "bild": "/daten/feed/img/affb25831d2b5252.jpg",
+      "teaser": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox…"
     },
     {
       "rubrik": "ki-durchbrueche",
@@ -324,24 +342,6 @@
       "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
       "bild": "/daten/feed/cover-ki-durchbrueche.svg",
       "teaser": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max)…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "quelle": "Simon Willison",
-      "datum": "2026-12-21T23:47:39.000Z",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "bild": "/daten/feed/img/0b9c6a6ccdfe5b9e.webp",
-      "teaser": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-21T21:02:55.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "bild": "/daten/feed/img/b36442116ee6afac.jpg",
-      "teaser": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]"
     },
     {
       "rubrik": "ki-durchbrueche",
