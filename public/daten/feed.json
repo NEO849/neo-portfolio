@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-23T14:01:13.612Z",
+  "erzeugt": "2026-12-23T23:12:22.780Z",
   "eintraege": [
     {
       "rubrik": "news",
@@ -93,39 +93,39 @@
     },
     {
       "rubrik": "angriffe",
-      "titel": "Game marketplace itch.io discloses data breach affecting early users",
+      "titel": "Casio says Yotpo breach exposed 1.35 million customer records",
       "quelle": "BleepingComputer",
-      "datum": "2026-12-23T13:54:39.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "bild": "/daten/feed/img/41380cc97092cd02.jpg",
-      "teaser": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]"
+      "datum": "2026-12-23T20:56:29.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "bild": "/daten/feed/img/1734debd9535dfe4.jpg",
+      "teaser": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]"
     },
     {
       "rubrik": "angriffe",
-      "titel": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-23T12:09:21.000Z",
-      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "bild": "/daten/feed/img/a6b92008b5481365.jpg",
-      "teaser": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-23T11:41:17.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "bild": "/daten/feed/img/9931e14da2d5ea01.jpg",
-      "teaser": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Financial services giant Voya discloses data breach affecting advisors",
+      "titel": "Australian agencies pause online services over holidays to thwart hackers",
       "quelle": "BleepingComputer",
-      "datum": "2026-12-23T10:40:05.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "bild": "/daten/feed/img/f769a3b815635600.jpg",
-      "teaser": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]"
+      "datum": "2026-12-23T20:19:22.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "bild": "/daten/feed/img/7411f68af2193d40.jpg",
+      "teaser": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-23T16:50:51.000Z",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "bild": "/daten/feed/img/1d577563b48f0c56.jpg",
+      "teaser": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-23T15:29:06.000Z",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "bild": "/daten/feed/img/e61d0878ec893be4.jpg",
+      "teaser": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download…"
     },
     {
       "rubrik": "angriffe",
@@ -183,12 +183,21 @@
     },
     {
       "rubrik": "schwachstellen",
-      "titel": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "titel": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
       "quelle": "The Hacker News",
-      "datum": "2026-12-23T12:16:48.000Z",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "bild": "/daten/feed/img/e1b80ea1512e129b.jpg",
-      "teaser": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user…"
+      "datum": "2026-12-23T19:36:16.000Z",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "bild": "/daten/feed/img/8288796a133adfb4.jpg",
+      "teaser": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October…"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-23T16:09:00.000Z",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "bild": "/daten/feed/img/19e1bdc350d281ea.jpg",
+      "teaser": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed…"
     },
     {
       "rubrik": "schwachstellen",
@@ -207,15 +216,6 @@
       "url": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html",
       "bild": "/daten/feed/img/68ca304a19faa12c.jpg",
       "teaser": "Die Smart-Home-Geräte von Govee erfreuen sich großer Beliebtheit. Wegen eines hartkodierten Schlüssels waren alle Nutzerkonten gefährdet."
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-22T10:05:05.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "bild": "/daten/feed/img/517ae4d482212afd.jpg",
-      "teaser": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]"
     },
     {
       "rubrik": "schwachstellen",
@@ -273,6 +273,15 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-23T15:00:10.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "bild": "/daten/feed/img/589c5f271ef259bc.jpg",
+      "teaser": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Anthropic’s Offer to Fund Biology Research",
       "quelle": "Schneier on Security",
       "datum": "2026-12-23T12:01:00.000Z",
@@ -318,15 +327,6 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-22T16:32:08.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "bild": "/daten/feed/img/affb25831d2b5252.jpg",
-      "teaser": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "XSS golfing with AI",
       "quelle": "PortSwigger Research",
       "datum": "2026-12-22T13:55:03.000Z",
@@ -336,21 +336,21 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-22T12:01:04.000Z",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "bild": "/daten/feed/img/7240ce8e2ef7c045.jpg",
-      "teaser": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "quelle": "Interconnects (Nathan Lambert)",
       "datum": "2026-12-19T14:24:43.000Z",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "bild": "/daten/feed/img/039afa9e3ed237a9.jpg",
       "teaser": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "quelle": "Import AI (Jack Clark)",
+      "datum": "2026-12-07T14:02:45.000Z",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "bild": "/daten/feed/img/d5473e5c36511584.png",
+      "teaser": "Who decides about the moon?"
     },
     {
       "rubrik": "ki-durchbrueche",
