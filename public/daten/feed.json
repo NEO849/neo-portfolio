@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-22T23:16:19.599Z",
+  "erzeugt": "2026-12-23T06:13:25.974Z",
   "eintraege": [
     {
       "rubrik": "news",
@@ -273,6 +273,15 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-22T23:58:27.000Z",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "bild": "/daten/feed/img/cb6df9795b80bf94.jpg",
+      "teaser": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "German police investigate teen behind AI-built Prime Market drug platform",
       "quelle": "BleepingComputer",
       "datum": "2026-12-22T18:50:58.000Z",
@@ -327,30 +336,21 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "KI im Endpoint-Management: „Die Gegenseite hat die Tools, sie ist flexibel“",
-      "quelle": "heise Security",
-      "datum": "2026-12-22T09:25:00.000Z",
-      "url": "https://www.heise.de/hintergrund/KI-im-Endpoint-Management-Die-Gegenseite-hat-die-Tools-sie-ist-flexibel-11568630.html",
-      "bild": "/daten/feed/img/ae34202813cafc34.jpg",
-      "teaser": "Endpoint-Management wird C-Level-Thema: Tanium-Zentraleuropa-Chef Sindlinger erklärt, warum KI, Tempo und Angreifer deutsche Unternehmen zum Umdenken zwingen."
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Quoting Artificial Analysis",
-      "quelle": "Simon Willison",
-      "datum": "2026-12-21T23:59:32.000Z",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max)…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "quelle": "Interconnects (Nathan Lambert)",
       "datum": "2026-12-19T14:24:43.000Z",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "bild": "/daten/feed/img/039afa9e3ed237a9.jpg",
       "teaser": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "quelle": "Import AI (Jack Clark)",
+      "datum": "2026-12-07T14:02:45.000Z",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "bild": "/daten/feed/img/d5473e5c36511584.png",
+      "teaser": "Who decides about the moon?"
     },
     {
       "rubrik": "ki-durchbrueche",
