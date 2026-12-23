@@ -1,41 +1,50 @@
 {
-  "erzeugt": "2026-12-23T06:13:25.974Z",
+  "erzeugt": "2026-12-23T14:01:13.612Z",
   "eintraege": [
     {
       "rubrik": "news",
-      "titel": "Doxxing fast aller Journalisten Frankreichs, zurück bis 1945",
-      "quelle": "heise Security",
-      "datum": "2026-12-22T22:18:00.000Z",
-      "url": "https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html",
-      "bild": "/daten/feed/img/8be29d6a7d4286e9.jpg",
-      "teaser": "„Ich mag Journalisten nicht”, begründet der Täter das umfassende Doxxing französischer Journalisten, samt Pseudonymen, Adressen und Ausweisfotos."
-    },
-    {
-      "rubrik": "news",
-      "titel": "Digitale Brieftasche: BSI gibt grünes Licht für d-you – allerdings mit Auflagen",
-      "quelle": "heise Security",
-      "datum": "2026-12-22T16:31:00.000Z",
-      "url": "https://www.heise.de/news/Digitale-Brieftasche-BSI-gibt-gruenes-Licht-fuer-d-you-allerdings-mit-Auflagen-11569793.html",
-      "bild": "/daten/feed/img/c17f2b881f468eca.jpg",
-      "teaser": "Deutschlands IT-Sicherheitsbehörde hat keine Einwände gegen den Start von d-you am 2. Januar. Das gilt aber unter Bedingungen und nicht für alle Szenarien."
-    },
-    {
-      "rubrik": "news",
-      "titel": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "titel": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
       "quelle": "The Hacker News",
-      "datum": "2026-12-22T07:33:08.000Z",
-      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "bild": "/daten/feed/img/42a83faad576e7a2.jpg",
-      "teaser": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December…"
+      "datum": "2026-12-23T12:56:04.000Z",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "bild": "/daten/feed/img/e404bbb15f59f067.jpg",
+      "teaser": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker…"
     },
     {
       "rubrik": "news",
-      "titel": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "titel": "It’s 10 p.m. Do you know what your crypto is doing?",
+      "quelle": "Trail of Bits",
+      "datum": "2026-12-23T12:00:00.000Z",
+      "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
+      "bild": "/daten/feed/img/1e738f8d81c90f2b.webp",
+      "teaser": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep , a static analysis tool that finds and inventories cryptographic…"
+    },
+    {
+      "rubrik": "news",
+      "titel": "iOS 27 notwendig: iPhones mit iOS 26 bleiben wohl unsicher",
+      "quelle": "heise Security",
+      "datum": "2026-12-23T11:48:00.000Z",
+      "url": "https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html",
+      "bild": "/daten/feed/img/d8fc16cdf53e8a4d.jpg",
+      "teaser": "Apple pflegt den Vorgänger seines aktuellen iPhone-Betriebssystems offenbar nicht weiter. Nur iPadOS 26 erhält noch Sicherheitsaktualisierungen."
+    },
+    {
+      "rubrik": "news",
+      "titel": "Why Helpdesk Verification Has to Work Both Ways",
       "quelle": "The Hacker News",
-      "datum": "2026-12-21T18:09:44.000Z",
-      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "bild": "/daten/feed/img/4b8e54db5aa4fb2a.jpg",
-      "teaser": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has…"
+      "datum": "2026-12-23T11:43:04.000Z",
+      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "bild": "/daten/feed/img/4d799e85b5b47ccd.jpg",
+      "teaser": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could…"
+    },
+    {
+      "rubrik": "news",
+      "titel": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
+      "quelle": "heise Security",
+      "datum": "2026-12-23T10:00:00.000Z",
+      "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html",
+      "bild": "/daten/feed/img/f1bc2fc2669cc7f3.jpg",
+      "teaser": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern. Temporär kostenlose Zusatzsoftware hilft."
     },
     {
       "rubrik": "news",
@@ -66,15 +75,6 @@
     },
     {
       "rubrik": "news",
-      "titel": "Answering your questions about Anthropic's lattice cryptography results",
-      "quelle": "Trail of Bits",
-      "datum": "2026-12-01T18:30:00.000Z",
-      "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
-      "bild": "/daten/feed/img/a350ec2a4e4590d5.png",
-      "teaser": "Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical…"
-    },
-    {
-      "rubrik": "news",
       "titel": "Understanding the Root Cause of CVE‑2026‑119618",
       "quelle": "Praetorian",
       "datum": "2026-11-24T21:16:56.000Z",
@@ -93,48 +93,48 @@
     },
     {
       "rubrik": "angriffe",
-      "titel": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "titel": "Game marketplace itch.io discloses data breach affecting early users",
       "quelle": "BleepingComputer",
-      "datum": "2026-12-22T22:32:06.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "bild": "/daten/feed/img/6cf82e7c186c040f.jpg",
-      "teaser": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]"
+      "datum": "2026-12-23T13:54:39.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "bild": "/daten/feed/img/41380cc97092cd02.jpg",
+      "teaser": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]"
     },
     {
       "rubrik": "angriffe",
-      "titel": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "titel": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-23T12:09:21.000Z",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "bild": "/daten/feed/img/a6b92008b5481365.jpg",
+      "teaser": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-23T11:41:17.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "bild": "/daten/feed/img/9931e14da2d5ea01.jpg",
+      "teaser": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Financial services giant Voya discloses data breach affecting advisors",
       "quelle": "BleepingComputer",
-      "datum": "2026-12-22T21:25:12.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "bild": "/daten/feed/img/c1ede484613b869d.jpg",
-      "teaser": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]"
+      "datum": "2026-12-23T10:40:05.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "bild": "/daten/feed/img/f769a3b815635600.jpg",
+      "teaser": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]"
     },
     {
       "rubrik": "angriffe",
-      "titel": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-22T17:42:41.000Z",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "bild": "/daten/feed/img/b28d6e43bc409ea8.jpg",
-      "teaser": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-22T17:31:20.000Z",
-      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "bild": "/daten/feed/img/16e382235dd7537c.jpg",
-      "teaser": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Afterbuy nach Cyberangriff: Neustart im Weihnachtsgeschäft",
+      "titel": "Datenlecks bei Kalorienzähler-App Yazio und Nestlé",
       "quelle": "heise Security",
-      "datum": "2026-12-22T17:07:00.000Z",
-      "url": "https://www.heise.de/news/Afterbuy-nach-Cyberangriff-Neustart-im-Weihnachtsgeschaeft-11569823.html",
-      "bild": "/daten/feed/img/2722c9e355e7113b.png",
-      "teaser": "Ein Cyberangriff legte die E-Commerce-Plattform Afterbuy lahm. Zudem kam es zum Datenabfluss bei zahlreichen Kunden."
+      "datum": "2026-12-23T08:28:00.000Z",
+      "url": "https://www.heise.de/news/Datenlecks-bei-Kalorienzaehler-App-Yazio-und-Nestle-11570235.html",
+      "bild": "/daten/feed/img/6d206503a1c4eca8.jpg",
+      "teaser": "Bereits Mitte November kam es zum Datenabfluss bei der Diät-App Yazio. Auch beim Lebensmittelkonzern Nestlé kopierten Angreifer Daten."
     },
     {
       "rubrik": "angriffe",
@@ -183,6 +183,24 @@
     },
     {
       "rubrik": "schwachstellen",
+      "titel": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-23T12:16:48.000Z",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "bild": "/daten/feed/img/e1b80ea1512e129b.jpg",
+      "teaser": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user…"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-23T09:34:17.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "bild": "/daten/feed/img/3c4e120dfa55a2b1.jpg",
+      "teaser": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]"
+    },
+    {
+      "rubrik": "schwachstellen",
       "titel": "Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten",
       "quelle": "heise Security",
       "datum": "2026-12-22T11:07:00.000Z",
@@ -198,24 +216,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
       "bild": "/daten/feed/img/517ae4d482212afd.jpg",
       "teaser": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-22T08:51:20.000Z",
-      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "bild": "/daten/feed/img/86f7286ddce24cdc.jpg",
-      "teaser": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server…"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "iOS 27.3.1, macOS 27.3.1 & weitere Updates verfügbar: Apple warnt vor Exploit",
-      "quelle": "heise Security",
-      "datum": "2026-12-22T08:26:00.000Z",
-      "url": "https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html",
-      "bild": "/daten/feed/img/57b371ddb02d0437.jpg",
-      "teaser": "Apple hat in der Nacht zum Dienstag alle Betriebssysteme aktualisiert – inklusive älteren Versionen. Es gibt mindestens einen Bericht zu Angriffen."
     },
     {
       "rubrik": "schwachstellen",
@@ -273,6 +273,33 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Anthropic’s Offer to Fund Biology Research",
+      "quelle": "Schneier on Security",
+      "datum": "2026-12-23T12:01:00.000Z",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Quoting Boris Cherny",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-23T10:29:47.000Z",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+      "quelle": "heise Security",
+      "datum": "2026-12-23T07:23:00.000Z",
+      "url": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html",
+      "bild": "/daten/feed/img/74105da8bf4b79f9.jpg",
+      "teaser": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
       "quelle": "Simon Willison",
       "datum": "2026-12-22T23:58:27.000Z",
@@ -318,39 +345,12 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-22T12:00:00.000Z",
-      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "bild": "/daten/feed/img/0299ab20d3ec2b50.jpg",
-      "teaser": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
-      "quelle": "heise Security",
-      "datum": "2026-12-22T11:45:00.000Z",
-      "url": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html",
-      "bild": "/daten/feed/img/d5d6a49b61613fba.png",
-      "teaser": "GPT-6.2 Cyber soll weitgehend selbstständig Sicherheitslücken aufspüren und schließen können, auch ohne Zugriff auf den Quellcode."
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "quelle": "Interconnects (Nathan Lambert)",
       "datum": "2026-12-19T14:24:43.000Z",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "bild": "/daten/feed/img/039afa9e3ed237a9.jpg",
       "teaser": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "quelle": "Import AI (Jack Clark)",
-      "datum": "2026-12-07T14:02:45.000Z",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "bild": "/daten/feed/img/d5473e5c36511584.png",
-      "teaser": "Who decides about the moon?"
     },
     {
       "rubrik": "ki-durchbrueche",
