@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-23T23:12:22.780Z",
+  "erzeugt": "2026-12-24T06:20:13.413Z",
   "eintraege": [
     {
       "rubrik": "news",
@@ -183,21 +183,21 @@
     },
     {
       "rubrik": "schwachstellen",
+      "titel": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-24T05:48:28.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "bild": "/daten/feed/img/4743b3996624a1bf.jpg",
+      "teaser": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog…"
+    },
+    {
+      "rubrik": "schwachstellen",
       "titel": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
       "quelle": "The Hacker News",
       "datum": "2026-12-23T19:36:16.000Z",
       "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
       "bild": "/daten/feed/img/8288796a133adfb4.jpg",
       "teaser": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October…"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-23T16:09:00.000Z",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "bild": "/daten/feed/img/19e1bdc350d281ea.jpg",
-      "teaser": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed…"
     },
     {
       "rubrik": "schwachstellen",
@@ -273,6 +273,15 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Datasette Edit (Datasette Advent Day 23)",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-23T23:55:15.000Z",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
       "quelle": "BleepingComputer",
       "datum": "2026-12-23T15:00:10.000Z",
@@ -309,15 +318,6 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "quelle": "Simon Willison",
-      "datum": "2026-12-22T23:58:27.000Z",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "bild": "/daten/feed/img/cb6df9795b80bf94.jpg",
-      "teaser": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "German police investigate teen behind AI-built Prime Market drug platform",
       "quelle": "BleepingComputer",
       "datum": "2026-12-22T18:50:58.000Z",
@@ -336,21 +336,21 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-22T12:01:04.000Z",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "bild": "/daten/feed/img/7240ce8e2ef7c045.jpg",
+      "teaser": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "quelle": "Interconnects (Nathan Lambert)",
       "datum": "2026-12-19T14:24:43.000Z",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "bild": "/daten/feed/img/039afa9e3ed237a9.jpg",
       "teaser": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "quelle": "Import AI (Jack Clark)",
-      "datum": "2026-12-07T14:02:45.000Z",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "bild": "/daten/feed/img/d5473e5c36511584.png",
-      "teaser": "Who decides about the moon?"
     },
     {
       "rubrik": "ki-durchbrueche",
