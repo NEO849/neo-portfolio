@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-24T18:55:14.881Z",
+  "erzeugt": "2026-12-25T06:23:14.526Z",
   "eintraege": [
     {
       "rubrik": "news",
@@ -8,7 +8,7 @@
       "datum": "2026-12-24T18:32:26.000Z",
       "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
       "bild": "/daten/feed/img/e5ae8b7407ad106f.jpg",
-      "teaser": "I remember the first time I discovered something surprising about the universe. It was seventeen years ago, exactly to the day, and it was our first holiday in a new house. My daughter was about two months from being…"
+      "teaser": "I remember the first time I discovered something surprising about the universe. It was seventeen years ago, almost exactly to the day, and it was our first holiday in a new house. My daughter was about two months from…"
     },
     {
       "rubrik": "news",
@@ -48,7 +48,7 @@
     },
     {
       "rubrik": "news",
-      "titel": "It’s 10 p.m. Do you know what your crypto is doing?",
+      "titel": "Build a cryptographic inventory with Cryptogrep",
       "quelle": "Trail of Bits",
       "datum": "2026-12-23T12:00:00.000Z",
       "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
@@ -93,21 +93,30 @@
     },
     {
       "rubrik": "angriffe",
-      "titel": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "titel": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
       "quelle": "The Hacker News",
-      "datum": "2026-12-24T14:09:37.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "bild": "/daten/feed/img/d7894559b6c545b3.jpg",
-      "teaser": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in…"
+      "datum": "2026-12-25T06:09:38.000Z",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "bild": "/daten/feed/img/52bb3f09e1214b98.jpg",
+      "teaser": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four…"
     },
     {
       "rubrik": "angriffe",
-      "titel": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "titel": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
       "quelle": "The Hacker News",
-      "datum": "2026-12-24T14:06:20.000Z",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "bild": "/daten/feed/img/1d54da18453b5ccf.png",
-      "teaser": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office…"
+      "datum": "2026-12-25T05:46:28.000Z",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "bild": "/daten/feed/img/ea65f19753d745a0.jpg",
+      "teaser": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Singapore healthcare data breach impacts 1.1 million people",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-24T20:35:45.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "bild": "/daten/feed/img/67a69234922d58ff.jpg",
+      "teaser": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]"
     },
     {
       "rubrik": "angriffe",
@@ -117,15 +126,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
       "bild": "/daten/feed/img/85af45006f1661fc.jpg",
       "teaser": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-24T10:50:25.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "bild": "/daten/feed/img/5af84d0c6174f210.jpg",
-      "teaser": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]"
     },
     {
       "rubrik": "angriffe",
@@ -183,6 +183,15 @@
     },
     {
       "rubrik": "schwachstellen",
+      "titel": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-24T16:02:30.000Z",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "bild": "/daten/feed/img/8af289156c80406e.jpg",
+      "teaser": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence…"
+    },
+    {
+      "rubrik": "schwachstellen",
       "titel": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
       "quelle": "BleepingComputer",
       "datum": "2026-12-24T13:02:50.000Z",
@@ -207,15 +216,6 @@
       "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
       "bild": "/daten/feed/img/b42976ff600cd156.jpg",
       "teaser": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below…"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-24T05:48:28.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "bild": "/daten/feed/img/4743b3996624a1bf.jpg",
-      "teaser": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog…"
     },
     {
       "rubrik": "schwachstellen",
@@ -273,12 +273,12 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-24T16:02:30.000Z",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "bild": "/daten/feed/img/a6f83405c802bd3c.png",
-      "teaser": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has…"
+      "titel": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-24T22:58:15.000Z",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "bild": "/daten/feed/img/134798628f2d24a6.jpg",
+      "teaser": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's…"
     },
     {
       "rubrik": "ki-durchbrueche",
@@ -313,7 +313,7 @@
       "quelle": "Simon Willison",
       "datum": "2026-12-23T23:55:15.000Z",
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "bild": "/daten/feed/img/2e319f830b44a971.jpg",
       "teaser": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from…"
     },
     {
@@ -336,21 +336,21 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+      "quelle": "heise Security",
+      "datum": "2026-12-23T07:23:00.000Z",
+      "url": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html",
+      "bild": "/daten/feed/img/74105da8bf4b79f9.jpg",
+      "teaser": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "quelle": "Interconnects (Nathan Lambert)",
       "datum": "2026-12-19T14:24:43.000Z",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "bild": "/daten/feed/img/039afa9e3ed237a9.jpg",
       "teaser": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "quelle": "Import AI (Jack Clark)",
-      "datum": "2026-12-07T14:02:45.000Z",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "bild": "/daten/feed/img/d5473e5c36511584.png",
-      "teaser": "Who decides about the moon?"
     },
     {
       "rubrik": "ki-durchbrueche",
