@@ -1,6 +1,15 @@
 {
-  "erzeugt": "2026-12-25T06:23:14.526Z",
+  "erzeugt": "2026-12-25T18:48:57.131Z",
   "eintraege": [
+    {
+      "rubrik": "news",
+      "titel": "Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
+      "quelle": "heise Security",
+      "datum": "2026-12-25T16:06:00.000Z",
+      "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html",
+      "bild": "/daten/feed/img/9b6498e11c5d767d.jpg",
+      "teaser": "Kurz vor Weihnachten haben sich Angreifer Zugriff auf einen Server mit Nutzerdaten der KFC-App verschafft. Es geht um zahlreiche sensible Daten."
+    },
     {
       "rubrik": "news",
       "titel": "A requiem for cryptography research",
@@ -18,15 +27,6 @@
       "url": "https://www.heise.de/news/Frohe-Weihnachten-Wir-wuenschen-von-Herzen-erholsame-und-besinnliche-Feiertage-11561636.html",
       "bild": "/daten/feed/img/f0bf4a065e4d9eff.png",
       "teaser": "Die Redaktionen von heise wünschen eine erfreuliche, erholsame und friedliche Zeit zwischen den Jahren. Wir halten Sie in den kommenden Tagen auf dem Laufenden."
-    },
-    {
-      "rubrik": "news",
-      "titel": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
-      "quelle": "heise Security",
-      "datum": "2026-12-24T11:01:00.000Z",
-      "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html",
-      "bild": "/daten/feed/img/f1bc2fc2669cc7f3.jpg",
-      "teaser": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern. Temporär kostenlose Zusatzsoftware hilft."
     },
     {
       "rubrik": "news",
@@ -93,21 +93,30 @@
     },
     {
       "rubrik": "angriffe",
-      "titel": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "titel": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "quelle": "The Hacker News",
-      "datum": "2026-12-25T06:09:38.000Z",
-      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "bild": "/daten/feed/img/52bb3f09e1214b98.jpg",
-      "teaser": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four…"
+      "datum": "2026-12-25T18:28:52.000Z",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "bild": "/daten/feed/img/2edbdca6725070c0.jpg",
+      "teaser": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites…"
     },
     {
       "rubrik": "angriffe",
-      "titel": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "titel": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
       "quelle": "The Hacker News",
-      "datum": "2026-12-25T05:46:28.000Z",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "bild": "/daten/feed/img/ea65f19753d745a0.jpg",
-      "teaser": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in…"
+      "datum": "2026-12-25T17:19:21.000Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "bild": "/daten/feed/img/de842cc8eb7fee4d.jpg",
+      "teaser": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-25T15:21:32.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "bild": "/daten/feed/img/33075a5450a060c5.jpg",
+      "teaser": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
     },
     {
       "rubrik": "angriffe",
@@ -117,15 +126,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "bild": "/daten/feed/img/67a69234922d58ff.jpg",
       "teaser": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-24T14:00:43.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "bild": "/daten/feed/img/85af45006f1661fc.jpg",
-      "teaser": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]"
     },
     {
       "rubrik": "angriffe",
@@ -183,12 +183,30 @@
     },
     {
       "rubrik": "schwachstellen",
-      "titel": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "titel": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
       "quelle": "The Hacker News",
-      "datum": "2026-12-24T16:02:30.000Z",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "bild": "/daten/feed/img/8af289156c80406e.jpg",
-      "teaser": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence…"
+      "datum": "2026-12-25T15:53:47.000Z",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "bild": "/daten/feed/img/9daaf45a5ee198fe.jpg",
+      "teaser": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL…"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
+      "quelle": "heise Security",
+      "datum": "2026-12-25T13:38:00.000Z",
+      "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html",
+      "bild": "/daten/feed/img/88d0356f7caf5971.jpg",
+      "teaser": "Über einen manipulierten Patch gelangte Schadcode in Debian testing und Ubuntu 26.10, der Angreifern volle Systemrechte verschaffte. Ein Fix steht bereit."
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-25T09:15:38.000Z",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "bild": "/daten/feed/img/2e4a0443290c839f.jpg",
+      "teaser": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this…"
     },
     {
       "rubrik": "schwachstellen",
@@ -198,24 +216,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
       "bild": "/daten/feed/img/4b5d359119080ea4.jpg",
       "teaser": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "MongoDB warns of critical flaw enabling admin password resets",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-24T09:49:51.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "bild": "/daten/feed/img/c7ec7a74e245464b.jpg",
-      "teaser": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-24T09:24:16.000Z",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "bild": "/daten/feed/img/b42976ff600cd156.jpg",
-      "teaser": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below…"
     },
     {
       "rubrik": "schwachstellen",
@@ -273,12 +273,21 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "titel": "Pelican brass band Christmas carols",
       "quelle": "Simon Willison",
-      "datum": "2026-12-24T22:58:15.000Z",
-      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-      "bild": "/daten/feed/img/134798628f2d24a6.jpg",
-      "teaser": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's…"
+      "datum": "2026-12-25T15:45:33.000Z",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "bild": "/daten/feed/img/313b603db9534655.webp",
+      "teaser": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-25T11:31:54.000Z",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "bild": "/daten/feed/img/17a1c63644715cd6.jpg",
+      "teaser": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit…"
     },
     {
       "rubrik": "ki-durchbrueche",
@@ -306,15 +315,6 @@
       "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
       "bild": "/daten/feed/img/0994834ed7f7e380.jpg",
       "teaser": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Datasette Edit (Datasette Advent Day 23)",
-      "quelle": "Simon Willison",
-      "datum": "2026-12-23T23:55:15.000Z",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "bild": "/daten/feed/img/2e319f830b44a971.jpg",
-      "teaser": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from…"
     },
     {
       "rubrik": "ki-durchbrueche",
