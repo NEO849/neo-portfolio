@@ -1,6 +1,24 @@
 {
-  "erzeugt": "2026-12-25T18:48:57.131Z",
+  "erzeugt": "2026-12-26T06:09:51.280Z",
   "eintraege": [
+    {
+      "rubrik": "news",
+      "titel": "Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
+      "quelle": "heise Security",
+      "datum": "2026-12-26T00:39:00.000Z",
+      "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html",
+      "bild": "/daten/feed/img/2c932ba5416c0423.png",
+      "teaser": "Vor falscher Gefahr warnen E-Mails mit CCC-Absender. Über 5.000 Adressaten wurden bedrängt, nicht zum 40C3 nach Hamburg zu kommen. Im RT war eine API offen."
+    },
+    {
+      "rubrik": "news",
+      "titel": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "quelle": "Schneier on Security",
+      "datum": "2026-12-25T22:01:41.000Z",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+      "bild": "/daten/feed/cover-news.svg",
+      "teaser": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast."
+    },
     {
       "rubrik": "news",
       "titel": "Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
@@ -18,15 +36,6 @@
       "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
       "bild": "/daten/feed/img/e5ae8b7407ad106f.jpg",
       "teaser": "I remember the first time I discovered something surprising about the universe. It was seventeen years ago, almost exactly to the day, and it was our first holiday in a new house. My daughter was about two months from…"
-    },
-    {
-      "rubrik": "news",
-      "titel": "Frohe Weihnachten: Wir wünschen von Herzen erholsame und besinnliche Feiertage!",
-      "quelle": "heise Security",
-      "datum": "2026-12-24T16:15:00.000Z",
-      "url": "https://www.heise.de/news/Frohe-Weihnachten-Wir-wuenschen-von-Herzen-erholsame-und-besinnliche-Feiertage-11561636.html",
-      "bild": "/daten/feed/img/f0bf4a065e4d9eff.png",
-      "teaser": "Die Redaktionen von heise wünschen eine erfreuliche, erholsame und friedliche Zeit zwischen den Jahren. Wir halten Sie in den kommenden Tagen auf dem Laufenden."
     },
     {
       "rubrik": "news",
@@ -66,15 +75,6 @@
     },
     {
       "rubrik": "news",
-      "titel": "Friday Squid Blogging: Two Hours of Squid",
-      "quelle": "Schneier on Security",
-      "datum": "2026-12-18T22:03:46.000Z",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-      "bild": "/daten/feed/cover-news.svg",
-      "teaser": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you…"
-    },
-    {
-      "rubrik": "news",
       "titel": "Understanding the Root Cause of CVE‑2026‑119618",
       "quelle": "Praetorian",
       "datum": "2026-11-24T21:16:56.000Z",
@@ -93,21 +93,21 @@
     },
     {
       "rubrik": "angriffe",
+      "titel": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-25T22:10:54.000Z",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "bild": "/daten/feed/img/c21e523cb7dd37a6.png",
+      "teaser": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long…"
+    },
+    {
+      "rubrik": "angriffe",
       "titel": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "quelle": "The Hacker News",
       "datum": "2026-12-25T18:28:52.000Z",
       "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "bild": "/daten/feed/img/2edbdca6725070c0.jpg",
       "teaser": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-25T17:19:21.000Z",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "bild": "/daten/feed/img/de842cc8eb7fee4d.jpg",
-      "teaser": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been…"
     },
     {
       "rubrik": "angriffe",
@@ -273,21 +273,21 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Quoting Sholto Douglas, Anthropic",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-26T05:10:47.000Z",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Pelican brass band Christmas carols",
       "quelle": "Simon Willison",
       "datum": "2026-12-25T15:45:33.000Z",
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "bild": "/daten/feed/img/313b603db9534655.webp",
       "teaser": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "quelle": "Simon Willison",
-      "datum": "2026-12-25T11:31:54.000Z",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "bild": "/daten/feed/img/17a1c63644715cd6.jpg",
-      "teaser": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit…"
     },
     {
       "rubrik": "ki-durchbrueche",
