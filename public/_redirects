@@ -14,5 +14,18 @@
 # Alte Vercel-Pfad-Reste auffangen (Defense-in-Depth, falls Crawler darauf landen)
 /_vercel/*  /  301
 
+# Entfernte Dateien: Regeln greifen vor statischen Dateien, so liefert auch der
+# Zwischenspeicher alter Deployments nichts mehr aus.
+/Gesellenbrief.pdf  /  302
+/Lebenslauf_Michael_Fleps.pdf  /  302
+/Michael_Fleps_Anschreiben.pdf  /  302
+/Michael_Fleps_Lebenslauf.pdf  /  302
+/Zertifikat_IT_Fachkraft.pdf  /  302
+/anschreiben_vorschau.jpg  /  302
+/gesellenbrief.jpg  /  302
+/lebenslauf_vorschau.jpg  /  302
+/zertifikat_preview-2.jpg  /  302
+/zertifikat_vorschau.jpg  /  302
+
 # SPA-Fallback — MUSS letzte Regel sein
 /*  /index.html  200
