@@ -129,6 +129,6 @@ export const ANSPRECHPARTNER = {
   name: "Michael Fleps",
   rolle: "Inhaber, Sicherheitsforscher",
   text:
-    "Über 15 Jahre in der Elektro- und Anlagentechnik, unter anderem in Großprojekten für Siemens, E.ON und Telekom. Danach die Ausbildung zur IT-Fachkraft für App-Entwicklung und der Weg in die offensive Sicherheit: aktiv auf HackerOne und Intigriti, mit bestätigten Befunden. Sie sprechen vom ersten Gespräch bis zum Nachtest mit derselben Person.",
+    "25 Jahre in der Elektronik, unter anderem in Großprojekten für Siemens, E.ON und Telekom. Dazu die Ausbildung zur IT-Fachkraft für App-Entwicklung und der Weg in die offensive Sicherheit: aktiv auf HackerOne und Intigriti, mit bestätigten Befunden. Sie sprechen vom ersten Gespräch bis zum Nachtest mit derselben Person.",
   bild: "/profilbild.jpg",
 } as const;

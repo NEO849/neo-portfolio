@@ -605,7 +605,7 @@ export const ZEITSTRAHL: ZeitstrahlModel[] = [
     ],
   },
   {
-    jahr: "2014-2018",
+    jahr: "2015-2018",
     titel: "Teamführung & interdisziplinäre Praxis",
     beschreibung: "Als Teil eines interdisziplinären Teams begleitete ich schwer erziehbare Jugendliche in der Arbeitstherapie an der Fachklinik Kompass Hof in Mindelheim. Kommunikation auf Augenhöhe, Konfliktlösung und ruhiges Handeln in anspruchsvollen Situationen, Qualitäten, die meine Arbeitsweise bis heute prägen.",
     kategorie: "teamarbeit",
