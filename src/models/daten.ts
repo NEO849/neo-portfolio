@@ -643,6 +643,18 @@ export const ZEITSTRAHL: ZeitstrahlModel[] = [
     ],
   },
   {
+    jahr: "2024-heute",
+    titel: "Elektronik & Instandhaltung in der Industrie",
+    beschreibung: "Zurück an der Hardware: Kabelbäume und Baugruppen nach Schaltplan verdrahtet, Schaltschränke gewartet, Maschinen angeschlossen und in Betrieb genommen. Heute Instandhaltung und Reparatur von Industriemaschinen im laufenden Betrieb.",
+    kategorie: "beruf",
+    modulTitel: "Schwerpunkte",
+    module: [
+      { name: "Verdrahtung & Montage",  skills: ["Kabelkonfektion", "Baugruppen nach Schaltplan", "Durchgangsprüfung"] },
+      { name: "Schaltschrank & Steuerung", skills: ["Schaltschränke", "Steuerungstechnik", "Inbetriebnahme"] },
+      { name: "Instandhaltung",         skills: ["Störungssuche", "Reparatur", "Wartung"] },
+    ],
+  },
+  {
     jahr: "2024-2025",
     titel: "Native Apps & Software-Architektur",
     beschreibung: "Drei native Apps von Grund auf gebaut, von der Architektur bis zum lauffähigen Stand. Aus Gelerntem wurde gelebte Praxis: saubere Schichtentrennung, reaktive Datenflüsse und wartbarer Code.",
