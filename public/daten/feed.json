@@ -1,6 +1,24 @@
 {
-  "erzeugt": "2026-12-26T13:23:55.843Z",
+  "erzeugt": "2026-12-26T22:00:00.888Z",
   "eintraege": [
+    {
+      "rubrik": "news",
+      "titel": "Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
+      "quelle": "heise Security",
+      "datum": "2026-12-26T15:02:00.000Z",
+      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html",
+      "bild": "/daten/feed/img/1d92c628dfcb8912.jpg",
+      "teaser": "IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister."
+    },
+    {
+      "rubrik": "news",
+      "titel": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-26T14:31:40.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "bild": "/daten/feed/img/66f82ce39b4bda43.jpg",
+      "teaser": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches…"
+    },
     {
       "rubrik": "news",
       "titel": "Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
@@ -18,15 +36,6 @@
       "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
       "bild": "/daten/feed/cover-news.svg",
       "teaser": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast."
-    },
-    {
-      "rubrik": "news",
-      "titel": "Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
-      "quelle": "heise Security",
-      "datum": "2026-12-25T16:06:00.000Z",
-      "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html",
-      "bild": "/daten/feed/img/9b6498e11c5d767d.jpg",
-      "teaser": "Kurz vor Weihnachten haben sich Angreifer Zugriff auf einen Server mit Nutzerdaten der KFC-App verschafft. Es geht um zahlreiche sensible Daten."
     },
     {
       "rubrik": "news",
@@ -66,15 +75,6 @@
     },
     {
       "rubrik": "news",
-      "titel": "Meta Spies on Muse Conversations",
-      "quelle": "Schneier on Security",
-      "datum": "2026-12-21T12:02:10.000Z",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "bild": "/daten/feed/cover-news.svg",
-      "teaser": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that…"
-    },
-    {
-      "rubrik": "news",
       "titel": "Understanding the Root Cause of CVE‑2026‑119618",
       "quelle": "Praetorian",
       "datum": "2026-11-24T21:16:56.000Z",
@@ -90,6 +90,15 @@
       "url": "https://sicuranext.com/news/operazione-fashionweak-scoperta-cyber-truffa-a-danno-di-oltre-70-aziende-del-luxury-10-000-le-persone-truffate-e-1000-siti-fraudolenti/",
       "bild": "/daten/feed/img/3e992aa30687a1c8.png",
       "teaser": "Il team Sicuranext ha scoperto e analizzato una infrastruttura criminale di proporzioni enormi in grado di replicare in massa e-commerce […] L'articolo Operazione Fashion Weak: Scoperta cyber-truffa a danno di oltre 70…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-26T16:49:38.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "bild": "/daten/feed/img/0a46e494c6100816.jpg",
+      "teaser": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]"
     },
     {
       "rubrik": "angriffe",
@@ -117,15 +126,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "bild": "/daten/feed/img/33075a5450a060c5.jpg",
       "teaser": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Singapore healthcare data breach impacts 1.1 million people",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-24T20:35:45.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "bild": "/daten/feed/img/67a69234922d58ff.jpg",
-      "teaser": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]"
     },
     {
       "rubrik": "angriffe",
@@ -183,6 +183,15 @@
     },
     {
       "rubrik": "schwachstellen",
+      "titel": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-26T15:32:34.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "bild": "/daten/feed/img/c99bd9119ae36fa3.jpg",
+      "teaser": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency…"
+    },
+    {
+      "rubrik": "schwachstellen",
       "titel": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
       "quelle": "The Hacker News",
       "datum": "2026-12-25T15:53:47.000Z",
@@ -207,15 +216,6 @@
       "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
       "bild": "/daten/feed/img/2e4a0443290c839f.jpg",
       "teaser": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this…"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-24T13:02:50.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "bild": "/daten/feed/img/4b5d359119080ea4.jpg",
-      "teaser": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
     },
     {
       "rubrik": "schwachstellen",
@@ -336,6 +336,15 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+      "quelle": "heise Security",
+      "datum": "2026-12-23T07:23:00.000Z",
+      "url": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html",
+      "bild": "/daten/feed/img/74105da8bf4b79f9.jpg",
+      "teaser": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "quelle": "Interconnects (Nathan Lambert)",
       "datum": "2026-12-19T14:24:43.000Z",
@@ -345,20 +354,11 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "quelle": "Import AI (Jack Clark)",
-      "datum": "2026-12-07T14:02:45.000Z",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "bild": "/daten/feed/img/d5473e5c36511584.png",
-      "teaser": "Who decides about the moon?"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "Disposable Tooling - Building LLM-Generated Mythic Agents from Prompt to Deployment",
       "quelle": "xpnsec (Adam Chester)",
       "datum": "2026-07-29T23:19:16.000Z",
       "url": "https://blog.xpnsec.com/disposable-tooling/",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "bild": "/daten/feed/img/e593575529f68daf.webp",
       "teaser": "In this post I walk through each major milestone that has been taken in my quest to explore building LLM-generated Mythic agents from prompt to deployment. Starting at the beginning, I’ll show what worked, what didn’t…"
     }
   ]
