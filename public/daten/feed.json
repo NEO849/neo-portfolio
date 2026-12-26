@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-26T06:09:51.280Z",
+  "erzeugt": "2026-12-26T13:23:55.843Z",
   "eintraege": [
     {
       "rubrik": "news",
@@ -93,21 +93,21 @@
     },
     {
       "rubrik": "angriffe",
-      "titel": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "titel": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "quelle": "The Hacker News",
-      "datum": "2026-12-25T22:10:54.000Z",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "bild": "/daten/feed/img/c21e523cb7dd37a6.png",
-      "teaser": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long…"
+      "datum": "2026-12-26T08:47:44.000Z",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "bild": "/daten/feed/img/fd03a804819760c2.jpg",
+      "teaser": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident…"
     },
     {
       "rubrik": "angriffe",
-      "titel": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "titel": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
       "quelle": "The Hacker News",
-      "datum": "2026-12-25T18:28:52.000Z",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "bild": "/daten/feed/img/2edbdca6725070c0.jpg",
-      "teaser": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites…"
+      "datum": "2026-12-26T06:46:11.000Z",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "bild": "/daten/feed/img/70e68a8d1d3a9e91.png",
+      "teaser": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to…"
     },
     {
       "rubrik": "angriffe",
@@ -336,21 +336,21 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
-      "quelle": "heise Security",
-      "datum": "2026-12-23T07:23:00.000Z",
-      "url": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html",
-      "bild": "/daten/feed/img/74105da8bf4b79f9.jpg",
-      "teaser": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform."
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "quelle": "Interconnects (Nathan Lambert)",
       "datum": "2026-12-19T14:24:43.000Z",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "bild": "/daten/feed/img/039afa9e3ed237a9.jpg",
       "teaser": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "quelle": "Import AI (Jack Clark)",
+      "datum": "2026-12-07T14:02:45.000Z",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "bild": "/daten/feed/img/d5473e5c36511584.png",
+      "teaser": "Who decides about the moon?"
     },
     {
       "rubrik": "ki-durchbrueche",
