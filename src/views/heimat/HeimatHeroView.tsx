@@ -3,10 +3,10 @@
 // Vollflächige Signatur-Animation als Bühne (lazy, eigener Chunk), davor
 // die Botschaft als echtes HTML (lesbar, SEO). Breit: Stadt rechts, Text
 // links. Schmal: Stadt oben, Text darunter. Die Textebene lässt Klicks zur
-// Stadt durch, der Knopf unten bietet dasselbe per Tastatur und Tippen.
+// Stadt durch.
 // ═══════════════════════════════════════════════════════════════════
 
-import { lazy, Suspense, useState } from "react";
+import { lazy, Suspense } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { KURVEN } from "../../bewegung/varianten";
@@ -22,16 +22,13 @@ const einblenden = (verzoegerung: number) => ({
 });
 
 export default function HeimatHeroView() {
-  const [szeneLaeuft, setSzeneLaeuft] = useState(false);
-  const [angriffe, setAngriffe] = useState(0);
-
   return (
     <section id="heimat" className="heimat-hero relative min-h-[100svh] flex overflow-hidden pb-10 lg:pb-12">
       <div aria-hidden className="absolute inset-0">
         {/* Warmer Dunst hinter der Stadt: gibt den Lichtpunkten einen Himmel. */}
         <div className="heimat-dunst absolute inset-0" />
         <Suspense fallback={null}>
-          <HeimatSignatur klassen="absolute inset-0" ausloeser={angriffe} beiBereit={setSzeneLaeuft} />
+          <HeimatSignatur klassen="absolute inset-0" />
         </Suspense>
         {/* Lesbarkeit: nur unter dem Text abdunkeln, die Stadt bleibt frei. */}
         <div className="heimat-schleier absolute inset-0 pointer-events-none" />
@@ -81,20 +78,6 @@ export default function HeimatHeroView() {
           </motion.div>
         </div>
       </div>
-
-      {szeneLaeuft && (
-        <motion.button
-          type="button"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.6, delay: 3.6 }}
-          onClick={() => setAngriffe((n) => n + 1)}
-          className="heimat-knopf absolute z-20 right-6 inline-flex items-center gap-2.5 min-h-[44px] border border-white/15 bg-grund-950/80 px-4 text-sm text-white/85 hover:border-signal-rot/60 hover:text-white active:scale-[0.98] transition-[color,border-color,transform] duration-200"
-        >
-          <span aria-hidden className="h-2 w-2 bg-signal-rot" />
-          Angriff simulieren
-        </motion.button>
-      )}
     </section>
   );
 }

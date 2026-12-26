@@ -3,7 +3,7 @@
 // "Die vermessene Stadt": Nürnbergs Altstadt mit Kaiserburg setzt sich aus
 // Zehntausenden Lichtpunkten zusammen wie ein Laserscan. Danach läuft das
 // Leistungsversprechen als Szene: Angriff → Lücke gefunden → geschlossen.
-// Klick auf die Stadt oder der Knopf im Hero löst einen Angriff aus.
+// Ein Klick auf die Stadt löst einen Angriff aus.
 //
 // Diese Datei verbindet nur React mit der Szene (raum3d/stadt/*):
 //   reduzierte Bewegung → ein fertiges Standbild derselben Stadt
@@ -19,13 +19,9 @@ import { PHASEN_TEXT, type Phase } from "./stadt/ablauf";
 
 interface Props {
   klassen?: string;
-  /** Jede Erhöhung löst einen Angriff auf ein zufälliges Ziel aus. */
-  ausloeser?: number;
-  /** Meldet, ob die bewegte Szene läuft (nur dann ergibt der Knopf Sinn). */
-  beiBereit?: (bereit: boolean) => void;
 }
 
-export default function HeimatSignatur({ klassen = "", ausloeser = 0, beiBereit }: Props) {
+export default function HeimatSignatur({ klassen = "" }: Props) {
   const bewegungErlaubt = useBewegungErlaubt();
   const schmal = useMedienAbfrage("(max-width: 767px)");
   const [ausgefallen, setAusgefallen] = useState(() => !hatWebGL());
@@ -50,18 +46,12 @@ export default function HeimatSignatur({ klassen = "", ausloeser = 0, beiBereit 
     } catch {
       setAusgefallen(true);
     }
-    beiBereit?.(steuerung.current !== null && bewegungErlaubt);
     return () => {
-      beiBereit?.(false);
       steuerung.current?.beenden();
       steuerung.current = null;
       setPhase("ruhe");
     };
-  }, [ausgefallen, beiBereit, bewegungErlaubt, schmal]);
-
-  useEffect(() => {
-    if (ausloeser > 0) steuerung.current?.angriff();
-  }, [ausloeser]);
+  }, [ausgefallen, bewegungErlaubt, schmal]);
 
   if (ausgefallen) {
     return (

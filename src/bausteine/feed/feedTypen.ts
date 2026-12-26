@@ -33,8 +33,9 @@ export function rubrikLabel(rubrik: FeedRubrik): string {
   return RUBRIKEN.find((r) => r.schluessel === rubrik)?.label ?? rubrik;
 }
 
-export function coverPfad(rubrik: FeedRubrik): string {
-  return `/daten/feed/cover-${rubrik}.svg`;
+/** false, wenn der Feed kein echtes Bild fand und nur das Rubrik-Cover (cover-*.svg) einträgt. */
+export function hatFoto(eintrag: FeedEintrag): boolean {
+  return eintrag.bild !== "" && !eintrag.bild.startsWith("/daten/feed/cover-");
 }
 
 const DATUMS_FORMAT = new Intl.DateTimeFormat("de-DE", { day: "2-digit", month: "long", year: "numeric" });

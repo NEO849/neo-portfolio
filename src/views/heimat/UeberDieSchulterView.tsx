@@ -42,9 +42,9 @@ export default function UeberDieSchulterView() {
         className="relative border-l border-white/[0.12] pl-8 space-y-5"
       >
         {STATIONEN.map((station, index) => (
-          <motion.li key={station} variants={STAFFEL_KIND} className="relative">
+          <motion.li key={station} variants={STAFFEL_KIND} className="relative flex items-baseline gap-3">
             <span aria-hidden className="absolute -left-[2.2rem] top-1.5 h-2 w-2 bg-akzent-400" />
-            <span className="mr-3 font-mono text-[11px] text-white/35">{String(index + 1).padStart(2, "0")}</span>
+            <span className="shrink-0 font-mono text-[11px] text-white/35">{String(index + 1).padStart(2, "0")}</span>
             <span className="text-white/80">{station}</span>
           </motion.li>
         ))}

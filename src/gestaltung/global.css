@@ -416,7 +416,6 @@ body::before {
 .heimat-schleier {
   background: linear-gradient(180deg, rgba(13,12,11,0) calc(var(--stadt-hoehe) - 5.5rem), rgba(13,12,11,0.94) calc(var(--stadt-hoehe) + 0.5rem));
 }
-.heimat-knopf { top: calc(var(--stadt-hoehe) - 3.75rem); }
 @media (min-width: 768px) { .heimat-hero { --stadt-hoehe: 30rem; } }
 @media (min-width: 1024px), (min-width: 640px) and (max-height: 500px) {
   .heimat-hero { align-items: center; padding-top: 5rem; }
@@ -424,5 +423,4 @@ body::before {
   .heimat-schleier {
     background: linear-gradient(90deg, rgba(13,12,11,0.96) 0%, rgba(13,12,11,0.92) 38%, rgba(13,12,11,0.45) 50%, rgba(13,12,11,0) 62%);
   }
-  .heimat-knopf { top: auto; bottom: 2.5rem; }
 }
