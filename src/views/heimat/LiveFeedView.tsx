@@ -19,9 +19,14 @@ type Zustand =
   | { art: "fehler" }
   | { art: "bereit"; daten: FeedDaten };
 
+// Erst eine volle Reihe Karten, der Rest auf Wunsch: der Feed ist Beleg,
+// nicht Hauptsache, und soll die Leistungen darunter nicht verdrängen.
+const ZUERST = 3;
+
 export default function LiveFeedView() {
   const [zustand, setZustand] = useState<Zustand>({ art: "laedt" });
   const [aktiv, setAktiv] = useState<FeedRubrik>("news");
+  const [alleZeigen, setAlleZeigen] = useState(false);
 
   useEffect(() => {
     const abbruch = new AbortController();
@@ -65,7 +70,7 @@ export default function LiveFeedView() {
         )}
       </div>
 
-      <RubrikTabs aktiv={aktiv} anzahl={anzahl} beiWechsel={setAktiv} />
+      <RubrikTabs aktiv={aktiv} anzahl={anzahl} beiWechsel={(rubrik) => { setAktiv(rubrik); setAlleZeigen(false); }} />
 
       <div id="feed-panel" role="tabpanel" aria-labelledby={`feed-tab-${aktiv}`} aria-live="polite" className="pt-8 min-h-[18rem]">
         {zustand.art === "laedt" && (
@@ -103,7 +108,7 @@ export default function LiveFeedView() {
             animate="sichtbar"
             className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
           >
-            {sichtbar.map((eintrag) => (
+            {(alleZeigen ? sichtbar : sichtbar.slice(0, ZUERST)).map((eintrag) => (
               <motion.li key={eintrag.url} variants={STAFFEL_KIND} className="flex">
                 <div className="flex w-full">
                   <FeedKarte eintrag={eintrag} />
@@ -111,6 +116,16 @@ export default function LiveFeedView() {
               </motion.li>
             ))}
           </motion.ul>
+        )}
+
+        {sichtbar.length > ZUERST && !alleZeigen && (
+          <button
+            type="button"
+            onClick={() => setAlleZeigen(true)}
+            className="mt-6 inline-flex min-h-[44px] items-center border border-white/15 bg-grund-900/60 px-5 text-sm font-semibold text-white/85 hover:border-white/30 hover:text-white transition-colors duration-200"
+          >
+            Alle {sichtbar.length} Meldungen zeigen
+          </button>
         )}
       </div>
     </section>
