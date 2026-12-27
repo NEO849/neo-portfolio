@@ -1,14 +1,23 @@
 {
-  "erzeugt": "2026-12-27T13:34:53.829Z",
+  "erzeugt": "2026-12-27T22:26:19.581Z",
   "eintraege": [
     {
       "rubrik": "news",
-      "titel": "Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
+      "titel": "40C3: Warum die EU-Staaten die EUDI-Wallet-Frist gerissen haben",
       "quelle": "heise Security",
-      "datum": "2026-12-26T15:02:00.000Z",
-      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html",
-      "bild": "/daten/feed/img/1d92c628dfcb8912.jpg",
-      "teaser": "IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister."
+      "datum": "2026-12-27T19:51:00.000Z",
+      "url": "https://www.heise.de/news/40C3-Warum-die-EU-Staaten-die-EUDI-Wallet-Frist-gerissen-haben-11572233.html",
+      "bild": "/daten/feed/img/c84dcb9ef487674e.jpg",
+      "teaser": "Bianca Kastl erklärt auf dem 40C3, warum die EU-Staaten die EUDI-Wallet-Frist verpasst haben und was bei Funktionen und Zertifizierung noch offen ist."
+    },
+    {
+      "rubrik": "news",
+      "titel": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
+      "quelle": "heise Security",
+      "datum": "2026-12-27T17:15:00.000Z",
+      "url": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html",
+      "bild": "/daten/feed/img/315ccafd7a6840d8.png",
+      "teaser": "Seit Heiligabend sind Nature.com, Springer Nature Link und das Einreichungssystem Snapp nicht erreichbar. Der Verlag meldet einen Sicherheitsvorfall."
     },
     {
       "rubrik": "news",
@@ -18,15 +27,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
       "bild": "/daten/feed/img/66f82ce39b4bda43.jpg",
       "teaser": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches…"
-    },
-    {
-      "rubrik": "news",
-      "titel": "Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
-      "quelle": "heise Security",
-      "datum": "2026-12-26T00:39:00.000Z",
-      "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html",
-      "bild": "/daten/feed/img/2c932ba5416c0423.png",
-      "teaser": "Vor falscher Gefahr warnen E-Mails mit CCC-Absender. Über 5.000 Adressaten wurden bedrängt, nicht zum 40C3 nach Hamburg zu kommen. Im RT war eine API offen."
     },
     {
       "rubrik": "news",
@@ -93,12 +93,39 @@
     },
     {
       "rubrik": "angriffe",
-      "titel": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "titel": "Cyberangriff auf Adesso: Kundendaten betroffen",
+      "quelle": "heise Security",
+      "datum": "2026-12-27T16:50:00.000Z",
+      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+      "bild": "/daten/feed/img/6e542a889cd1f805.jpg",
+      "teaser": "Die IT-Beratung Adesso meldet einen Cyberangriff auf Projektmanagement-Tools. Auch Kunden und Behörden wurden informiert."
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Vodafone data breach exposes banking details of some UK customers",
       "quelle": "BleepingComputer",
-      "datum": "2026-12-26T16:49:38.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "bild": "/daten/feed/img/0a46e494c6100816.jpg",
-      "teaser": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]"
+      "datum": "2026-12-27T16:40:59.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "bild": "/daten/feed/img/76d399db00850fbc.jpg",
+      "teaser": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Kryptobörse Coinbase erleidet Cyberangriff",
+      "quelle": "heise Security",
+      "datum": "2026-12-27T15:49:00.000Z",
+      "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html",
+      "bild": "/daten/feed/img/f908c28c029f862f.jpg",
+      "teaser": "Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet."
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Rogers warns of data breach impacting internet and TV customers",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-27T15:37:46.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "bild": "/daten/feed/img/c733cfc02fb56e39.jpg",
+      "teaser": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
     },
     {
       "rubrik": "angriffe",
@@ -108,33 +135,6 @@
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "bild": "/daten/feed/img/fd03a804819760c2.jpg",
       "teaser": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-26T06:46:11.000Z",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "bild": "/daten/feed/img/70e68a8d1d3a9e91.png",
-      "teaser": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-25T15:21:32.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "bild": "/daten/feed/img/33075a5450a060c5.jpg",
-      "teaser": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Datenlecks bei Kalorienzähler-App Yazio und Nestlé",
-      "quelle": "heise Security",
-      "datum": "2026-12-23T08:28:00.000Z",
-      "url": "https://www.heise.de/news/Datenlecks-bei-Kalorienzaehler-App-Yazio-und-Nestle-11570235.html",
-      "bild": "/daten/feed/img/6d206503a1c4eca8.jpg",
-      "teaser": "Bereits Mitte November kam es zum Datenabfluss bei der Diät-App Yazio. Auch beim Lebensmittelkonzern Nestlé kopierten Angreifer Daten."
     },
     {
       "rubrik": "angriffe",
@@ -327,21 +327,21 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-23T15:00:10.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "bild": "/daten/feed/img/589c5f271ef259bc.jpg",
-      "teaser": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "Anthropic’s Offer to Fund Biology Research",
       "quelle": "Schneier on Security",
       "datum": "2026-12-23T12:01:00.000Z",
       "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
       "bild": "/daten/feed/cover-ki-durchbrueche.svg",
       "teaser": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "XSS golfing with AI",
+      "quelle": "PortSwigger Research",
+      "datum": "2026-12-22T13:55:03.000Z",
+      "url": "https://portswigger.net/research/xss-golfing-with-ai",
+      "bild": "/daten/feed/img/3425bba36f5b35c6.png",
+      "teaser": "In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector"
     },
     {
       "rubrik": "ki-durchbrueche",
