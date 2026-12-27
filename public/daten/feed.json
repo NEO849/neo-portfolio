@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-27T05:57:35.646Z",
+  "erzeugt": "2026-12-27T13:34:53.829Z",
   "eintraege": [
     {
       "rubrik": "news",
@@ -273,21 +273,30 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Quoting Sholto Douglas, Anthropic",
+      "titel": "Publishing Git repos with a static site generator",
       "quelle": "Simon Willison",
-      "datum": "2026-12-26T05:10:47.000Z",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "datum": "2026-12-27T12:25:25.000Z",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
       "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are…"
+      "teaser": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which…"
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Pelican brass band Christmas carols",
+      "titel": "Endings and Beginnings",
       "quelle": "Simon Willison",
-      "datum": "2026-12-25T15:45:33.000Z",
-      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-      "bild": "/daten/feed/img/313b603db9534655.webp",
-      "teaser": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the…"
+      "datum": "2026-12-27T11:54:04.000Z",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
+      "quelle": "heise Security",
+      "datum": "2026-12-27T09:48:00.000Z",
+      "url": "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html",
+      "bild": "/daten/feed/img/93e3b02bcd5dc155.jpg",
+      "teaser": "Endpoint-Security-Spezialist Tanium nutzte seine Hauskonferenz, um Kurs in Richtung Agentic Defense zu setzen. Das hat auch mit den Usern zu tun. Ein Rückblick."
     },
     {
       "rubrik": "ki-durchbrueche",
@@ -333,15 +342,6 @@
       "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
       "bild": "/daten/feed/cover-ki-durchbrueche.svg",
       "teaser": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
-      "quelle": "heise Security",
-      "datum": "2026-12-23T07:23:00.000Z",
-      "url": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html",
-      "bild": "/daten/feed/img/74105da8bf4b79f9.jpg",
-      "teaser": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform."
     },
     {
       "rubrik": "ki-durchbrueche",
