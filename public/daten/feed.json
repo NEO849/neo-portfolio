@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-26T22:00:00.888Z",
+  "erzeugt": "2026-12-27T05:57:35.646Z",
   "eintraege": [
     {
       "rubrik": "news",
@@ -358,7 +358,7 @@
       "quelle": "xpnsec (Adam Chester)",
       "datum": "2026-07-29T23:19:16.000Z",
       "url": "https://blog.xpnsec.com/disposable-tooling/",
-      "bild": "/daten/feed/img/e593575529f68daf.webp",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
       "teaser": "In this post I walk through each major milestone that has been taken in my quest to explore building LLM-generated Mythic agents from prompt to deployment. Starting at the beginning, I’ll show what worked, what didn’t…"
     }
   ]
