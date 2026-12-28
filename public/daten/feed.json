@@ -1,6 +1,24 @@
 {
-  "erzeugt": "2026-12-28T06:53:55.640Z",
+  "erzeugt": "2026-12-28T22:39:05.656Z",
   "eintraege": [
+    {
+      "rubrik": "news",
+      "titel": "Geheimdienstreform ist „Traum für autoritäre Regierungen“: Klagen angekündigt",
+      "quelle": "heise Security",
+      "datum": "2026-12-28T21:17:00.000Z",
+      "url": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html",
+      "bild": "/daten/feed/img/c0ff7a07c8c9381a.png",
+      "teaser": "Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden."
+    },
+    {
+      "rubrik": "news",
+      "titel": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
+      "quelle": "heise Security",
+      "datum": "2026-12-28T12:48:00.000Z",
+      "url": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html",
+      "bild": "/daten/feed/img/1a09c1c2a18d1340.jpg",
+      "teaser": "Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz."
+    },
     {
       "rubrik": "news",
       "titel": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
@@ -57,24 +75,6 @@
     },
     {
       "rubrik": "news",
-      "titel": "Meta Spies on Muse Conversations",
-      "quelle": "Schneier on Security",
-      "datum": "2026-12-21T12:02:10.000Z",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "bild": "/daten/feed/cover-news.svg",
-      "teaser": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that…"
-    },
-    {
-      "rubrik": "news",
-      "titel": "Stop the STOP CSAM Act",
-      "quelle": "Cryptography Engineering",
-      "datum": "2026-12-11T15:48:04.000Z",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "bild": "/daten/feed/img/4812cc6092536409.jpg",
-      "teaser": "This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one. I wanted to put it somewhere more permanent. I realize everyone has bigger things to worry about right now. But while we were all…"
-    },
-    {
-      "rubrik": "news",
       "titel": "Understanding the Root Cause of CVE‑2026‑119618",
       "quelle": "Praetorian",
       "datum": "2026-11-24T21:16:56.000Z",
@@ -93,48 +93,48 @@
     },
     {
       "rubrik": "angriffe",
-      "titel": "Vodafone data breach exposes banking details of some UK customers",
+      "titel": "Blackboard confirms security breach behind global LMS outage",
       "quelle": "BleepingComputer",
-      "datum": "2026-12-27T16:40:59.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "bild": "/daten/feed/img/76d399db00850fbc.jpg",
-      "teaser": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
+      "datum": "2026-12-28T21:37:41.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "bild": "/daten/feed/img/e688d034675a69e4.jpg",
+      "teaser": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]"
     },
     {
       "rubrik": "angriffe",
-      "titel": "Rogers warns of data breach impacting internet and TV customers",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-27T15:37:46.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "bild": "/daten/feed/img/c733cfc02fb56e39.jpg",
-      "teaser": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
+      "titel": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
+      "quelle": "heise Security",
+      "datum": "2026-12-28T18:39:00.000Z",
+      "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html",
+      "bild": "/daten/feed/img/aee7b2e1a4dd26aa.png",
+      "teaser": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware."
     },
     {
       "rubrik": "angriffe",
-      "titel": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "titel": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
       "quelle": "The Hacker News",
-      "datum": "2026-12-26T08:47:44.000Z",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "bild": "/daten/feed/img/fd03a804819760c2.jpg",
-      "teaser": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident…"
+      "datum": "2026-12-28T17:00:39.000Z",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "bild": "/daten/feed/img/5a7c53be67228a45.png",
+      "teaser": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the…"
     },
     {
       "rubrik": "angriffe",
-      "titel": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "titel": "Root-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
+      "quelle": "heise Security",
+      "datum": "2026-12-28T16:57:00.000Z",
+      "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
+      "bild": "/daten/feed/img/e07e38fbd3557c4f.png",
+      "teaser": "Beim 40C3 präsentierten Georg Felber und Johannes Berndorfer den ersten vollständigen Remote-Exploit des Starlink-Nutzerterminals."
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
       "quelle": "The Hacker News",
-      "datum": "2026-12-26T06:46:11.000Z",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "bild": "/daten/feed/img/70e68a8d1d3a9e91.png",
-      "teaser": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Escaping the Lean web editor's sandbox",
-      "quelle": "Trail of Bits",
-      "datum": "2026-12-22T12:00:00.000Z",
-      "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
-      "bild": "/daten/feed/img/77019e8e17cca5f4.webp",
-      "teaser": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in…"
+      "datum": "2026-12-28T16:27:40.000Z",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "bild": "/daten/feed/img/337624e25d5c6f9c.jpg",
+      "teaser": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal…"
     },
     {
       "rubrik": "angriffe",
@@ -183,6 +183,15 @@
     },
     {
       "rubrik": "schwachstellen",
+      "titel": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-28T19:59:35.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "bild": "/daten/feed/img/bcb2db68c27682eb.jpg",
+      "teaser": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]"
+    },
+    {
+      "rubrik": "schwachstellen",
       "titel": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
       "quelle": "The Hacker News",
       "datum": "2026-12-28T05:46:55.000Z",
@@ -207,15 +216,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
       "bild": "/daten/feed/img/c99bd9119ae36fa3.jpg",
       "teaser": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency…"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-24T13:02:50.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "bild": "/daten/feed/img/4b5d359119080ea4.jpg",
-      "teaser": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
     },
     {
       "rubrik": "schwachstellen",
@@ -273,6 +273,51 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern",
+      "quelle": "heise Security",
+      "datum": "2026-12-28T16:49:00.000Z",
+      "url": "https://www.heise.de/news/Google-Massnahmen-sollen-Gemini-Modelle-am-Knacken-von-Verschluesselung-hindern-11572674.html",
+      "bild": "/daten/feed/img/a202dfdf5225431e.jpg",
+      "teaser": "Google will nicht, dass man seine KI-Modelle gegen Verschlüsselung nutzt, und trifft technische Vorkehrungen."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Unbefugter Zugriff auf Mistral-Sandboxes: API-Schlüssel in Gefahr",
+      "quelle": "heise Security",
+      "datum": "2026-12-28T16:04:00.000Z",
+      "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html",
+      "bild": "/daten/feed/img/4219bbc4d67862ff.jpg",
+      "teaser": "Unbefugte griffen unlängst auf Sandboxes von Mistral zu. Was genau erbeutet wurde, ist unklar. Darunter könnten aber brisante API-Schlüssel und Quellcode sein."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-28T15:47:05.000Z",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "bild": "/daten/feed/img/ab265250a3a3cd27.jpg",
+      "teaser": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Mistral AI discloses breach, asks users to rotate credentials",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-28T15:45:22.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "bild": "/daten/feed/img/1bbeb749d8bce13a.jpg",
+      "teaser": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Anthropic removes Claude app system scanner after privacy backlash",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-28T15:23:54.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "bild": "/daten/feed/img/304d4c97df73f89f.jpg",
+      "teaser": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
       "quelle": "The Hacker News",
       "datum": "2026-12-28T04:34:56.000Z",
@@ -291,66 +336,21 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Endings and Beginnings",
-      "quelle": "Simon Willison",
-      "datum": "2026-12-27T11:54:04.000Z",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Anthropic’s 222 Cryptography Research Results",
-      "quelle": "Schneier on Security",
-      "datum": "2026-12-24T12:07:46.000Z",
-      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-24T09:24:19.000Z",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "bild": "/daten/feed/img/0994834ed7f7e380.jpg",
-      "teaser": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Anthropic’s Offer to Fund Biology Research",
-      "quelle": "Schneier on Security",
-      "datum": "2026-12-23T12:01:00.000Z",
-      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "XSS golfing with AI",
-      "quelle": "PortSwigger Research",
-      "datum": "2026-12-22T13:55:03.000Z",
-      "url": "https://portswigger.net/research/xss-golfing-with-ai",
-      "bild": "/daten/feed/img/3425bba36f5b35c6.png",
-      "teaser": "In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "quelle": "Hugging Face Blog",
-      "datum": "2026-12-21T18:12:39.000Z",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": ""
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "quelle": "Interconnects (Nathan Lambert)",
       "datum": "2026-12-19T14:24:43.000Z",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "bild": "/daten/feed/img/039afa9e3ed237a9.jpg",
       "teaser": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "quelle": "Import AI (Jack Clark)",
+      "datum": "2026-12-07T14:02:45.000Z",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "bild": "/daten/feed/img/d5473e5c36511584.png",
+      "teaser": "Who decides about the moon?"
     },
     {
       "rubrik": "ki-durchbrueche",
