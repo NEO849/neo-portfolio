@@ -1,24 +1,6 @@
 {
-  "erzeugt": "2026-12-27T22:26:19.581Z",
+  "erzeugt": "2026-12-28T06:53:55.640Z",
   "eintraege": [
-    {
-      "rubrik": "news",
-      "titel": "40C3: Warum die EU-Staaten die EUDI-Wallet-Frist gerissen haben",
-      "quelle": "heise Security",
-      "datum": "2026-12-27T19:51:00.000Z",
-      "url": "https://www.heise.de/news/40C3-Warum-die-EU-Staaten-die-EUDI-Wallet-Frist-gerissen-haben-11572233.html",
-      "bild": "/daten/feed/img/c84dcb9ef487674e.jpg",
-      "teaser": "Bianca Kastl erklärt auf dem 40C3, warum die EU-Staaten die EUDI-Wallet-Frist verpasst haben und was bei Funktionen und Zertifizierung noch offen ist."
-    },
-    {
-      "rubrik": "news",
-      "titel": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
-      "quelle": "heise Security",
-      "datum": "2026-12-27T17:15:00.000Z",
-      "url": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html",
-      "bild": "/daten/feed/img/315ccafd7a6840d8.png",
-      "teaser": "Seit Heiligabend sind Nature.com, Springer Nature Link und das Einreichungssystem Snapp nicht erreichbar. Der Verlag meldet einen Sicherheitsvorfall."
-    },
     {
       "rubrik": "news",
       "titel": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
@@ -75,6 +57,24 @@
     },
     {
       "rubrik": "news",
+      "titel": "Meta Spies on Muse Conversations",
+      "quelle": "Schneier on Security",
+      "datum": "2026-12-21T12:02:10.000Z",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "bild": "/daten/feed/cover-news.svg",
+      "teaser": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that…"
+    },
+    {
+      "rubrik": "news",
+      "titel": "Stop the STOP CSAM Act",
+      "quelle": "Cryptography Engineering",
+      "datum": "2026-12-11T15:48:04.000Z",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "bild": "/daten/feed/img/4812cc6092536409.jpg",
+      "teaser": "This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one. I wanted to put it somewhere more permanent. I realize everyone has bigger things to worry about right now. But while we were all…"
+    },
+    {
+      "rubrik": "news",
       "titel": "Understanding the Root Cause of CVE‑2026‑119618",
       "quelle": "Praetorian",
       "datum": "2026-11-24T21:16:56.000Z",
@@ -93,30 +93,12 @@
     },
     {
       "rubrik": "angriffe",
-      "titel": "Cyberangriff auf Adesso: Kundendaten betroffen",
-      "quelle": "heise Security",
-      "datum": "2026-12-27T16:50:00.000Z",
-      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
-      "bild": "/daten/feed/img/6e542a889cd1f805.jpg",
-      "teaser": "Die IT-Beratung Adesso meldet einen Cyberangriff auf Projektmanagement-Tools. Auch Kunden und Behörden wurden informiert."
-    },
-    {
-      "rubrik": "angriffe",
       "titel": "Vodafone data breach exposes banking details of some UK customers",
       "quelle": "BleepingComputer",
       "datum": "2026-12-27T16:40:59.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
       "bild": "/daten/feed/img/76d399db00850fbc.jpg",
       "teaser": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Kryptobörse Coinbase erleidet Cyberangriff",
-      "quelle": "heise Security",
-      "datum": "2026-12-27T15:49:00.000Z",
-      "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html",
-      "bild": "/daten/feed/img/f908c28c029f862f.jpg",
-      "teaser": "Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet."
     },
     {
       "rubrik": "angriffe",
@@ -135,6 +117,24 @@
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "bild": "/daten/feed/img/fd03a804819760c2.jpg",
       "teaser": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-26T06:46:11.000Z",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "bild": "/daten/feed/img/70e68a8d1d3a9e91.png",
+      "teaser": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Escaping the Lean web editor's sandbox",
+      "quelle": "Trail of Bits",
+      "datum": "2026-12-22T12:00:00.000Z",
+      "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+      "bild": "/daten/feed/img/77019e8e17cca5f4.webp",
+      "teaser": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in…"
     },
     {
       "rubrik": "angriffe",
@@ -183,6 +183,24 @@
     },
     {
       "rubrik": "schwachstellen",
+      "titel": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-28T05:46:55.000Z",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "bild": "/daten/feed/img/2ca6d37a3ecf24ab.jpg",
+      "teaser": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without…"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-28T04:16:20.000Z",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "bild": "/daten/feed/img/d71b56a6245dcb5b.jpg",
+      "teaser": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13…"
+    },
+    {
+      "rubrik": "schwachstellen",
       "titel": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
       "quelle": "BleepingComputer",
       "datum": "2026-12-26T15:32:34.000Z",
@@ -192,30 +210,12 @@
     },
     {
       "rubrik": "schwachstellen",
-      "titel": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-25T15:53:47.000Z",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "bild": "/daten/feed/img/9daaf45a5ee198fe.jpg",
-      "teaser": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL…"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
-      "quelle": "heise Security",
-      "datum": "2026-12-25T13:38:00.000Z",
-      "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html",
-      "bild": "/daten/feed/img/88d0356f7caf5971.jpg",
-      "teaser": "Über einen manipulierten Patch gelangte Schadcode in Debian testing und Ubuntu 26.10, der Angreifern volle Systemrechte verschaffte. Ein Fix steht bereit."
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-25T09:15:38.000Z",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "bild": "/daten/feed/img/2e4a0443290c839f.jpg",
-      "teaser": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this…"
+      "titel": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-24T13:02:50.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "bild": "/daten/feed/img/4b5d359119080ea4.jpg",
+      "teaser": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
     },
     {
       "rubrik": "schwachstellen",
@@ -273,6 +273,15 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-28T04:34:56.000Z",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "bild": "/daten/feed/img/8f4d2e47784478a0.jpg",
+      "teaser": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Publishing Git repos with a static site generator",
       "quelle": "Simon Willison",
       "datum": "2026-12-27T12:25:25.000Z",
@@ -288,24 +297,6 @@
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
       "bild": "/daten/feed/cover-ki-durchbrueche.svg",
       "teaser": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
-      "quelle": "heise Security",
-      "datum": "2026-12-27T09:48:00.000Z",
-      "url": "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html",
-      "bild": "/daten/feed/img/93e3b02bcd5dc155.jpg",
-      "teaser": "Endpoint-Security-Spezialist Tanium nutzte seine Hauskonferenz, um Kurs in Richtung Agentic Defense zu setzen. Das hat auch mit den Usern zu tun. Ein Rückblick."
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
-      "quelle": "heise Security",
-      "datum": "2026-12-24T14:36:00.000Z",
-      "url": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html",
-      "bild": "/daten/feed/img/e7bf034d71c5487c.png",
-      "teaser": "Zwei KI-generierte Paper heizen die Gerüchteküche um möglicherweise gebrochene ECC weiter an. Kathrin Stoll fragt sich: Ist das die Zukunft der Forschung?"
     },
     {
       "rubrik": "ki-durchbrueche",
@@ -342,6 +333,15 @@
       "url": "https://portswigger.net/research/xss-golfing-with-ai",
       "bild": "/daten/feed/img/3425bba36f5b35c6.png",
       "teaser": "In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "quelle": "Hugging Face Blog",
+      "datum": "2026-12-21T18:12:39.000Z",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": ""
     },
     {
       "rubrik": "ki-durchbrueche",
