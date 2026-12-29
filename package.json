@@ -29,8 +29,8 @@
     "framer-motion": "^12.23.24",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-helmet-async": "^3.0.0",
-    "react-router-dom": "^7.18.7",
+    "react-helmet-async": "^3.2.0",
+    "react-router-dom": "^7.18.8",
     "three": "^0.182.0"
   },
   "devDependencies": {
