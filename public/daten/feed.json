@@ -1,9 +1,18 @@
 {
-  "erzeugt": "2026-12-28T22:39:05.656Z",
+  "erzeugt": "2026-12-29T07:21:39.615Z",
   "eintraege": [
     {
       "rubrik": "news",
-      "titel": "Geheimdienstreform ist „Traum für autoritäre Regierungen“: Klagen angekündigt",
+      "titel": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-29T03:01:25.000Z",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "bild": "/daten/feed/img/7e63cccc9125f810.jpg",
+      "teaser": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug…"
+    },
+    {
+      "rubrik": "news",
+      "titel": "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt",
       "quelle": "heise Security",
       "datum": "2026-12-28T21:17:00.000Z",
       "url": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html",
@@ -57,15 +66,6 @@
     },
     {
       "rubrik": "news",
-      "titel": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-23T12:56:04.000Z",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "bild": "/daten/feed/img/e404bbb15f59f067.jpg",
-      "teaser": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker…"
-    },
-    {
-      "rubrik": "news",
       "titel": "Build a cryptographic inventory with Cryptogrep",
       "quelle": "Trail of Bits",
       "datum": "2026-12-23T12:00:00.000Z",
@@ -93,6 +93,33 @@
     },
     {
       "rubrik": "angriffe",
+      "titel": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-29T04:18:04.000Z",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "bild": "/daten/feed/img/2385caf007d6a39c.jpg",
+      "teaser": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-29T04:07:44.000Z",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "bild": "/daten/feed/img/9d9056136686db16.png",
+      "teaser": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Japan suspends some online services after My Number Portal breach",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-28T22:51:08.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "bild": "/daten/feed/img/3b8b22ec2e089a36.jpg",
+      "teaser": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]"
+    },
+    {
+      "rubrik": "angriffe",
       "titel": "Blackboard confirms security breach behind global LMS outage",
       "quelle": "BleepingComputer",
       "datum": "2026-12-28T21:37:41.000Z",
@@ -108,33 +135,6 @@
       "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html",
       "bild": "/daten/feed/img/aee7b2e1a4dd26aa.png",
       "teaser": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware."
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-28T17:00:39.000Z",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "bild": "/daten/feed/img/5a7c53be67228a45.png",
-      "teaser": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Root-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
-      "quelle": "heise Security",
-      "datum": "2026-12-28T16:57:00.000Z",
-      "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
-      "bild": "/daten/feed/img/e07e38fbd3557c4f.png",
-      "teaser": "Beim 40C3 präsentierten Georg Felber und Johannes Berndorfer den ersten vollständigen Remote-Exploit des Starlink-Nutzerterminals."
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-28T16:27:40.000Z",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "bild": "/daten/feed/img/337624e25d5c6f9c.jpg",
-      "teaser": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal…"
     },
     {
       "rubrik": "angriffe",
@@ -183,6 +183,15 @@
     },
     {
       "rubrik": "schwachstellen",
+      "titel": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-29T03:36:54.000Z",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "bild": "/daten/feed/img/9645cbcf49ed2cca.jpg",
+      "teaser": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates…"
+    },
+    {
+      "rubrik": "schwachstellen",
       "titel": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
       "quelle": "BleepingComputer",
       "datum": "2026-12-28T19:59:35.000Z",
@@ -198,15 +207,6 @@
       "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
       "bild": "/daten/feed/img/2ca6d37a3ecf24ab.jpg",
       "teaser": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without…"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-28T04:16:20.000Z",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "bild": "/daten/feed/img/d71b56a6245dcb5b.jpg",
-      "teaser": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13…"
     },
     {
       "rubrik": "schwachstellen",
@@ -273,6 +273,15 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-29T03:18:00.000Z",
+      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "bild": "/daten/feed/img/70c4a46680b6f9eb.png",
+      "teaser": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern",
       "quelle": "heise Security",
       "datum": "2026-12-28T16:49:00.000Z",
@@ -318,15 +327,6 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-28T04:34:56.000Z",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "bild": "/daten/feed/img/8f4d2e47784478a0.jpg",
-      "teaser": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "Publishing Git repos with a static site generator",
       "quelle": "Simon Willison",
       "datum": "2026-12-27T12:25:25.000Z",
@@ -336,21 +336,21 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Endings and Beginnings",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-27T11:54:04.000Z",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "quelle": "Interconnects (Nathan Lambert)",
       "datum": "2026-12-19T14:24:43.000Z",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "bild": "/daten/feed/img/039afa9e3ed237a9.jpg",
       "teaser": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "quelle": "Import AI (Jack Clark)",
-      "datum": "2026-12-07T14:02:45.000Z",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "bild": "/daten/feed/img/d5473e5c36511584.png",
-      "teaser": "Who decides about the moon?"
     },
     {
       "rubrik": "ki-durchbrueche",
