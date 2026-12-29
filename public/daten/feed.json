@@ -1,6 +1,15 @@
 {
-  "erzeugt": "2026-12-29T07:21:39.615Z",
+  "erzeugt": "2026-12-29T20:07:10.494Z",
   "eintraege": [
+    {
+      "rubrik": "news",
+      "titel": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-29T16:07:53.000Z",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "bild": "/daten/feed/img/29ded48e20412228.jpg",
+      "teaser": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow…"
+    },
     {
       "rubrik": "news",
       "titel": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
@@ -30,15 +39,6 @@
     },
     {
       "rubrik": "news",
-      "titel": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-26T14:31:40.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "bild": "/daten/feed/img/66f82ce39b4bda43.jpg",
-      "teaser": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches…"
-    },
-    {
-      "rubrik": "news",
       "titel": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
       "quelle": "Schneier on Security",
       "datum": "2026-12-25T22:01:41.000Z",
@@ -57,21 +57,21 @@
     },
     {
       "rubrik": "news",
-      "titel": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-24T06:32:03.000Z",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "bild": "/daten/feed/img/f1fa57aa46487f65.jpg",
-      "teaser": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a…"
-    },
-    {
-      "rubrik": "news",
       "titel": "Build a cryptographic inventory with Cryptogrep",
       "quelle": "Trail of Bits",
       "datum": "2026-12-23T12:00:00.000Z",
       "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
       "bild": "/daten/feed/img/1e738f8d81c90f2b.webp",
       "teaser": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep , a static analysis tool that finds and inventories cryptographic…"
+    },
+    {
+      "rubrik": "news",
+      "titel": "Meta Spies on Muse Conversations",
+      "quelle": "Schneier on Security",
+      "datum": "2026-12-21T12:02:10.000Z",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "bild": "/daten/feed/cover-news.svg",
+      "teaser": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that…"
     },
     {
       "rubrik": "news",
@@ -93,48 +93,48 @@
     },
     {
       "rubrik": "angriffe",
+      "titel": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
+      "quelle": "heise Security",
+      "datum": "2026-12-29T17:00:00.000Z",
+      "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html",
+      "bild": "/daten/feed/img/cefd50fb92345da8.jpg",
+      "teaser": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien."
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Wyoming declares state of emergency after flood of cyberattacks",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-29T16:32:43.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "bild": "/daten/feed/img/6ac4d0fde1abbefd.jpg",
+      "teaser": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-29T16:11:48.000Z",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "bild": "/daten/feed/img/662e78be55386657.jpg",
+      "teaser": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Red Hat takes Ansible Galaxy offline following security breach",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-29T12:28:42.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "bild": "/daten/feed/img/7708557ceb463896.jpg",
+      "teaser": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]"
+    },
+    {
+      "rubrik": "angriffe",
       "titel": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
       "quelle": "The Hacker News",
       "datum": "2026-12-29T04:18:04.000Z",
       "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
       "bild": "/daten/feed/img/2385caf007d6a39c.jpg",
       "teaser": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-29T04:07:44.000Z",
-      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "bild": "/daten/feed/img/9d9056136686db16.png",
-      "teaser": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Japan suspends some online services after My Number Portal breach",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-28T22:51:08.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "bild": "/daten/feed/img/3b8b22ec2e089a36.jpg",
-      "teaser": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Blackboard confirms security breach behind global LMS outage",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-28T21:37:41.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "bild": "/daten/feed/img/e688d034675a69e4.jpg",
-      "teaser": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
-      "quelle": "heise Security",
-      "datum": "2026-12-28T18:39:00.000Z",
-      "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html",
-      "bild": "/daten/feed/img/aee7b2e1a4dd26aa.png",
-      "teaser": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware."
     },
     {
       "rubrik": "angriffe",
@@ -183,39 +183,39 @@
     },
     {
       "rubrik": "schwachstellen",
-      "titel": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-29T03:36:54.000Z",
-      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-      "bild": "/daten/feed/img/9645cbcf49ed2cca.jpg",
-      "teaser": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates…"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "titel": "Hackers exploit critical RCE flaw in ByteDance AI agent",
       "quelle": "BleepingComputer",
-      "datum": "2026-12-28T19:59:35.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "bild": "/daten/feed/img/bcb2db68c27682eb.jpg",
-      "teaser": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]"
+      "datum": "2026-12-29T19:17:32.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "bild": "/daten/feed/img/54d61687d2408122.jpg",
+      "teaser": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
     },
     {
       "rubrik": "schwachstellen",
-      "titel": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "titel": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
       "quelle": "The Hacker News",
-      "datum": "2026-12-28T05:46:55.000Z",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "bild": "/daten/feed/img/2ca6d37a3ecf24ab.jpg",
-      "teaser": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without…"
+      "datum": "2026-12-29T12:46:39.000Z",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "bild": "/daten/feed/img/a608e95cefe55d35.jpg",
+      "teaser": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The…"
     },
     {
       "rubrik": "schwachstellen",
-      "titel": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-26T15:32:34.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "bild": "/daten/feed/img/c99bd9119ae36fa3.jpg",
-      "teaser": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency…"
+      "titel": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-29T12:31:15.000Z",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "bild": "/daten/feed/img/570fd2475042496a.jpg",
+      "teaser": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE…"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich",
+      "quelle": "heise Security",
+      "datum": "2026-12-29T11:27:00.000Z",
+      "url": "https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html",
+      "bild": "/daten/feed/img/7f438fb404143201.png",
+      "teaser": "Auf dem 40C3 sprachen wir mit Sicherheitsforscher Martin Tschirsich darüber, wie es möglich ist, fremde digitale Identitäten in der „d-you“-Wallet zu kapern."
     },
     {
       "rubrik": "schwachstellen",
@@ -273,12 +273,57 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "titel": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
       "quelle": "The Hacker News",
-      "datum": "2026-12-29T03:18:00.000Z",
-      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-      "bild": "/daten/feed/img/70c4a46680b6f9eb.png",
-      "teaser": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and…"
+      "datum": "2026-12-29T16:11:45.000Z",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "bild": "/daten/feed/img/357c866bbff49972.jpg",
+      "teaser": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-29T15:00:16.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "bild": "/daten/feed/img/409623e035f3226f.jpg",
+      "teaser": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Hidden Claude Code data collector used on less than 10% of users",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-29T14:43:10.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "bild": "/daten/feed/img/84c5bbc2292144a6.jpg",
+      "teaser": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "A Defensive Framework to Mitigate Agentic Attacks",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-29T12:15:11.000Z",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "bild": "/daten/feed/img/731f63009d0011ea.jpg",
+      "teaser": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "On the AI Cryptography “Crisis”",
+      "quelle": "Schneier on Security",
+      "datum": "2026-12-29T12:04:28.000Z",
+      "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Tag 2 des 40C3: Netzneutralität, Nachrichtendienstreform und Pendeluhren",
+      "quelle": "heise Security",
+      "datum": "2026-12-29T10:40:00.000Z",
+      "url": "https://www.heise.de/news/Tag-2-des-40C3-Netzneutralitaet-Nachrichtendienstreform-und-Pendeluhren-11572832.html",
+      "bild": "/daten/feed/img/3b8625ec26d6dc84.png",
+      "teaser": "Am zweiten Congress-Tag beschäftigten sich Vorträge mit staatlichen Angriffen auf die Bürgerrechte, Chancen und Gefahren von KI-Nutzung, aber auch dem Uhrenbau."
     },
     {
       "rubrik": "ki-durchbrueche",
@@ -291,57 +336,12 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Unbefugter Zugriff auf Mistral-Sandboxes: API-Schlüssel in Gefahr",
-      "quelle": "heise Security",
-      "datum": "2026-12-28T16:04:00.000Z",
-      "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html",
-      "bild": "/daten/feed/img/4219bbc4d67862ff.jpg",
-      "teaser": "Unbefugte griffen unlängst auf Sandboxes von Mistral zu. Was genau erbeutet wurde, ist unklar. Darunter könnten aber brisante API-Schlüssel und Quellcode sein."
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-28T15:47:05.000Z",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "bild": "/daten/feed/img/ab265250a3a3cd27.jpg",
-      "teaser": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Mistral AI discloses breach, asks users to rotate credentials",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-28T15:45:22.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "bild": "/daten/feed/img/1bbeb749d8bce13a.jpg",
-      "teaser": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Anthropic removes Claude app system scanner after privacy backlash",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-28T15:23:54.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "bild": "/daten/feed/img/304d4c97df73f89f.jpg",
-      "teaser": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "Publishing Git repos with a static site generator",
       "quelle": "Simon Willison",
       "datum": "2026-12-27T12:25:25.000Z",
       "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
       "bild": "/daten/feed/cover-ki-durchbrueche.svg",
       "teaser": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Endings and Beginnings",
-      "quelle": "Simon Willison",
-      "datum": "2026-12-27T11:54:04.000Z",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who…"
     },
     {
       "rubrik": "ki-durchbrueche",
