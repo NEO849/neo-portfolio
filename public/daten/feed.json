@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-29T20:07:10.494Z",
+  "erzeugt": "2026-12-30T06:46:34.777Z",
   "eintraege": [
     {
       "rubrik": "news",
@@ -93,6 +93,33 @@
     },
     {
       "rubrik": "angriffe",
+      "titel": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-30T05:18:45.000Z",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "bild": "/daten/feed/img/12bc86692db22d20.jpg",
+      "teaser": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-30T02:38:42.000Z",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "bild": "/daten/feed/img/2fcb15a2d76744cb.jpg",
+      "teaser": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "quelle": "Krebs on Security",
+      "datum": "2026-12-29T23:17:21.000Z",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "bild": "/daten/feed/cover-angriffe.svg",
+      "teaser": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far…"
+    },
+    {
+      "rubrik": "angriffe",
       "titel": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
       "quelle": "heise Security",
       "datum": "2026-12-29T17:00:00.000Z",
@@ -108,33 +135,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
       "bild": "/daten/feed/img/6ac4d0fde1abbefd.jpg",
       "teaser": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-29T16:11:48.000Z",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "bild": "/daten/feed/img/662e78be55386657.jpg",
-      "teaser": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Red Hat takes Ansible Galaxy offline following security breach",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-29T12:28:42.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "bild": "/daten/feed/img/7708557ceb463896.jpg",
-      "teaser": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-29T04:18:04.000Z",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "bild": "/daten/feed/img/2385caf007d6a39c.jpg",
-      "teaser": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day…"
     },
     {
       "rubrik": "angriffe",
@@ -183,6 +183,15 @@
     },
     {
       "rubrik": "schwachstellen",
+      "titel": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-29T20:36:45.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "bild": "/daten/feed/img/5655996fddb1eb5f.jpg",
+      "teaser": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]"
+    },
+    {
+      "rubrik": "schwachstellen",
       "titel": "Hackers exploit critical RCE flaw in ByteDance AI agent",
       "quelle": "BleepingComputer",
       "datum": "2026-12-29T19:17:32.000Z",
@@ -207,15 +216,6 @@
       "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
       "bild": "/daten/feed/img/570fd2475042496a.jpg",
       "teaser": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE…"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich",
-      "quelle": "heise Security",
-      "datum": "2026-12-29T11:27:00.000Z",
-      "url": "https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html",
-      "bild": "/daten/feed/img/7f438fb404143201.png",
-      "teaser": "Auf dem 40C3 sprachen wir mit Sicherheitsforscher Martin Tschirsich darüber, wie es möglich ist, fremde digitale Identitäten in der „d-you“-Wallet zu kapern."
     },
     {
       "rubrik": "schwachstellen",
@@ -273,6 +273,33 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Jarvis",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-30T01:28:11.000Z",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Quoting Amos Wenger",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-30T01:19:23.000Z",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "2026 Interconnects year in review",
+      "quelle": "Interconnects (Nathan Lambert)",
+      "datum": "2026-12-29T21:40:05.000Z",
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "bild": "/daten/feed/img/f879f5d1c3c59b05.jpg",
+      "teaser": "Four years writing every week about AI."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
       "quelle": "The Hacker News",
       "datum": "2026-12-29T16:11:45.000Z",
@@ -318,39 +345,12 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Tag 2 des 40C3: Netzneutralität, Nachrichtendienstreform und Pendeluhren",
-      "quelle": "heise Security",
-      "datum": "2026-12-29T10:40:00.000Z",
-      "url": "https://www.heise.de/news/Tag-2-des-40C3-Netzneutralitaet-Nachrichtendienstreform-und-Pendeluhren-11572832.html",
-      "bild": "/daten/feed/img/3b8625ec26d6dc84.png",
-      "teaser": "Am zweiten Congress-Tag beschäftigten sich Vorträge mit staatlichen Angriffen auf die Bürgerrechte, Chancen und Gefahren von KI-Nutzung, aber auch dem Uhrenbau."
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern",
-      "quelle": "heise Security",
-      "datum": "2026-12-28T16:49:00.000Z",
-      "url": "https://www.heise.de/news/Google-Massnahmen-sollen-Gemini-Modelle-am-Knacken-von-Verschluesselung-hindern-11572674.html",
-      "bild": "/daten/feed/img/a202dfdf5225431e.jpg",
-      "teaser": "Google will nicht, dass man seine KI-Modelle gegen Verschlüsselung nutzt, und trifft technische Vorkehrungen."
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Publishing Git repos with a static site generator",
-      "quelle": "Simon Willison",
-      "datum": "2026-12-27T12:25:25.000Z",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-      "quelle": "Interconnects (Nathan Lambert)",
-      "datum": "2026-12-19T14:24:43.000Z",
-      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "bild": "/daten/feed/img/039afa9e3ed237a9.jpg",
-      "teaser": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
+      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "quelle": "Import AI (Jack Clark)",
+      "datum": "2026-12-07T14:02:45.000Z",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "bild": "/daten/feed/img/d5473e5c36511584.png",
+      "teaser": "Who decides about the moon?"
     },
     {
       "rubrik": "ki-durchbrueche",
