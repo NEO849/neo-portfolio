@@ -18,6 +18,18 @@ export default function ImpressumSeite() {
           <GlanzTitel element="h1" sofort klassen="font-display text-2xl md:text-[2rem] font-bold mb-8" kinder="Impressum" />
 
           <div className="space-y-6 text-sm leading-relaxed text-white/70">
+            <p>
+              Dieses Impressum gilt auch für den YouTube-Kanal „Glutpunkt“:{" "}
+              <a
+                href="https://www.youtube.com/@glutpunkt"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-akzent-400 hover:text-akzent-300 transition-colors break-words"
+              >
+                https://www.youtube.com/@glutpunkt
+              </a>
+            </p>
+
             <section>
               <h2 className="font-display text-base font-bold text-white mb-2">Angaben gemäß § 5 DDG</h2>
               <div className="flex items-start gap-5">

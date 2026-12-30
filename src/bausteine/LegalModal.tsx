@@ -92,6 +92,18 @@ function ZeileKopierbar({ label, wert }: { label: string; wert: string }) {
 function ImpressumInhalt() {
   return (
     <div className="space-y-6">
+      <Absatz>
+        Dieses Impressum gilt auch für den YouTube-Kanal „Glutpunkt“:{" "}
+        <a
+          href="https://www.youtube.com/@glutpunkt"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-cyber-400/70 hover:text-cyber-400 transition break-words"
+        >
+          https://www.youtube.com/@glutpunkt
+        </a>
+      </Absatz>
+
       <Abschnitt titel="Angaben gemäß § 5 DDG">
         <Zeile label="Name" wert="Michael Fleps" />
         <Zeile label="Unternehmen" wert="FREE DATA Solutions" />
