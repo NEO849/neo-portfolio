@@ -149,16 +149,16 @@ function ImpressumInhalt() {
 function DatenschutzInhalt() {
   return (
     <div className="space-y-6">
-      <Abschnitt titel="Hosting: Vercel Inc.">
+      <Abschnitt titel="Hosting: Cloudflare, Inc.">
         <Absatz>
-          Diese Website wird bei Vercel Inc. (340 Pine Street, Suite 900, San Francisco, CA 94104, USA)
-          gehostet und weltweit über deren CDN ausgeliefert. Beim Seitenaufruf übermittelt Ihr Browser
-          technisch notwendige Verbindungsdaten (IP-Adresse, Browser-Typ, Datum/Uhrzeit). Diese werden
-          ausschließlich zur Bereitstellung des Dienstes verarbeitet.
+          Diese Website wird über Cloudflare Pages (Cloudflare, Inc., USA) bereitgestellt. Dabei werden
+          technisch notwendige Server-Logdaten (z. B. IP-Adresse, Zeitpunkt, abgerufene Seite) verarbeitet.
         </Absatz>
         <p className="text-xs text-white/55 leading-relaxed font-mono mt-2">
-          Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am sicheren Betrieb).
-          EU-Datenübermittlungen erfolgen auf Basis der EU-Standardvertragsklauseln.
+          Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (sicherer, stabiler Betrieb). Cloudflare ist
+          Auftragsverarbeiter (Art. 28 DSGVO); da es sich um einen US-Anbieter handelt, erfolgt die
+          Übermittlung auf Grundlage der EU-Standardvertragsklauseln (Art. 46 DSGVO), abgesichert durch
+          einen Auftragsverarbeitungsvertrag (Art. 28 DSGVO).
         </p>
       </Abschnitt>
 
