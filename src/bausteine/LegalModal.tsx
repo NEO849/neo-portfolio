@@ -148,7 +148,7 @@ function ImpressumInhalt() {
 
 function DatenschutzInhalt() {
   return (
-    <div className="space-y-6">
+    <div className="space-y-6" data-stand="2026-12-30">
       <Abschnitt titel="Hosting: Cloudflare, Inc.">
         <Absatz>
           Diese Website wird über Cloudflare Pages (Cloudflare, Inc., USA) bereitgestellt. Dabei werden
