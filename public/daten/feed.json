@@ -1,6 +1,24 @@
 {
-  "erzeugt": "2026-12-30T06:46:34.777Z",
+  "erzeugt": "2026-12-30T19:41:59.998Z",
   "eintraege": [
+    {
+      "rubrik": "news",
+      "titel": "Website der französischen Nationalversammlung gekapert",
+      "quelle": "heise Security",
+      "datum": "2026-12-30T15:15:00.000Z",
+      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
+      "bild": "/daten/feed/img/b14aa31e86bc3f5b.jpg",
+      "teaser": "In der Nacht auf Mittwoch erscheint auf der Webseite plötzlich die Botschaft eines Cyberkriminellen. Wartungsarbeiten laufen."
+    },
+    {
+      "rubrik": "news",
+      "titel": "BMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
+      "quelle": "heise Security",
+      "datum": "2026-12-30T14:44:00.000Z",
+      "url": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html",
+      "bild": "/daten/feed/img/b2f4cd3bf44a75d7.jpg",
+      "teaser": "Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern. Banken sind zum Start noch außen vor."
+    },
     {
       "rubrik": "news",
       "titel": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
@@ -18,24 +36,6 @@
       "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
       "bild": "/daten/feed/img/7e63cccc9125f810.jpg",
       "teaser": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug…"
-    },
-    {
-      "rubrik": "news",
-      "titel": "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt",
-      "quelle": "heise Security",
-      "datum": "2026-12-28T21:17:00.000Z",
-      "url": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html",
-      "bild": "/daten/feed/img/c0ff7a07c8c9381a.png",
-      "teaser": "Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden."
-    },
-    {
-      "rubrik": "news",
-      "titel": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
-      "quelle": "heise Security",
-      "datum": "2026-12-28T12:48:00.000Z",
-      "url": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html",
-      "bild": "/daten/feed/img/1a09c1c2a18d1340.jpg",
-      "teaser": "Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz."
     },
     {
       "rubrik": "news",
@@ -93,48 +93,57 @@
     },
     {
       "rubrik": "angriffe",
-      "titel": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-30T05:18:45.000Z",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "bild": "/daten/feed/img/12bc86692db22d20.jpg",
-      "teaser": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-30T02:38:42.000Z",
-      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "bild": "/daten/feed/img/2fcb15a2d76744cb.jpg",
-      "teaser": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Happy 17th Birthday to KrebsOnSecurity.com",
-      "quelle": "Krebs on Security",
-      "datum": "2026-12-29T23:17:21.000Z",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "titel": "Princess Cruises phishing emails use real customer booking data",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-30T16:31:42.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
       "bild": "/daten/feed/cover-angriffe.svg",
-      "teaser": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far…"
+      "teaser": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-30T15:26:18.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "bild": "/daten/feed/img/3d5092d8df6a8e2b.jpg",
+      "teaser": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
+      "quelle": "heise Security",
+      "datum": "2026-12-30T13:42:00.000Z",
+      "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html",
+      "bild": "/daten/feed/img/c310d57219d78316.jpg",
+      "teaser": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich."
     },
     {
       "rubrik": "angriffe",
       "titel": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
       "quelle": "heise Security",
-      "datum": "2026-12-29T17:00:00.000Z",
+      "datum": "2026-12-30T12:40:00.000Z",
       "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html",
       "bild": "/daten/feed/img/cefd50fb92345da8.jpg",
       "teaser": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien."
     },
     {
       "rubrik": "angriffe",
-      "titel": "Wyoming declares state of emergency after flood of cyberattacks",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-29T16:32:43.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "bild": "/daten/feed/img/6ac4d0fde1abbefd.jpg",
-      "teaser": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]"
+      "titel": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-30T11:42:48.000Z",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "bild": "/daten/feed/img/4ab85a5ac432b94e.jpg",
+      "teaser": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Ten Years of Doyensec",
+      "quelle": "Doyensec",
+      "datum": "2026-12-29T23:00:00.000Z",
+      "url": "https://blog.doyensec.com/2026/12/30/doyensec-ten-years.html",
+      "bild": "/daten/feed/img/521d9f92cb2f59d3.png",
+      "teaser": "Doyensec turned 10 years old! We incorporated the company on December 19th, 2016, and we didn’t want to let the year end without writing a few words about it. This is a “letter” from the two of us, Luca and John. Ten…"
     },
     {
       "rubrik": "angriffe",
@@ -165,21 +174,30 @@
     },
     {
       "rubrik": "angriffe",
-      "titel": "Glucose in the Air: Breaking CGMs Over Bluetooth",
-      "quelle": "Doyensec",
-      "datum": "2026-12-13T23:00:00.000Z",
-      "url": "https://blog.doyensec.com/2026/12/14/breaking-cgms-over-bluetooth.html",
-      "bild": "/daten/feed/img/a3f3b2ce1b2cccc7.jpg",
-      "teaser": "We’re back home, after our “Glucose in the Air: Wireless Medical IoT Without a Trust Anchor” presentation at Black Hat Europe . In Part 1 we introduced the Continuous Glucose Monitor (CGM) ecosystem, the four sensors…"
-    },
-    {
-      "rubrik": "angriffe",
       "titel": "Experimenting with Jev for Offensive Security",
       "quelle": "xpnsec (Adam Chester)",
       "datum": "2026-09-23T20:47:16.000Z",
       "url": "https://blog.xpnsec.com/articles/#jev-for-offsec",
       "bild": "/daten/feed/cover-angriffe.svg",
       "teaser": "This article looks at the Jev model and how it performs with offensive security tasks, including real-time OPSEC evaluation and hunting for sensitive files."
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-30T15:18:58.000Z",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "bild": "/daten/feed/img/30f90b393424e7c0.jpg",
+      "teaser": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on…"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-30T15:07:26.000Z",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "bild": "/daten/feed/img/4b6448527d07a0a8.jpg",
+      "teaser": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and…"
     },
     {
       "rubrik": "schwachstellen",
@@ -198,24 +216,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
       "bild": "/daten/feed/img/54d61687d2408122.jpg",
       "teaser": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-29T12:46:39.000Z",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "bild": "/daten/feed/img/a608e95cefe55d35.jpg",
-      "teaser": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The…"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-29T12:31:15.000Z",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "bild": "/daten/feed/img/570fd2475042496a.jpg",
-      "teaser": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE…"
     },
     {
       "rubrik": "schwachstellen",
@@ -273,21 +273,39 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
+      "quelle": "heise Security",
+      "datum": "2026-12-30T15:18:00.000Z",
+      "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html",
+      "bild": "/daten/feed/img/33744bd8536e172b.jpg",
+      "teaser": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Quoting Helen Toner",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-30T12:44:22.000Z",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Angriff auf Google: Code zweier KI-Modelle entwendet",
+      "quelle": "heise Security",
+      "datum": "2026-12-30T07:19:00.000Z",
+      "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html",
+      "bild": "/daten/feed/img/53d992a89e9a5b38.jpg",
+      "teaser": "Über Weihnachten erbeutete ein Angreifer Code zweier KI-Modelle der jüngsten Gemini-Generation. Ob auch Modellgewichte gestohlen wurden, lässt Google offen."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Jarvis",
       "quelle": "Simon Willison",
       "datum": "2026-12-30T01:28:11.000Z",
       "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
       "bild": "/daten/feed/cover-ki-durchbrueche.svg",
       "teaser": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Quoting Amos Wenger",
-      "quelle": "Simon Willison",
-      "datum": "2026-12-30T01:19:23.000Z",
-      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions…"
     },
     {
       "rubrik": "ki-durchbrueche",
@@ -333,24 +351,6 @@
       "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "bild": "/daten/feed/img/731f63009d0011ea.jpg",
       "teaser": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "On the AI Cryptography “Crisis”",
-      "quelle": "Schneier on Security",
-      "datum": "2026-12-29T12:04:28.000Z",
-      "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "quelle": "Import AI (Jack Clark)",
-      "datum": "2026-12-07T14:02:45.000Z",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "bild": "/daten/feed/img/d5473e5c36511584.png",
-      "teaser": "Who decides about the moon?"
     },
     {
       "rubrik": "ki-durchbrueche",
