@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-30T19:41:59.998Z",
+  "erzeugt": "2026-12-31T06:44:51.088Z",
   "eintraege": [
     {
       "rubrik": "news",
@@ -93,6 +93,24 @@
     },
     {
       "rubrik": "angriffe",
+      "titel": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-31T01:18:44.000Z",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "bild": "/daten/feed/img/499cfffac24fb31d.png",
+      "teaser": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-31T01:14:13.000Z",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "bild": "/daten/feed/img/4f21eb6f00c4058b.jpg",
+      "teaser": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness…"
+    },
+    {
+      "rubrik": "angriffe",
       "titel": "Princess Cruises phishing emails use real customer booking data",
       "quelle": "BleepingComputer",
       "datum": "2026-12-30T16:31:42.000Z",
@@ -117,24 +135,6 @@
       "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html",
       "bild": "/daten/feed/img/c310d57219d78316.jpg",
       "teaser": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich."
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
-      "quelle": "heise Security",
-      "datum": "2026-12-30T12:40:00.000Z",
-      "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html",
-      "bild": "/daten/feed/img/cefd50fb92345da8.jpg",
-      "teaser": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien."
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-30T11:42:48.000Z",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "bild": "/daten/feed/img/4ab85a5ac432b94e.jpg",
-      "teaser": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf…"
     },
     {
       "rubrik": "angriffe",
@@ -273,6 +273,24 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-31T02:17:50.000Z",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "bild": "/daten/feed/img/bc1e709fd0ab3280.jpg",
+      "teaser": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-30T22:47:28.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
       "quelle": "heise Security",
       "datum": "2026-12-30T15:18:00.000Z",
@@ -333,24 +351,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
       "bild": "/daten/feed/img/409623e035f3226f.jpg",
       "teaser": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Hidden Claude Code data collector used on less than 10% of users",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-29T14:43:10.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "bild": "/daten/feed/img/84c5bbc2292144a6.jpg",
-      "teaser": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "A Defensive Framework to Mitigate Agentic Attacks",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-29T12:15:11.000Z",
-      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "bild": "/daten/feed/img/731f63009d0011ea.jpg",
-      "teaser": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the…"
     },
     {
       "rubrik": "ki-durchbrueche",
