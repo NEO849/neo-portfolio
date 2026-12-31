@@ -1,23 +1,41 @@
 {
-  "erzeugt": "2026-12-31T06:44:51.088Z",
+  "erzeugt": "2026-12-31T19:57:46.750Z",
   "eintraege": [
     {
       "rubrik": "news",
-      "titel": "Website der französischen Nationalversammlung gekapert",
+      "titel": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
       "quelle": "heise Security",
-      "datum": "2026-12-30T15:15:00.000Z",
-      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
-      "bild": "/daten/feed/img/b14aa31e86bc3f5b.jpg",
-      "teaser": "In der Nacht auf Mittwoch erscheint auf der Webseite plötzlich die Botschaft eines Cyberkriminellen. Wartungsarbeiten laufen."
+      "datum": "2026-12-31T17:30:00.000Z",
+      "url": "https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html",
+      "bild": "/daten/feed/img/552d93b62e65da3e.jpg",
+      "teaser": "Die Redaktionen von heise wünschen ein friedliches und schönes Jahr 2027. Auf dass Ihre Hoffnungen und Wünsche erfüllt werden. Kommen Sie jetzt gut rein!"
     },
     {
       "rubrik": "news",
-      "titel": "BMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
+      "titel": "Dutch Court Bans Meta Smart Glasses",
+      "quelle": "Schneier on Security",
+      "datum": "2026-12-31T17:03:09.000Z",
+      "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+      "bild": "/daten/feed/cover-news.svg",
+      "teaser": "A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds."
+    },
+    {
+      "rubrik": "news",
+      "titel": "Auch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert",
       "quelle": "heise Security",
-      "datum": "2026-12-30T14:44:00.000Z",
-      "url": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html",
-      "bild": "/daten/feed/img/b2f4cd3bf44a75d7.jpg",
-      "teaser": "Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern. Banken sind zum Start noch außen vor."
+      "datum": "2026-12-31T16:44:00.000Z",
+      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html",
+      "bild": "/daten/feed/img/aa66b7a629c3bd48.jpg",
+      "teaser": "Bei einem Angriff auf die Webseite der französischen Nationalversammlung wurden auch Daten erbeutet, wie heise online erfuhr – womöglich auch personenbezogene."
+    },
+    {
+      "rubrik": "news",
+      "titel": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-31T08:34:19.000Z",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "bild": "/daten/feed/img/bf474410fe19d3a1.jpg",
+      "teaser": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid…"
     },
     {
       "rubrik": "news",
@@ -27,15 +45,6 @@
       "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
       "bild": "/daten/feed/img/29ded48e20412228.jpg",
       "teaser": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow…"
-    },
-    {
-      "rubrik": "news",
-      "titel": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-29T03:01:25.000Z",
-      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-      "bild": "/daten/feed/img/7e63cccc9125f810.jpg",
-      "teaser": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug…"
     },
     {
       "rubrik": "news",
@@ -66,15 +75,6 @@
     },
     {
       "rubrik": "news",
-      "titel": "Meta Spies on Muse Conversations",
-      "quelle": "Schneier on Security",
-      "datum": "2026-12-21T12:02:10.000Z",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "bild": "/daten/feed/cover-news.svg",
-      "teaser": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that…"
-    },
-    {
-      "rubrik": "news",
       "titel": "Understanding the Root Cause of CVE‑2026‑119618",
       "quelle": "Praetorian",
       "datum": "2026-11-24T21:16:56.000Z",
@@ -93,39 +93,39 @@
     },
     {
       "rubrik": "angriffe",
-      "titel": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-31T01:18:44.000Z",
-      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "bild": "/daten/feed/img/499cfffac24fb31d.png",
-      "teaser": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-31T01:14:13.000Z",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "bild": "/daten/feed/img/4f21eb6f00c4058b.jpg",
-      "teaser": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Princess Cruises phishing emails use real customer booking data",
+      "titel": "Anthropic confirms failed cyberattacks amid Google AI breach",
       "quelle": "BleepingComputer",
-      "datum": "2026-12-30T16:31:42.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "bild": "/daten/feed/cover-angriffe.svg",
-      "teaser": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]"
+      "datum": "2026-12-31T16:14:11.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "bild": "/daten/feed/img/6bcea557178cadde.jpg",
+      "teaser": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]"
     },
     {
       "rubrik": "angriffe",
-      "titel": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "titel": "Vail Resorts data breach exposed personal info of 8.9 million guests",
       "quelle": "BleepingComputer",
-      "datum": "2026-12-30T15:26:18.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "bild": "/daten/feed/img/3d5092d8df6a8e2b.jpg",
-      "teaser": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]"
+      "datum": "2026-12-31T15:49:47.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "bild": "/daten/feed/img/41442a68e80267a1.jpg",
+      "teaser": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-31T15:17:26.000Z",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "bild": "/daten/feed/img/c5495c4fd51399fd.jpg",
+      "teaser": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-31T11:54:01.000Z",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "bild": "/daten/feed/img/5be4a33a214d2325.jpg",
+      "teaser": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential…"
     },
     {
       "rubrik": "angriffe",
@@ -183,6 +183,24 @@
     },
     {
       "rubrik": "schwachstellen",
+      "titel": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "quelle": "The Hacker News",
+      "datum": "2026-12-31T08:48:35.000Z",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "bild": "/daten/feed/img/49015255523b15a7.jpg",
+      "teaser": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited…"
+    },
+    {
+      "rubrik": "schwachstellen",
+      "titel": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-31T08:15:23.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "bild": "/daten/feed/cover-schwachstellen.svg",
+      "teaser": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]"
+    },
+    {
+      "rubrik": "schwachstellen",
       "titel": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
       "quelle": "The Hacker News",
       "datum": "2026-12-30T15:18:58.000Z",
@@ -192,30 +210,12 @@
     },
     {
       "rubrik": "schwachstellen",
-      "titel": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-30T15:07:26.000Z",
-      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "bild": "/daten/feed/img/4b6448527d07a0a8.jpg",
-      "teaser": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and…"
-    },
-    {
-      "rubrik": "schwachstellen",
       "titel": "PaperCut patches seven flaws exploited in zero-day attacks",
       "quelle": "BleepingComputer",
       "datum": "2026-12-29T20:36:45.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
       "bild": "/daten/feed/img/5655996fddb1eb5f.jpg",
       "teaser": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-29T19:17:32.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "bild": "/daten/feed/img/54d61687d2408122.jpg",
-      "teaser": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
     },
     {
       "rubrik": "schwachstellen",
@@ -327,6 +327,15 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "quelle": "Hugging Face Blog",
+      "datum": "2026-12-30T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "bild": "/daten/feed/img/d1562bae63f052e9.gif",
+      "teaser": ""
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "2026 Interconnects year in review",
       "quelle": "Interconnects (Nathan Lambert)",
       "datum": "2026-12-29T21:40:05.000Z",
@@ -342,15 +351,6 @@
       "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
       "bild": "/daten/feed/img/357c866bbff49972.jpg",
       "teaser": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-29T15:00:16.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "bild": "/daten/feed/img/409623e035f3226f.jpg",
-      "teaser": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]"
     },
     {
       "rubrik": "ki-durchbrueche",
