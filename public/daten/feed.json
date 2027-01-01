@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-31T19:57:46.750Z",
+  "erzeugt": "2027-01-01T07:11:02.981Z",
   "eintraege": [
     {
       "rubrik": "news",
@@ -93,39 +93,39 @@
     },
     {
       "rubrik": "angriffe",
+      "titel": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "quelle": "The Hacker News",
+      "datum": "2027-01-01T07:02:29.000Z",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "bild": "/daten/feed/img/db1912ad8ba21eac.png",
+      "teaser": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "quelle": "The Hacker News",
+      "datum": "2027-01-01T06:54:38.000Z",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "bild": "/daten/feed/img/c0c397b09f9404c4.jpg",
+      "teaser": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain…"
+    },
+    {
+      "rubrik": "angriffe",
+      "titel": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "quelle": "BleepingComputer",
+      "datum": "2026-12-31T20:56:54.000Z",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "bild": "/daten/feed/img/747fd245460a3548.jpg",
+      "teaser": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]"
+    },
+    {
+      "rubrik": "angriffe",
       "titel": "Anthropic confirms failed cyberattacks amid Google AI breach",
       "quelle": "BleepingComputer",
       "datum": "2026-12-31T16:14:11.000Z",
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
       "bild": "/daten/feed/img/6bcea557178cadde.jpg",
       "teaser": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "quelle": "BleepingComputer",
-      "datum": "2026-12-31T15:49:47.000Z",
-      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-      "bild": "/daten/feed/img/41442a68e80267a1.jpg",
-      "teaser": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-31T15:17:26.000Z",
-      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "bild": "/daten/feed/img/c5495c4fd51399fd.jpg",
-      "teaser": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-31T11:54:01.000Z",
-      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "bild": "/daten/feed/img/5be4a33a214d2325.jpg",
-      "teaser": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential…"
     },
     {
       "rubrik": "angriffe",
@@ -183,6 +183,15 @@
     },
     {
       "rubrik": "schwachstellen",
+      "titel": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "quelle": "The Hacker News",
+      "datum": "2027-01-01T05:47:13.000Z",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "bild": "/daten/feed/img/6bedd0915ff27d23.jpg",
+      "teaser": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added…"
+    },
+    {
+      "rubrik": "schwachstellen",
       "titel": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
       "quelle": "The Hacker News",
       "datum": "2026-12-31T08:48:35.000Z",
@@ -198,15 +207,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "bild": "/daten/feed/cover-schwachstellen.svg",
       "teaser": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]"
-    },
-    {
-      "rubrik": "schwachstellen",
-      "titel": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-30T15:18:58.000Z",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "bild": "/daten/feed/img/30f90b393424e7c0.jpg",
-      "teaser": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on…"
     },
     {
       "rubrik": "schwachstellen",
@@ -273,6 +273,42 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Becoming an AI Hacker and Breaking the Frontier",
+      "quelle": "Embrace The Red",
+      "datum": "2027-01-01T02:22:22.000Z",
+      "url": "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier/",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "In November, I gave a keynote at Prompt2Pwn about how I got into hacking, how I use AI for security research, and what I learned from breaking agents powered by frontier models. NahamCon Live at Prompt2Pwn was the…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Quoting Ben Collins",
+      "quelle": "Simon Willison",
+      "datum": "2027-01-01T01:39:12.000Z",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "unkernel",
+      "quelle": "Simon Willison",
+      "datum": "2026-12-31T23:47:39.000Z",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "teaser": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
+      "titel": "Breaking dNetHack with Demo",
+      "quelle": "rez0 (Joseph Thacker)",
+      "datum": "2026-12-31T05:00:00.000Z",
+      "url": "https://josephthacker.com/hacking/2026/12/31/breaking-dnethack-with-demo.html",
+      "bild": "/daten/feed/img/4fc4807b28f99de6.webp",
+      "teaser": "The dNetHack bugs Demo and I explored, what it took to use them in a real run, and where AI helped."
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
       "quelle": "The Hacker News",
       "datum": "2026-12-31T02:17:50.000Z",
@@ -300,15 +336,6 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Quoting Helen Toner",
-      "quelle": "Simon Willison",
-      "datum": "2026-12-30T12:44:22.000Z",
-      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "Angriff auf Google: Code zweier KI-Modelle entwendet",
       "quelle": "heise Security",
       "datum": "2026-12-30T07:19:00.000Z",
@@ -318,39 +345,12 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "Jarvis",
-      "quelle": "Simon Willison",
-      "datum": "2026-12-30T01:28:11.000Z",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "quelle": "Hugging Face Blog",
-      "datum": "2026-12-30T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "bild": "/daten/feed/img/d1562bae63f052e9.gif",
-      "teaser": ""
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "2026 Interconnects year in review",
       "quelle": "Interconnects (Nathan Lambert)",
       "datum": "2026-12-29T21:40:05.000Z",
       "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
       "bild": "/daten/feed/img/f879f5d1c3c59b05.jpg",
       "teaser": "Four years writing every week about AI."
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "quelle": "The Hacker News",
-      "datum": "2026-12-29T16:11:45.000Z",
-      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "bild": "/daten/feed/img/357c866bbff49972.jpg",
-      "teaser": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today…"
     },
     {
       "rubrik": "ki-durchbrueche",
