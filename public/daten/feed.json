@@ -1,6 +1,15 @@
 {
-  "erzeugt": "2027-01-01T19:59:18.040Z",
+  "erzeugt": "2027-01-02T06:42:29.604Z",
   "eintraege": [
+    {
+      "rubrik": "news",
+      "titel": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+      "quelle": "Schneier on Security",
+      "datum": "2027-01-01T22:01:41.000Z",
+      "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+      "bild": "/daten/feed/cover-news.svg",
+      "teaser": "Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy."
+    },
     {
       "rubrik": "news",
       "titel": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
@@ -48,15 +57,6 @@
     },
     {
       "rubrik": "news",
-      "titel": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
-      "quelle": "Schneier on Security",
-      "datum": "2026-12-25T22:01:41.000Z",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
-      "bild": "/daten/feed/cover-news.svg",
-      "teaser": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast."
-    },
-    {
-      "rubrik": "news",
       "titel": "A requiem for cryptography research",
       "quelle": "Cryptography Engineering",
       "datum": "2026-12-24T18:32:26.000Z",
@@ -93,6 +93,15 @@
     },
     {
       "rubrik": "angriffe",
+      "titel": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "quelle": "The Hacker News",
+      "datum": "2027-01-02T01:52:58.000Z",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "bild": "/daten/feed/img/0c0570f382a4192c.jpg",
+      "teaser": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit…"
+    },
+    {
+      "rubrik": "angriffe",
       "titel": "Cyberangriff auf französische Ausweisbehörde",
       "quelle": "heise Security",
       "datum": "2027-01-01T15:16:00.000Z",
@@ -117,15 +126,6 @@
       "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "bild": "/daten/feed/img/db1912ad8ba21eac.png",
       "teaser": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers…"
-    },
-    {
-      "rubrik": "angriffe",
-      "titel": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-      "quelle": "The Hacker News",
-      "datum": "2027-01-01T06:54:38.000Z",
-      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-      "bild": "/daten/feed/img/c0c397b09f9404c4.jpg",
-      "teaser": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain…"
     },
     {
       "rubrik": "angriffe",
@@ -273,6 +273,15 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "2026 in LLMs: The year of tools in a loop",
+      "quelle": "Simon Willison",
+      "datum": "2027-01-01T23:58:18.000Z",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "bild": "/daten/feed/img/356e6f33850a02b1.webp",
+      "teaser": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been…"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Claude: Anthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
       "quelle": "heise Security",
       "datum": "2027-01-01T13:25:00.000Z",
@@ -318,30 +327,12 @@
     },
     {
       "rubrik": "ki-durchbrueche",
-      "titel": "unkernel",
-      "quelle": "Simon Willison",
-      "datum": "2026-12-31T23:47:39.000Z",
-      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
-      "teaser": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've…"
-    },
-    {
-      "rubrik": "ki-durchbrueche",
       "titel": "Breaking dNetHack with Demo",
       "quelle": "rez0 (Joseph Thacker)",
       "datum": "2026-12-31T05:00:00.000Z",
       "url": "https://josephthacker.com/hacking/2026/12/31/breaking-dnethack-with-demo.html",
       "bild": "/daten/feed/img/4fc4807b28f99de6.webp",
       "teaser": "The dNetHack bugs Demo and I explored, what it took to use them in a real run, and where AI helped."
-    },
-    {
-      "rubrik": "ki-durchbrueche",
-      "titel": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "quelle": "Hugging Face Blog",
-      "datum": "2026-12-31T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "bild": "/daten/feed/img/d1562bae63f052e9.gif",
-      "teaser": ""
     },
     {
       "rubrik": "ki-durchbrueche",
@@ -354,11 +345,20 @@
     },
     {
       "rubrik": "ki-durchbrueche",
+      "titel": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "quelle": "Import AI (Jack Clark)",
+      "datum": "2026-12-07T14:02:45.000Z",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "bild": "/daten/feed/img/d5473e5c36511584.png",
+      "teaser": "Who decides about the moon?"
+    },
+    {
+      "rubrik": "ki-durchbrueche",
       "titel": "Disposable Tooling - Building LLM-Generated Mythic Agents from Prompt to Deployment",
       "quelle": "xpnsec (Adam Chester)",
       "datum": "2026-07-29T23:19:16.000Z",
       "url": "https://blog.xpnsec.com/disposable-tooling/",
-      "bild": "/daten/feed/cover-ki-durchbrueche.svg",
+      "bild": "/daten/feed/img/e593575529f68daf.webp",
       "teaser": "In this post I walk through each major milestone that has been taken in my quest to explore building LLM-generated Mythic agents from prompt to deployment. Starting at the beginning, I’ll show what worked, what didn’t…"
     }
   ]
